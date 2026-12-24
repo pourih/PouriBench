@@ -1,0 +1,3 @@
+# Add one recommended model per line (model name, slug, or ID).
+# Recommended models are highlighted in amber and also treated as free.
+# Lines starting with # and blank lines are ignored.
