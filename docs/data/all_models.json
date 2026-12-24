@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "updated_at_utc": "2026-12-24T21:00:37Z",
+    "updated_at_utc": "2026-12-24T21:04:30Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "c9892340ff9a3814a3b0b2338590b68f5586285c6481dceacf9bbe4c8eab4676",
+    "source_fingerprint": "93653685024af3b37d3f32420f21e2cdf2892780c595012adbedbfe6db6002bd",
     "quantiles": {
       "min_intelligence_index_quantile": 0.5,
       "min_accuracy_quantile": 0.435,
@@ -709,8 +709,8 @@
       "accuracy_percentage": 53.833333333333336,
       "eval_time_per_task": 10.059829512072943,
       "is_free": true,
-      "is_recommended": false,
-      "highlight": "free",
+      "is_recommended": true,
+      "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
       "rank": 33
@@ -937,8 +937,8 @@
       "accuracy_percentage": 52.86666666666666,
       "eval_time_per_task": 2.3726866662079478,
       "is_free": true,
-      "is_recommended": true,
-      "highlight": "recommended",
+      "is_recommended": false,
+      "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
       "rank": 46
