@@ -6,9 +6,9 @@ A filtered LLM leaderboard powered by [Artificial Analysis](https://artificialan
 
 ## How It Works
 
-1. **Collects scores:** Pulls the latest model results from Artificial Analysis (including older models, skipping any with incomplete scores).
+1. **Collects scores:** Pulls the latest model results from Artificial Analysis.
 2. **Sets four standards:** Calculates a cutoff across all models for **intelligence**, **accuracy**, **low error rate**, and **speed**.
-3. **Filters and ranks:** Drops any model that misses a cutoff, then ranks the rest by intelligence from highest to lowest (breaking ties with fewer wrong answers, faster speed, and higher accuracy).
+3. **Filters and ranks:** Drops any model that misses a cutoff, then ranks the rest by intelligence from highest to lowest.
 
 ## Reading the Leaderboard
 
