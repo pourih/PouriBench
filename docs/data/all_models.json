@@ -1,22 +1,22 @@
 {
   "metadata": {
-    "updated_at_utc": "2026-12-24T20:15:59Z",
+    "updated_at_utc": "2026-12-24T20:30:11Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "0aa3e3c2cf456b8021a1e3d09ca1549b3797b43ee10a56da23e1950a5837384b",
+    "source_fingerprint": "4d102df82f98d5f99c20251d3d4050f4dbe2e67b66690da8aaf233b4cf72e78a",
     "quantiles": {
       "min_intelligence_index_quantile": 0.5,
       "min_accuracy_quantile": 0.5,
       "max_wrong_response_quantile": 0.5,
-      "max_eval_time_quantile": 0.5
+      "max_eval_time_quantile": 0.556
     },
     "include_deprecated": true,
     "computed_thresholds": {
       "min_intelligence_index": 37.4,
       "min_accuracy_percentage": 47.4,
       "max_wrong_response_percentage": 20.3,
-      "max_eval_time_per_task_seconds": 9.3
+      "max_eval_time_per_task_seconds": 10.1
     },
     "counts": {
       "raw_total": 227,
@@ -27,9 +27,9 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 18,
-      "excluded_total": 91,
-      "free_filtered": 6,
+      "filtered_total": 21,
+      "excluded_total": 88,
+      "free_filtered": 8,
       "recommended_filtered": 3,
       "free_all": 35,
       "recommended_all": 3
@@ -292,10 +292,8 @@
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
-      "passes_all": false,
-      "failed_rules": [
-        "Eval Time per Task (s)"
-      ],
+      "passes_all": true,
+      "failed_rules": [],
       "rank": 8
     },
     {
@@ -639,8 +637,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Wrong Response (%)",
-        "Eval Time per Task (s)"
+        "Wrong Response (%)"
       ],
       "rank": 28
     },
@@ -690,10 +687,8 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": false,
-      "failed_rules": [
-        "Eval Time per Task (s)"
-      ],
+      "passes_all": true,
+      "failed_rules": [],
       "rank": 31
     },
     {
@@ -724,10 +719,8 @@
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
-      "passes_all": false,
-      "failed_rules": [
-        "Eval Time per Task (s)"
-      ],
+      "passes_all": true,
+      "failed_rules": [],
       "rank": 33
     },
     {
@@ -1045,8 +1038,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Right Response (%)",
-        "Eval Time per Task (s)"
+        "Right Response (%)"
       ],
       "rank": 51
     },
@@ -1182,8 +1174,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Right Response (%)",
-        "Eval Time per Task (s)"
+        "Right Response (%)"
       ],
       "rank": 58
     },
@@ -2101,8 +2092,7 @@
       "failed_rules": [
         "Intelligence Index",
         "Wrong Response (%)",
-        "Right Response (%)",
-        "Eval Time per Task (s)"
+        "Right Response (%)"
       ],
       "rank": 104
     },
