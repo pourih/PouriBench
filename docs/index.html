@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PouriBench LLM Leaderboard</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div>
+        <h1>PouriBench</h1>
+        <p class="subtitle">
+          Filtered LLM ranking based on Artificial Analysis Omniscience benchmarks
+        </p>
+      </div>
+      <div class="header-links">
+        <a class="btn-link" href="./data/pouribench.csv" download>Download CSV</a>
+        <a class="btn-link" href="./data/pouribench.json" target="_blank" rel="noopener">JSON</a>
+      </div>
+    </header>
+
+    <section id="summary-grid" class="summary-grid" aria-label="Run summary"></section>
+
+    <section class="controls" aria-label="Table controls">
+      <div class="view-tabs" role="tablist" aria-label="Dataset view">
+        <button
+          id="tab-filtered"
+          class="tab-btn active"
+          type="button"
+          role="tab"
+          aria-selected="true"
+        >
+          PouriBench (Filtered)
+        </button>
+        <button
+          id="tab-all"
+          class="tab-btn"
+          type="button"
+          role="tab"
+          aria-selected="false"
+        >
+          All Models
+        </button>
+      </div>
+
+      <div class="filter-group">
+        <input
+          id="search-input"
+          class="search-input"
+          type="search"
+          placeholder="Search model or slug..."
+          aria-label="Search models"
+        />
+        <label class="toggle-pill">
+          <input id="filter-free" type="checkbox" />
+          <span>Free only</span>
+        </label>
+        <label class="toggle-pill">
+          <input id="filter-recommended" type="checkbox" />
+          <span>Recommended only</span>
+        </label>
+      </div>
+    </section>
+
+    <div id="status-banner" class="status-banner hidden" role="status"></div>
+
+    <div class="table-wrap">
+      <table id="leaderboard-table">
+        <thead>
+          <tr>
+            <th data-sort="rank" class="sortable num">Rank</th>
+            <th data-sort="model_name" class="sortable">Model</th>
+            <th data-sort="intelligence_index" class="sortable num">Intelligence Index</th>
+            <th data-sort="wrong_response_percentage" class="sortable num">Wrong Response (%)</th>
+            <th data-sort="accuracy_percentage" class="sortable num">Right Response (%)</th>
+            <th data-sort="eval_time_per_task" class="sortable num">Eval Time (s)</th>
+            <th id="status-col-header" class="hidden">Status</th>
+          </tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+      </table>
+    </div>
+
+    <footer class="footer">
+      <p>
+        Data source:
+        <a href="https://artificialanalysis.ai/" target="_blank" rel="noopener">Artificial Analysis</a>
+        (AA-Omniscience evaluations).
+      </p>
+      <p id="updated-at">Last updated: pending first run</p>
+    </footer>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
