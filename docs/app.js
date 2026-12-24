@@ -203,25 +203,6 @@ function renderTable() {
       modelWrap.appendChild(createBadge("Free", "badge-free"));
     }
 
-    const copyBtn = document.createElement("button");
-    copyBtn.type = "button";
-    copyBtn.className = "copy-btn";
-    copyBtn.textContent = "Copy";
-    copyBtn.title = "Copy model identifier for free_models.txt or recommended_models.txt";
-    copyBtn.addEventListener("click", async () => {
-      const valueToCopy = row.slug || row.model_name;
-      try {
-        await navigator.clipboard.writeText(valueToCopy);
-        copyBtn.textContent = "Copied";
-        setTimeout(() => {
-          copyBtn.textContent = "Copy";
-        }, 1200);
-      } catch {
-        copyBtn.textContent = valueToCopy;
-      }
-    });
-    modelWrap.appendChild(copyBtn);
-
     modelTd.appendChild(modelWrap);
     tr.appendChild(modelTd);
 
