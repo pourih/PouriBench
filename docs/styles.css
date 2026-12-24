@@ -284,21 +284,6 @@ tr.row-failed {
   background: var(--fail-badge-bg);
 }
 
-.copy-btn {
-  border: 1px solid #d2d7e0;
-  background: rgba(255, 255, 255, 0.85);
-  color: var(--muted);
-  border-radius: 6px;
-  padding: 2px 7px;
-  font-size: 0.74rem;
-  cursor: pointer;
-}
-
-.copy-btn:hover {
-  color: var(--text);
-  border-color: #aeb6c4;
-}
-
 .footer {
   margin-top: 18px;
   display: flex;
