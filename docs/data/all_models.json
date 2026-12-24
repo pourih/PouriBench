@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "updated_at_utc": "2026-12-24T20:05:19Z",
+    "updated_at_utc": "2026-12-24T20:15:59Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "5f562897ef223614ec9a5185b867c117046b8927141119963cb29a71fea5a3d9",
+    "source_fingerprint": "0aa3e3c2cf456b8021a1e3d09ca1549b3797b43ee10a56da23e1950a5837384b",
     "quantiles": {
       "min_intelligence_index_quantile": 0.5,
       "min_accuracy_quantile": 0.5,
@@ -31,7 +31,7 @@
       "excluded_total": 91,
       "free_filtered": 6,
       "recommended_filtered": 3,
-      "free_all": 6,
+      "free_all": 35,
       "recommended_all": 3
     },
     "warnings": [
@@ -289,9 +289,9 @@
       "wrong_response_percentage": 9.833333333333293,
       "accuracy_percentage": 71.6,
       "eval_time_per_task": 9.386400404354792,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Eval Time per Task (s)"
@@ -457,9 +457,9 @@
       "wrong_response_percentage": 7.96666666666664,
       "accuracy_percentage": 55.93333333333334,
       "eval_time_per_task": 123.42774344482622,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Eval Time per Task (s)"
@@ -596,9 +596,9 @@
       "wrong_response_percentage": 20.999999999999968,
       "accuracy_percentage": 51.46666666666667,
       "eval_time_per_task": 98.1446871808853,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Wrong Response (%)",
@@ -653,9 +653,9 @@
       "wrong_response_percentage": 4.199999999999967,
       "accuracy_percentage": 50.46666666666667,
       "eval_time_per_task": 100.44571456864479,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Eval Time per Task (s)"
@@ -721,9 +721,9 @@
       "wrong_response_percentage": 7.300000000000033,
       "accuracy_percentage": 53.833333333333336,
       "eval_time_per_task": 10.059829512072943,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Eval Time per Task (s)"
@@ -825,9 +825,9 @@
       "wrong_response_percentage": 30.299999999999997,
       "accuracy_percentage": 50.9,
       "eval_time_per_task": 6.014758165324707,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Wrong Response (%)"
@@ -897,9 +897,9 @@
       "wrong_response_percentage": 19.066666666666638,
       "accuracy_percentage": 48.93333333333334,
       "eval_time_per_task": 130.2823131411993,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Eval Time per Task (s)"
@@ -968,9 +968,9 @@
       "wrong_response_percentage": 39.3,
       "accuracy_percentage": 38.766666666666666,
       "eval_time_per_task": 6.115522340185887,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Wrong Response (%)",
@@ -987,9 +987,9 @@
       "wrong_response_percentage": 16.000000000000004,
       "accuracy_percentage": 43.7,
       "eval_time_per_task": 19.972021200023953,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Right Response (%)",
@@ -1079,9 +1079,9 @@
       "wrong_response_percentage": 31.60000000000003,
       "accuracy_percentage": 50.33333333333333,
       "eval_time_per_task": 3.6542383909140947,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Wrong Response (%)"
@@ -1117,9 +1117,9 @@
       "wrong_response_percentage": 37.13333333333333,
       "accuracy_percentage": 37.833333333333336,
       "eval_time_per_task": 6.093626623587965,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Wrong Response (%)",
@@ -1217,9 +1217,9 @@
       "wrong_response_percentage": 18.000000000000036,
       "accuracy_percentage": 50.13333333333333,
       "eval_time_per_task": 14.84030744026768,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
@@ -1236,9 +1236,9 @@
       "wrong_response_percentage": 6.433333333333337,
       "accuracy_percentage": 48.333333333333336,
       "eval_time_per_task": 5.668007867381999,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index"
@@ -1293,9 +1293,9 @@
       "wrong_response_percentage": 14.933333333333302,
       "accuracy_percentage": 34.0,
       "eval_time_per_task": 15.564792253213234,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
@@ -1333,9 +1333,9 @@
       "wrong_response_percentage": 22.36666666666667,
       "accuracy_percentage": 34.66666666666667,
       "eval_time_per_task": 47.013061427660766,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
@@ -1432,9 +1432,9 @@
       "wrong_response_percentage": 44.56666666666666,
       "accuracy_percentage": 49.96666666666666,
       "eval_time_per_task": 167.93792395552586,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
@@ -1471,9 +1471,9 @@
       "wrong_response_percentage": 38.7,
       "accuracy_percentage": 39.6,
       "eval_time_per_task": 5.657321317831358,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
@@ -1491,9 +1491,9 @@
       "wrong_response_percentage": 25.933333333333337,
       "accuracy_percentage": 33.766666666666666,
       "eval_time_per_task": 5.53742817951672,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
@@ -1632,9 +1632,9 @@
       "wrong_response_percentage": 27.133333333333365,
       "accuracy_percentage": 45.766666666666666,
       "eval_time_per_task": 1.9741225588556264,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
@@ -1693,9 +1693,9 @@
       "wrong_response_percentage": 26.533333333333335,
       "accuracy_percentage": 31.833333333333336,
       "eval_time_per_task": 3.3412483743019847,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
@@ -1713,9 +1713,9 @@
       "wrong_response_percentage": 27.533333333333328,
       "accuracy_percentage": 28.199999999999996,
       "eval_time_per_task": 51.9674116732511,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
@@ -1734,9 +1734,9 @@
       "wrong_response_percentage": 14.466666666666633,
       "accuracy_percentage": 51.233333333333334,
       "eval_time_per_task": 1.1413835472669454,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index"
@@ -1834,9 +1834,9 @@
       "wrong_response_percentage": 25.7333333333333,
       "accuracy_percentage": 46.0,
       "eval_time_per_task": 1.8591689285473025,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
@@ -1873,9 +1873,9 @@
       "wrong_response_percentage": 59.866666666666696,
       "accuracy_percentage": 35.199999999999996,
       "eval_time_per_task": 50.00076133443758,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
@@ -1894,9 +1894,9 @@
       "wrong_response_percentage": 27.566666666666663,
       "accuracy_percentage": 31.733333333333334,
       "eval_time_per_task": 2.6047475700570195,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
@@ -1914,9 +1914,9 @@
       "wrong_response_percentage": 10.133333333333333,
       "accuracy_percentage": 46.233333333333334,
       "eval_time_per_task": 2.181680255698048,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
@@ -1933,9 +1933,9 @@
       "wrong_response_percentage": 30.333333333333336,
       "accuracy_percentage": 48.733333333333334,
       "eval_time_per_task": 0.1761683285676652,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
@@ -2014,9 +2014,9 @@
       "wrong_response_percentage": 28.199999999999992,
       "accuracy_percentage": 30.366666666666664,
       "eval_time_per_task": 2.0891604362013196,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
@@ -2155,9 +2155,9 @@
       "wrong_response_percentage": 60.19999999999997,
       "accuracy_percentage": 27.96666666666667,
       "eval_time_per_task": 22.68070442624228,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
