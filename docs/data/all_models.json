@@ -1,20 +1,20 @@
 {
   "metadata": {
-    "updated_at_utc": "2026-12-24T20:35:36Z",
+    "updated_at_utc": "2026-12-24T20:56:36Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "51c694c11e3019613b427636d7577404dcbb71dc1905688a725c616b6b5fca20",
+    "source_fingerprint": "38b4874d698e1756c8184bdcf657fd3de18806be6cfa58ca7585ac033d01e219",
     "quantiles": {
       "min_intelligence_index_quantile": 0.5,
-      "min_accuracy_quantile": 0.5,
+      "min_accuracy_quantile": 0.435,
       "max_wrong_response_quantile": 0.5,
       "max_eval_time_quantile": 0.7326
     },
     "include_deprecated": true,
     "computed_thresholds": {
       "min_intelligence_index": 37.4,
-      "min_accuracy_percentage": 47.4,
+      "min_accuracy_percentage": 43.7,
       "max_wrong_response_percentage": 20.3,
       "max_eval_time_per_task_seconds": 24.0
     },
@@ -27,9 +27,9 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 25,
-      "excluded_total": 84,
-      "free_filtered": 8,
+      "filtered_total": 27,
+      "excluded_total": 82,
+      "free_filtered": 9,
       "recommended_filtered": 3,
       "free_all": 35,
       "recommended_all": 3
@@ -974,10 +974,8 @@
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
-      "passes_all": false,
-      "failed_rules": [
-        "Right Response (%)"
-      ],
+      "passes_all": true,
+      "failed_rules": [],
       "rank": 48
     },
     {
@@ -1026,10 +1024,8 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": false,
-      "failed_rules": [
-        "Right Response (%)"
-      ],
+      "passes_all": true,
+      "failed_rules": [],
       "rank": 51
     },
     {
@@ -1571,8 +1567,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index",
-        "Right Response (%)"
+        "Intelligence Index"
       ],
       "rank": 79
     },
@@ -1610,8 +1605,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
-        "Right Response (%)"
+        "Wrong Response (%)"
       ],
       "rank": 81
     },
@@ -1730,8 +1724,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
-        "Right Response (%)"
+        "Wrong Response (%)"
       ],
       "rank": 87
     },
@@ -1811,8 +1804,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
-        "Right Response (%)"
+        "Wrong Response (%)"
       ],
       "rank": 91
     },
@@ -1890,8 +1882,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index",
-        "Right Response (%)"
+        "Intelligence Index"
       ],
       "rank": 95
     },
