@@ -1,22 +1,22 @@
 {
   "metadata": {
-    "updated_at_utc": "2026-12-24T20:30:11Z",
+    "updated_at_utc": "2026-12-24T20:35:36Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "4d102df82f98d5f99c20251d3d4050f4dbe2e67b66690da8aaf233b4cf72e78a",
+    "source_fingerprint": "51c694c11e3019613b427636d7577404dcbb71dc1905688a725c616b6b5fca20",
     "quantiles": {
       "min_intelligence_index_quantile": 0.5,
       "min_accuracy_quantile": 0.5,
       "max_wrong_response_quantile": 0.5,
-      "max_eval_time_quantile": 0.556
+      "max_eval_time_quantile": 0.7326
     },
     "include_deprecated": true,
     "computed_thresholds": {
       "min_intelligence_index": 37.4,
       "min_accuracy_percentage": 47.4,
       "max_wrong_response_percentage": 20.3,
-      "max_eval_time_per_task_seconds": 10.1
+      "max_eval_time_per_task_seconds": 24.0
     },
     "counts": {
       "raw_total": 227,
@@ -27,8 +27,8 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 21,
-      "excluded_total": 88,
+      "filtered_total": 25,
+      "excluded_total": 84,
       "free_filtered": 8,
       "recommended_filtered": 3,
       "free_all": 35,
@@ -157,6 +157,22 @@
   },
   "models": [
     {
+      "id": "a2357475-4e83-47bf-91a7-bf69f9c24c90",
+      "slug": "claude-opus-5-6",
+      "model_name": "Claude Opus 5.6 (Max, Default Fallback)",
+      "deprecated": false,
+      "intelligence_index": 65.2297308162856,
+      "wrong_response_percentage": 7.366666666666703,
+      "accuracy_percentage": 76.2,
+      "eval_time_per_task": 19.484804013155408,
+      "is_free": false,
+      "is_recommended": false,
+      "highlight": "none",
+      "passes_all": true,
+      "failed_rules": [],
+      "rank": 1
+    },
+    {
       "id": "54a371c8-20a4-4ea9-a615-61d0cc549c63",
       "slug": "claude-opus-5-6-xhigh",
       "model_name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
@@ -170,7 +186,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "8dbfd68d-413f-4bfa-85e2-f862679a7268",
@@ -186,7 +202,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "33fa44c1-6be4-4eb6-9543-bca3a6f6a132",
@@ -202,7 +218,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "76942526-cc96-46b0-bc27-29561c53ed70",
@@ -218,7 +234,23 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 4
+      "rank": 5
+    },
+    {
+      "id": "259b56fc-e0f5-47e6-9021-6ee474af7520",
+      "slug": "gpt-6-3-astra-xhigh",
+      "model_name": "GPT-6.3 Astra (Xhigh)",
+      "deprecated": false,
+      "intelligence_index": 58.9294033955331,
+      "wrong_response_percentage": 20.26666666666666,
+      "accuracy_percentage": 65.16666666666666,
+      "eval_time_per_task": 19.99900067305956,
+      "is_free": false,
+      "is_recommended": false,
+      "highlight": "none",
+      "passes_all": true,
+      "failed_rules": [],
+      "rank": 6
     },
     {
       "id": "1eb28e69-c8b9-46bb-b40e-0faf2b8c8ed9",
@@ -234,7 +266,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 5
+      "rank": 7
     },
     {
       "id": "a4420f12-6102-455f-a699-d3fd4487be86",
@@ -250,7 +282,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 6
+      "rank": 8
     },
     {
       "id": "fdc1913b-9497-45ef-83f7-17dae756f37e",
@@ -266,7 +298,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 7
+      "rank": 9
     },
     {
       "id": "76111b32-7646-4ecc-8b47-441b4cac4103",
@@ -282,7 +314,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 8
+      "rank": 10
     },
     {
       "id": "48835014-e7ce-46c1-b892-c0c32a1cb157",
@@ -298,7 +330,23 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 9
+      "rank": 11
+    },
+    {
+      "id": "9b696f5b-b5d2-4b1f-9ed5-7c1446ec8421",
+      "slug": "gemini-4-neon-high",
+      "model_name": "Gemini 4 Neon (High)",
+      "deprecated": false,
+      "intelligence_index": 56.8318463351923,
+      "wrong_response_percentage": 5.633333333333297,
+      "accuracy_percentage": 59.4,
+      "eval_time_per_task": 23.941013690639206,
+      "is_free": false,
+      "is_recommended": false,
+      "highlight": "none",
+      "passes_all": true,
+      "failed_rules": [],
+      "rank": 12
     },
     {
       "id": "4e04b9e9-385d-4660-8645-a29301d6eca6",
@@ -314,7 +362,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 10
+      "rank": 13
     },
     {
       "id": "8bab92b8-d8af-4816-acd1-0e8620b7612c",
@@ -330,7 +378,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 11
+      "rank": 14
     },
     {
       "id": "0c9b4e05-9259-42cc-b40e-d6acbbeaa7e8",
@@ -346,7 +394,23 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 12
+      "rank": 15
+    },
+    {
+      "id": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
+      "slug": "gemini-4-carbon-medium",
+      "model_name": "Gemini 4 Carbon (Medium)",
+      "deprecated": false,
+      "intelligence_index": 53.4660820958358,
+      "wrong_response_percentage": 2.166666666666636,
+      "accuracy_percentage": 48.93333333333334,
+      "eval_time_per_task": 13.830178584556087,
+      "is_free": false,
+      "is_recommended": false,
+      "highlight": "none",
+      "passes_all": true,
+      "failed_rules": [],
+      "rank": 16
     },
     {
       "id": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
@@ -362,7 +426,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 13
+      "rank": 17
     },
     {
       "id": "2ba1a8f6-e052-4a33-b178-4db1e86157e4",
@@ -378,7 +442,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 14
+      "rank": 18
     },
     {
       "id": "b3866703-a9f7-4ea2-8f3f-b361c90aaf0e",
@@ -394,7 +458,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 15
+      "rank": 19
     },
     {
       "id": "2d6fe409-b577-4a78-9a14-1945c8bb47ce",
@@ -410,7 +474,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 16
+      "rank": 20
     },
     {
       "id": "ba23f5c7-86e7-4292-913b-f6602720d8cd",
@@ -426,7 +490,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 17
+      "rank": 21
     },
     {
       "id": "dae0262d-26a4-44d1-925a-6f2731cbda6a",
@@ -442,7 +506,7 @@
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 18
+      "rank": 22
     },
     {
       "id": "16a28c51-9618-4dda-9924-da1c3a9aa219",
@@ -458,7 +522,7 @@
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 19
+      "rank": 23
     },
     {
       "id": "93e0c33d-1f89-4533-897a-0ec4a428eabc",
@@ -474,7 +538,7 @@
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 20
+      "rank": 24
     },
     {
       "id": "09fea5f5-7217-452d-b693-fcca01e07bdf",
@@ -490,7 +554,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 21
+      "rank": 25
     }
   ]
 }
