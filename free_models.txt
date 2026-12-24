@@ -1,0 +1,2 @@
+# Add one free model per line (model name, slug, or ID).
+# Lines starting with # and blank lines are ignored.
