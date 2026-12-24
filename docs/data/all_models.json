@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "updated_at_utc": "2026-12-24T20:56:36Z",
+    "updated_at_utc": "2026-12-24T21:00:37Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "38b4874d698e1756c8184bdcf657fd3de18806be6cfa58ca7585ac033d01e219",
+    "source_fingerprint": "c9892340ff9a3814a3b0b2338590b68f5586285c6481dceacf9bbe4c8eab4676",
     "quantiles": {
       "min_intelligence_index_quantile": 0.5,
       "min_accuracy_quantile": 0.435,
@@ -30,9 +30,9 @@
       "filtered_total": 27,
       "excluded_total": 82,
       "free_filtered": 9,
-      "recommended_filtered": 3,
+      "recommended_filtered": 4,
       "free_all": 35,
-      "recommended_all": 3
+      "recommended_all": 4
     },
     "warnings": [
       "Skipped 'Muse Wonder Full (Max)': missing evalTimePerTask.",
@@ -972,8 +972,8 @@
       "accuracy_percentage": 43.7,
       "eval_time_per_task": 19.972021200023953,
       "is_free": true,
-      "is_recommended": false,
-      "highlight": "free",
+      "is_recommended": true,
+      "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
       "rank": 48
