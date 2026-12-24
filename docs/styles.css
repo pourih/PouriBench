@@ -195,7 +195,7 @@ table {
 
 th,
 td {
-  padding: 11px 14px;
+  padding: 10px 12px;
   border-bottom: 1px solid var(--border);
   text-align: left;
   vertical-align: middle;
@@ -208,11 +208,12 @@ th {
   font-size: 0.82rem;
   text-transform: uppercase;
   letter-spacing: 0.03em;
+  white-space: nowrap;
 }
 
 th:nth-child(2),
 td:nth-child(2) {
-  min-width: 260px;
+  min-width: 280px;
 }
 
 th.sortable {
@@ -286,6 +287,7 @@ tr.row-failed {
 
 .badge-failed {
   background: var(--fail-badge-bg);
+  max-width: 230px;
 }
 
 .footer {
