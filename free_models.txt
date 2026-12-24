@@ -1,9 +1,90 @@
 # Add one free model per line (model name, slug, or ID).
 # Lines starting with # and blank lines are ignored.
 
+
+
+# Claude
+
+Claude Sonnet 5.6 (Max, Default Fallback)
 Claude Sonnet 5.6 (Xhigh, Default Fallback)
 Claude Sonnet 5.6 (High, Default Fallback)
 Claude Sonnet 5.6 (Medium, Default Fallback)
-Gemini 4 Hydrogen (High)
 Claude Sonnet 5.6 (Low, Default Fallback)
+
+Claude Sonnet 5.5 (Max, Default Fallback)
+Claude Sonnet 5.5 (Xhigh, Default Fallback)
+Claude Sonnet 5.5 (High, Default Fallback)
+Claude Sonnet 5.5 (Medium, Default Fallback)
+Claude Sonnet 5.5 (Low, Default Fallback)
+
+Claude Haiku 5.5 (Max)
+Claude Haiku 5.5 (Xhigh)
+Claude Haiku 5.5 (High)
+Claude Haiku 5.5 (Medium)
+Claude Haiku 5.5 (Low)
+
+
+
+# Gemini
+
+Gemini 4 Hydrogen (Xhigh)
+Gemini 4 Hydrogen (High)
+Gemini 4 Hydrogen (Medium)
+Gemini 4 Hydrogen (Low)
+
+Gemini Helium (Xhigh)
+Gemini Helium (High)
 Gemini Helium (Medium)
+Gemini Helium (Low)
+Gemini Helium (Minimal)
+
+
+
+# Kimi
+
+Kimi K3.1 Pro (Max)
+
+
+
+# DeepSeek
+
+DeepSeek V4.1 Flash 1214 (Max)
+DeepSeek V4.1 Flash 1214 (High)
+DeepSeek V4.1 Flash 1017 (Max)
+
+
+
+# Qwen
+
+Qwen4 Max
+
+
+
+# Step
+
+Step 5
+
+
+
+# Amazon
+
+Amazon Ergo
+
+
+
+# Tencent
+
+Tencent Hy4
+Tencent Hy4 Flash
+
+
+
+# GLM
+
+GLM-5.3-Flash (Max)
+
+
+
+# Muse
+
+Muse Glimmer (High)
