@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "updated_at_utc": "2026-12-24T20:01:04Z",
+    "updated_at_utc": "2026-12-24T20:05:19Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "7af41daac7580aad13c3ae9dcaa585a63f3383c693bfea9cf8e08756a5c15f71",
+    "source_fingerprint": "5f562897ef223614ec9a5185b867c117046b8927141119963cb29a71fea5a3d9",
     "quantiles": {
       "min_intelligence_index_quantile": 0.5,
       "min_accuracy_quantile": 0.5,
@@ -29,10 +29,10 @@
       "conflicts_ignored": 0,
       "filtered_total": 18,
       "excluded_total": 91,
-      "free_filtered": 0,
-      "recommended_filtered": 0,
-      "free_all": 0,
-      "recommended_all": 0
+      "free_filtered": 6,
+      "recommended_filtered": 3,
+      "free_all": 6,
+      "recommended_all": 3
     },
     "warnings": [
       "Skipped 'Muse Wonder Full (Max)': missing evalTimePerTask.",
@@ -277,9 +277,9 @@
       "wrong_response_percentage": 11.233333333333341,
       "accuracy_percentage": 71.13333333333334,
       "eval_time_per_task": 3.696078104808148,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
       "rank": 8
@@ -293,9 +293,9 @@
       "wrong_response_percentage": 11.53333333333336,
       "accuracy_percentage": 70.56666666666666,
       "eval_time_per_task": 2.2126987275156313,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
       "rank": 9
@@ -373,9 +373,9 @@
       "wrong_response_percentage": 12.933333333333287,
       "accuracy_percentage": 69.69999999999999,
       "eval_time_per_task": 1.5443616364976065,
-      "is_free": false,
+      "is_free": true,
       "is_recommended": false,
-      "highlight": "none",
+      "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
       "rank": 14
@@ -389,9 +389,9 @@
       "wrong_response_percentage": 4.499999999999972,
       "accuracy_percentage": 48.16666666666667,
       "eval_time_per_task": 9.292038313583397,
-      "is_free": false,
-      "is_recommended": false,
-      "highlight": "none",
+      "is_free": true,
+      "is_recommended": true,
+      "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
       "rank": 15
@@ -405,9 +405,9 @@
       "wrong_response_percentage": 12.899999999999991,
       "accuracy_percentage": 69.1,
       "eval_time_per_task": 1.3432556622690357,
-      "is_free": false,
-      "is_recommended": false,
-      "highlight": "none",
+      "is_free": true,
+      "is_recommended": true,
+      "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
       "rank": 16
@@ -421,9 +421,9 @@
       "wrong_response_percentage": 9.36666666666666,
       "accuracy_percentage": 52.86666666666666,
       "eval_time_per_task": 2.3726866662079478,
-      "is_free": false,
-      "is_recommended": false,
-      "highlight": "none",
+      "is_free": true,
+      "is_recommended": true,
+      "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
       "rank": 17
