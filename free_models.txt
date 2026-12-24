@@ -1,2 +1,9 @@
 # Add one free model per line (model name, slug, or ID).
 # Lines starting with # and blank lines are ignored.
+
+Claude Sonnet 5.6 (Xhigh, Default Fallback)
+Claude Sonnet 5.6 (High, Default Fallback)
+Claude Sonnet 5.6 (Medium, Default Fallback)
+Gemini 4 Hydrogen (High)
+Claude Sonnet 5.6 (Low, Default Fallback)
+Gemini Helium (Medium)
