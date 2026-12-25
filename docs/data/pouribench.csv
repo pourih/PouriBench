@@ -1,28 +1,28 @@
 Rank,Model,Slug,Intelligence Index,Wrong Response (%),Right Response (%),Eval Time per Task (s),Highlight,Free,Recommended
-1,"Claude Opus 5.6 (Max, Default Fallback)",claude-opus-5-6,65.23,7.37,76.20,19.48,none,false,false
-2,"Claude Opus 5.6 (Xhigh, Default Fallback)",claude-opus-5-6-xhigh,62.06,8.63,76.10,3.69,none,false,false
-3,"Claude Opus 5.6 (High, Default Fallback)",claude-opus-5-6-high,61.20,8.70,74.93,2.76,none,false,false
-4,"Claude Sonnet 5.6 (Max, Default Fallback)",claude-sonnet-5-6,59.31,9.83,71.60,9.39,free,true,false
-5,"Claude Fable 5.2 (Xhigh, Default Fallback)",claude-fable-5-2-xhigh,59.04,13.27,78.03,7.13,none,false,false
-6,GPT-6.3 Astra (Xhigh),gpt-6-3-astra-xhigh,58.93,20.27,65.17,20.00,none,false,false
+1,"Claude Opus 5.6 (Max, Default Fallback)",claude-opus-5-6,65.23,7.37,76.20,19.62,none,false,false
+2,"Claude Opus 5.6 (Xhigh, Default Fallback)",claude-opus-5-6-xhigh,62.06,8.63,76.10,3.71,none,false,false
+3,"Claude Opus 5.6 (High, Default Fallback)",claude-opus-5-6-high,61.20,8.70,74.93,2.77,none,false,false
+4,"Claude Sonnet 5.6 (Max, Default Fallback)",claude-sonnet-5-6,59.31,9.83,71.60,9.40,free,true,false
+5,"Claude Fable 5.2 (Xhigh, Default Fallback)",claude-fable-5-2-xhigh,59.04,13.27,78.03,7.19,none,false,false
+6,GPT-6.3 Astra (Xhigh),gpt-6-3-astra-xhigh,58.93,20.27,65.17,21.14,none,false,false
 7,"Claude Opus 5.6 (Medium, Default Fallback)",claude-opus-5-6-medium,58.91,9.10,74.17,2.19,none,false,false
-8,"Claude Opus 5.6 (Low, Default Fallback)",claude-opus-5-6-low,58.71,9.37,74.17,2.09,none,false,false
-9,"Claude Fable 5.2 (High, Default Fallback)",claude-fable-5-2-high,58.05,13.20,77.23,4.18,none,false,false
-10,GPT-6.3 Astra (High),gpt-6-3-astra-high,57.64,19.70,62.80,7.26,none,false,false
-11,"Claude Sonnet 5.6 (Xhigh, Default Fallback)",claude-sonnet-5-6-xhigh,57.40,11.23,71.13,3.70,free,true,false
-12,Gemini 4 Neon (High),gemini-4-neon-high,56.83,5.63,59.40,23.94,none,false,false
-13,"Claude Sonnet 5.6 (High, Default Fallback)",claude-sonnet-5-6-high,54.25,11.53,70.57,2.21,free,true,false
-14,GPT-6.3 Astra (Medium),gpt-6-3-astra-medium,53.68,19.80,60.43,1.91,none,false,false
-15,"Claude Fable 5.2 (Medium, Default Fallback)",claude-fable-5-2-medium,53.64,13.47,76.97,3.25,none,false,false
-16,Gemini 4 Carbon (Medium),gemini-4-carbon-medium,53.47,2.17,48.93,13.83,none,false,false
-17,"Claude Fable 5.2 (Low, Default Fallback)",claude-fable-5-2-low,50.64,13.37,76.30,2.84,none,false,false
-18,Gemini 4 Neon (Medium),gemini-4-neon-medium,50.51,6.83,57.93,9.53,none,false,false
-19,Gemini 4 Carbon (Low),gemini-4-carbon-low,50.29,10.03,49.23,0.58,none,false,false
-20,Gemini Helium (High),gemini-helium-high,50.08,7.30,53.83,10.06,recommended,true,true
+8,"Claude Opus 5.6 (Low, Default Fallback)",claude-opus-5-6-low,58.71,9.37,74.17,2.10,none,false,false
+9,"Claude Fable 5.2 (High, Default Fallback)",claude-fable-5-2-high,58.05,13.20,77.23,4.22,none,false,false
+10,GPT-6.3 Astra (High),gpt-6-3-astra-high,57.64,19.70,62.80,7.71,none,false,false
+11,"Claude Sonnet 5.6 (Xhigh, Default Fallback)",claude-sonnet-5-6-xhigh,57.40,11.23,71.13,3.72,free,true,false
+12,Gemini 4 Neon (High),gemini-4-neon-high,56.83,5.63,59.40,24.55,none,false,false
+13,"Claude Sonnet 5.6 (High, Default Fallback)",claude-sonnet-5-6-high,54.25,11.53,70.57,2.22,free,true,false
+14,GPT-6.3 Astra (Medium),gpt-6-3-astra-medium,53.68,19.80,60.43,2.01,none,false,false
+15,"Claude Fable 5.2 (Medium, Default Fallback)",claude-fable-5-2-medium,53.64,13.47,76.97,3.34,none,false,false
+16,Gemini 4 Carbon (Medium),gemini-4-carbon-medium,53.47,2.17,48.93,14.48,none,false,false
+17,"Claude Fable 5.2 (Low, Default Fallback)",claude-fable-5-2-low,50.64,13.37,76.30,2.86,none,false,false
+18,Gemini 4 Neon (Medium),gemini-4-neon-medium,50.51,6.83,57.93,9.87,none,false,false
+19,Gemini 4 Carbon (Low),gemini-4-carbon-low,50.29,10.03,49.23,0.59,none,false,false
+20,Gemini Helium (High),gemini-helium-high,50.08,7.30,53.83,10.47,recommended,true,true
 21,"Claude Sonnet 5.6 (Medium, Default Fallback)",claude-sonnet-5-6-medium,49.07,12.93,69.70,1.54,free,true,false
-22,Gemini 4 Hydrogen (High),gemini-4-hydrogen-high,47.27,4.50,48.17,9.29,recommended,true,true
+22,Gemini 4 Hydrogen (High),gemini-4-hydrogen-high,47.27,4.50,48.17,9.51,recommended,true,true
 23,"Claude Sonnet 5.6 (Low, Default Fallback)",claude-sonnet-5-6-low,45.92,12.90,69.10,1.34,recommended,true,true
-24,Gemini Helium (Medium),gemini-helium-medium,39.92,9.37,52.87,2.37,free,true,false
-25,Qwen4 Max,qwen4-max,39.44,16.00,43.70,19.97,recommended,true,true
-26,Gemini 4 Neon (Low),gemini-4-neon-low,38.80,8.13,56.63,4.07,none,false,false
-27,GPT-6.1 Terra (High),gpt-6-1-terra-high,37.93,19.50,47.27,9.33,none,false,false
+24,Gemini Helium (Medium),gemini-helium-medium,39.92,9.37,52.87,2.43,free,true,false
+25,Qwen4 Max,qwen4-max,39.44,16.00,43.70,21.10,recommended,true,true
+26,Gemini 4 Neon (Low),gemini-4-neon-low,38.80,8.13,56.63,4.14,none,false,false
+27,GPT-6.1 Terra (High),gpt-6-1-terra-high,37.93,19.50,47.27,9.44,none,false,false
