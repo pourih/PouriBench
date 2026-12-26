@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "updated_at_utc": "2026-12-25T13:00:10Z",
+    "updated_at_utc": "2026-12-26T12:23:03Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "4b358b6e9091e95fa8f88f6d4871f934d6037638ffe40953836109925ccaa8aa",
+    "source_fingerprint": "40a2ce88c8d30ff9aca73dcee3fb7c1b53a4771b5751e50a1428a6f3578dc5a1",
     "quantiles": {
       "min_intelligence_index_quantile": 0.5,
       "min_accuracy_quantile": 0.435,
@@ -16,19 +16,19 @@
       "min_intelligence_index": 37.4,
       "min_accuracy_percentage": 43.7,
       "max_wrong_response_percentage": 20.3,
-      "max_eval_time_per_task_seconds": 24.6
+      "max_eval_time_per_task_seconds": 24.5
     },
     "counts": {
-      "raw_total": 227,
+      "raw_total": 228,
       "valid_total": 109,
       "deprecated_total": 70,
       "deprecated_skipped": 0,
-      "missing_metrics_skipped": 118,
+      "missing_metrics_skipped": 119,
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 27,
-      "excluded_total": 82,
+      "filtered_total": 26,
+      "excluded_total": 83,
       "free_filtered": 9,
       "recommended_filtered": 4,
       "free_all": 35,
@@ -37,6 +37,7 @@
     "warnings": [
       "Skipped 'Muse Wonder Full (Max)': missing evalTimePerTask.",
       "Skipped 'Kimi K3.2 Flash (Max)': missing evalTimePerTask.",
+      "Skipped 'Ling 3.3 Flash': missing evalTimePerTask.",
       "Skipped 'Claude Fable 5.1 (Low, Default Fallback)': missing intelligenceIndex.",
       "Skipped 'Apodex 1.1': missing intelligenceIndex.",
       "Skipped 'GPT-6.1 Sol (Xhigh)': missing intelligenceIndex.",
@@ -164,7 +165,7 @@
       "intelligence_index": 65.2297308162856,
       "wrong_response_percentage": 7.366666666666703,
       "accuracy_percentage": 76.2,
-      "eval_time_per_task": 19.622090781145143,
+      "eval_time_per_task": 19.57810799073182,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
@@ -180,7 +181,7 @@
       "intelligence_index": 62.0567375476528,
       "wrong_response_percentage": 8.633333333333297,
       "accuracy_percentage": 76.1,
-      "eval_time_per_task": 3.711749827413641,
+      "eval_time_per_task": 3.7899312869978514,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
@@ -196,7 +197,7 @@
       "intelligence_index": 61.2017898455013,
       "wrong_response_percentage": 8.700000000000017,
       "accuracy_percentage": 74.93333333333332,
-      "eval_time_per_task": 2.7691031363451986,
+      "eval_time_per_task": 2.8212277609482865,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
@@ -212,7 +213,7 @@
       "intelligence_index": 59.3083817933741,
       "wrong_response_percentage": 9.833333333333293,
       "accuracy_percentage": 71.6,
-      "eval_time_per_task": 9.400671698417527,
+      "eval_time_per_task": 9.380283284531425,
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
@@ -228,7 +229,7 @@
       "intelligence_index": 59.0355135616159,
       "wrong_response_percentage": 13.266666666666637,
       "accuracy_percentage": 78.03333333333333,
-      "eval_time_per_task": 7.1858073842036925,
+      "eval_time_per_task": 7.211542297076633,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
@@ -244,7 +245,7 @@
       "intelligence_index": 58.9294033955331,
       "wrong_response_percentage": 20.26666666666666,
       "accuracy_percentage": 65.16666666666666,
-      "eval_time_per_task": 21.141750790932168,
+      "eval_time_per_task": 21.54946948210899,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
@@ -260,7 +261,7 @@
       "intelligence_index": 58.9123694324357,
       "wrong_response_percentage": 9.099999999999966,
       "accuracy_percentage": 74.16666666666667,
-      "eval_time_per_task": 2.18646642240939,
+      "eval_time_per_task": 2.2091362655807583,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
@@ -276,7 +277,7 @@
       "intelligence_index": 58.7071304407288,
       "wrong_response_percentage": 9.366666666666674,
       "accuracy_percentage": 74.16666666666667,
-      "eval_time_per_task": 2.104842083238104,
+      "eval_time_per_task": 2.1229489402458026,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
@@ -292,7 +293,7 @@
       "intelligence_index": 58.0533971742478,
       "wrong_response_percentage": 13.200000000000031,
       "accuracy_percentage": 77.23333333333333,
-      "eval_time_per_task": 4.219821733304504,
+      "eval_time_per_task": 4.227207647395114,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
@@ -308,7 +309,7 @@
       "intelligence_index": 57.6399601431962,
       "wrong_response_percentage": 19.699999999999996,
       "accuracy_percentage": 62.8,
-      "eval_time_per_task": 7.709433322812462,
+      "eval_time_per_task": 7.516180135167577,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
@@ -324,29 +325,13 @@
       "intelligence_index": 57.3980468690018,
       "wrong_response_percentage": 11.233333333333341,
       "accuracy_percentage": 71.13333333333334,
-      "eval_time_per_task": 3.7197871158199107,
+      "eval_time_per_task": 3.718770799285561,
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
       "rank": 11
-    },
-    {
-      "id": "9b696f5b-b5d2-4b1f-9ed5-7c1446ec8421",
-      "slug": "gemini-4-neon-high",
-      "model_name": "Gemini 4 Neon (High)",
-      "deprecated": false,
-      "intelligence_index": 56.8318463351923,
-      "wrong_response_percentage": 5.633333333333297,
-      "accuracy_percentage": 59.4,
-      "eval_time_per_task": 24.546424773158538,
-      "is_free": false,
-      "is_recommended": false,
-      "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
-      "rank": 12
     },
     {
       "id": "4e04b9e9-385d-4660-8645-a29301d6eca6",
@@ -356,13 +341,13 @@
       "intelligence_index": 54.2498241094267,
       "wrong_response_percentage": 11.53333333333336,
       "accuracy_percentage": 70.56666666666666,
-      "eval_time_per_task": 2.2234014486907414,
+      "eval_time_per_task": 2.2179214214194745,
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 13
+      "rank": 12
     },
     {
       "id": "8bab92b8-d8af-4816-acd1-0e8620b7612c",
@@ -372,13 +357,13 @@
       "intelligence_index": 53.6787721354343,
       "wrong_response_percentage": 19.800000000000033,
       "accuracy_percentage": 60.43333333333333,
-      "eval_time_per_task": 2.0095767952053514,
+      "eval_time_per_task": 1.9639131795091034,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 14
+      "rank": 13
     },
     {
       "id": "0c9b4e05-9259-42cc-b40e-d6acbbeaa7e8",
@@ -388,13 +373,13 @@
       "intelligence_index": 53.638650087941,
       "wrong_response_percentage": 13.466666666666669,
       "accuracy_percentage": 76.96666666666667,
-      "eval_time_per_task": 3.3394056677277324,
+      "eval_time_per_task": 3.323805666385999,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 15
+      "rank": 14
     },
     {
       "id": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
@@ -404,13 +389,13 @@
       "intelligence_index": 53.4660820958358,
       "wrong_response_percentage": 2.166666666666636,
       "accuracy_percentage": 48.93333333333334,
-      "eval_time_per_task": 14.47587266167943,
+      "eval_time_per_task": 14.4391366949393,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 16
+      "rank": 15
     },
     {
       "id": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
@@ -420,13 +405,13 @@
       "intelligence_index": 50.6421645700685,
       "wrong_response_percentage": 13.366666666666696,
       "accuracy_percentage": 76.3,
-      "eval_time_per_task": 2.858618152002566,
+      "eval_time_per_task": 2.8506303025007664,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 17
+      "rank": 16
     },
     {
       "id": "2ba1a8f6-e052-4a33-b178-4db1e86157e4",
@@ -436,13 +421,13 @@
       "intelligence_index": 50.5078511325897,
       "wrong_response_percentage": 6.833333333333336,
       "accuracy_percentage": 57.93333333333334,
-      "eval_time_per_task": 9.86786235915585,
+      "eval_time_per_task": 9.931434126706764,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 18
+      "rank": 17
     },
     {
       "id": "b3866703-a9f7-4ea2-8f3f-b361c90aaf0e",
@@ -452,13 +437,13 @@
       "intelligence_index": 50.2886005279265,
       "wrong_response_percentage": 10.033333333333331,
       "accuracy_percentage": 49.233333333333334,
-      "eval_time_per_task": 0.5926044060609073,
+      "eval_time_per_task": 0.5950477534486383,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 19
+      "rank": 18
     },
     {
       "id": "2d6fe409-b577-4a78-9a14-1945c8bb47ce",
@@ -468,13 +453,13 @@
       "intelligence_index": 50.0758202059422,
       "wrong_response_percentage": 7.300000000000033,
       "accuracy_percentage": 53.833333333333336,
-      "eval_time_per_task": 10.473223679156316,
+      "eval_time_per_task": 10.5785643071499,
       "is_free": true,
       "is_recommended": true,
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 20
+      "rank": 19
     },
     {
       "id": "ba23f5c7-86e7-4292-913b-f6602720d8cd",
@@ -484,13 +469,13 @@
       "intelligence_index": 49.0657375386896,
       "wrong_response_percentage": 12.933333333333287,
       "accuracy_percentage": 69.69999999999999,
-      "eval_time_per_task": 1.5374773519888207,
+      "eval_time_per_task": 1.531289862669817,
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 21
+      "rank": 20
     },
     {
       "id": "dae0262d-26a4-44d1-925a-6f2731cbda6a",
@@ -500,13 +485,13 @@
       "intelligence_index": 47.2728301231341,
       "wrong_response_percentage": 4.499999999999972,
       "accuracy_percentage": 48.16666666666667,
-      "eval_time_per_task": 9.514800121338538,
+      "eval_time_per_task": 9.641366386306517,
       "is_free": true,
       "is_recommended": true,
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 22
+      "rank": 21
     },
     {
       "id": "16a28c51-9618-4dda-9924-da1c3a9aa219",
@@ -516,13 +501,13 @@
       "intelligence_index": 45.9235210984581,
       "wrong_response_percentage": 12.899999999999991,
       "accuracy_percentage": 69.1,
-      "eval_time_per_task": 1.3360366366432563,
+      "eval_time_per_task": 1.330971077441118,
       "is_free": true,
       "is_recommended": true,
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 23
+      "rank": 22
     },
     {
       "id": "93e0c33d-1f89-4533-897a-0ec4a428eabc",
@@ -532,13 +517,13 @@
       "intelligence_index": 39.9245351842949,
       "wrong_response_percentage": 9.36666666666666,
       "accuracy_percentage": 52.86666666666666,
-      "eval_time_per_task": 2.4293716872192412,
+      "eval_time_per_task": 2.4045375643412146,
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 24
+      "rank": 23
     },
     {
       "id": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
@@ -548,13 +533,13 @@
       "intelligence_index": 39.4395314368925,
       "wrong_response_percentage": 16.000000000000004,
       "accuracy_percentage": 43.7,
-      "eval_time_per_task": 21.101639828733955,
+      "eval_time_per_task": 20.952853135539577,
       "is_free": true,
       "is_recommended": true,
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 25
+      "rank": 24
     },
     {
       "id": "09fea5f5-7217-452d-b693-fcca01e07bdf",
@@ -564,13 +549,13 @@
       "intelligence_index": 38.7964784032115,
       "wrong_response_percentage": 8.133333333333333,
       "accuracy_percentage": 56.63333333333333,
-      "eval_time_per_task": 4.137780358488516,
+      "eval_time_per_task": 4.065846071304334,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 26
+      "rank": 25
     },
     {
       "id": "ea3e1f50-f62d-41d2-849a-9af0413e4d37",
@@ -580,13 +565,13 @@
       "intelligence_index": 37.9312786790921,
       "wrong_response_percentage": 19.499999999999964,
       "accuracy_percentage": 47.266666666666666,
-      "eval_time_per_task": 9.438152409610133,
+      "eval_time_per_task": 9.078935614834862,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 27
+      "rank": 26
     }
   ]
 }
