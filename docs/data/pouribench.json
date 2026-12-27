@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "updated_at_utc": "2026-12-27T19:12:56Z",
+    "updated_at_utc": "2026-12-27T19:19:11Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "79c81126ab43f2b4608b28e21993160839902c7434b4f283fbb8e438dc778c1c",
+    "source_fingerprint": "c3b14f5af5fa8174ec0dfcc946aa658dd3a3a7ef6d88e9633320d7594db2a319",
     "quantiles": {
       "min_intelligence_index_quantile": 0.5,
       "min_accuracy_quantile": 0.5,
@@ -35,7 +35,6 @@
       "recommended_all": 4
     },
     "warnings": [
-      "Config file pouribench_config.json not found; using built-in defaults.",
       "Skipped 'Muse Wonder Full (Max)': missing evalTimePerTask.",
       "Skipped 'Kimi K3.2 Flash (Max)': missing evalTimePerTask.",
       "Skipped 'Ling 3.3 Flash': missing evalTimePerTask.",
