@@ -1,7 +1,7 @@
 {
-  "min_intelligence_index_quantile": 0.01,
-  "min_accuracy_quantile": 0.50,
-  "max_hallucination_rate_quantile": 0.50,
-  "max_eval_time_quantile": 0.50,
+  "min_intelligence_index_quantile": 0.33,
+  "min_accuracy_quantile": 0.33,
+  "max_hallucination_rate_quantile": 0.67,
+  "max_eval_time_quantile": 0.67,
   "include_deprecated": true
 }
