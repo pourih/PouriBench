@@ -30,7 +30,7 @@ OMNISCIENCE_API_URL = "https://artificialanalysis.ai/api/evaluations/omniscience
 DEFAULT_CONFIG = {
     "min_intelligence_index_quantile": 0.5,
     "min_accuracy_quantile": 0.5,
-    "max_wrong_response_quantile": 0.5,
+    "max_hallucination_rate_quantile": 0.5,
     "max_eval_time_quantile": 0.5,
     "include_deprecated": True,
 }
@@ -44,7 +44,7 @@ JSON_EPSILON = 1e-6
 class AppConfig:
     min_intelligence_index_quantile: float
     min_accuracy_quantile: float
-    max_wrong_response_quantile: float
+    max_hallucination_rate_quantile: float
     max_eval_time_quantile: float
     include_deprecated: bool
 
@@ -135,8 +135,8 @@ def load_config(path: Path) -> tuple[AppConfig, list[str], bytes]:
         min_accuracy_quantile=validate_quantile(
             "min_accuracy_quantile", raw["min_accuracy_quantile"]
         ),
-        max_wrong_response_quantile=validate_quantile(
-            "max_wrong_response_quantile", raw["max_wrong_response_quantile"]
+        max_hallucination_rate_quantile=validate_quantile(
+            "max_hallucination_rate_quantile", raw["max_hallucination_rate_quantile"]
         ),
         max_eval_time_quantile=validate_quantile(
             "max_eval_time_quantile", raw["max_eval_time_quantile"]
@@ -284,13 +284,16 @@ def parse_models(raw_items: list, include_deprecated: bool) -> tuple[list[dict],
 
         raw_intel = item.get("intelligenceIndex")
         raw_eval_time = item.get("evalTimePerTask")
-        if raw_intel is None or raw_eval_time is None:
+        raw_halluc = item.get("hallucinationRate")
+        if raw_intel is None or raw_eval_time is None or raw_halluc is None:
             stats.missing_metrics_skipped += 1
             missing = []
             if raw_intel is None:
                 missing.append("intelligenceIndex")
             if raw_eval_time is None:
                 missing.append("evalTimePerTask")
+            if raw_halluc is None:
+                missing.append("hallucinationRate")
             warn_once(f"Skipped '{model_name}': missing {', '.join(missing)}.")
             continue
 
@@ -304,9 +307,15 @@ def parse_models(raw_items: list, include_deprecated: bool) -> tuple[list[dict],
             warn_once(f"Skipped '{model_name}': invalid evalTimePerTask ({raw_eval_time!r}).")
             continue
 
+        if not is_real_number(raw_halluc) or float(raw_halluc) < 0.0 or float(raw_halluc) > 1.0:
+            stats.invalid_skipped += 1
+            warn_once(f"Skipped '{model_name}': invalid hallucinationRate ({raw_halluc!r}).")
+            continue
+
         intelligence_index = float(raw_intel)
         eval_time_per_task = float(raw_eval_time)
-        _, acc_pct, wrong_pct = validated
+        hallucination_rate_pct = float(raw_halluc) * 100.0
+        _, acc_pct, _ = validated
         model_id = extract_model_id(item)
         slug = clean_slug(item.get("slug"))
         norm_name = normalize_text(model_name)
@@ -320,7 +329,7 @@ def parse_models(raw_items: list, include_deprecated: bool) -> tuple[list[dict],
         if existing is not None:
             stats.duplicates_skipped += 1
             if (
-                abs(existing["wrong_response_percentage"] - wrong_pct) > 0.05
+                abs(existing["hallucination_rate_percentage"] - hallucination_rate_pct) > 0.05
                 or abs(existing["accuracy_percentage"] - acc_pct) > 0.05
                 or abs(existing["intelligence_index"] - intelligence_index) > 0.05
                 or abs(existing["eval_time_per_task"] - eval_time_per_task) > 0.05
@@ -328,9 +337,10 @@ def parse_models(raw_items: list, include_deprecated: bool) -> tuple[list[dict],
                 stats.conflicts_ignored += 1
                 warn_once(
                     f"Conflicting duplicate for '{model_name}' "
-                    f"(kept index={existing['intelligence_index']:.2f}, wrong={existing['wrong_response_percentage']:.2f}, "
+                    f"(kept index={existing['intelligence_index']:.2f}, "
+                    f"halluc={existing['hallucination_rate_percentage']:.2f}, "
                     f"right={existing['accuracy_percentage']:.2f}, time={existing['eval_time_per_task']:.2f}s; "
-                    f"ignored index={intelligence_index:.2f}, wrong={wrong_pct:.2f}, "
+                    f"ignored index={intelligence_index:.2f}, halluc={hallucination_rate_pct:.2f}, "
                     f"right={acc_pct:.2f}, time={eval_time_per_task:.2f}s)."
                 )
             continue
@@ -347,7 +357,7 @@ def parse_models(raw_items: list, include_deprecated: bool) -> tuple[list[dict],
             "model_name": model_name,
             "deprecated": is_deprecated,
             "intelligence_index": intelligence_index,
-            "wrong_response_percentage": wrong_pct,
+            "hallucination_rate_percentage": hallucination_rate_pct,
             "accuracy_percentage": acc_pct,
             "eval_time_per_task": eval_time_per_task,
         }
@@ -364,15 +374,14 @@ def parse_models(raw_items: list, include_deprecated: bool) -> tuple[list[dict],
 def compute_quantile(values: list[float], quantile: float) -> float:
     sorted_vals = sorted(values)
     if len(sorted_vals) == 1:
-        val = sorted_vals[0]
+        val = float(sorted_vals[0])
     else:
         pos = quantile * (len(sorted_vals) - 1)
         lo = math.floor(pos)
         hi = math.ceil(pos)
         frac = pos - lo
-        val = sorted_vals[lo] + frac * (sorted_vals[hi] - sorted_vals[lo])
-    rounded = round(val, 1)
-    return 0.0 if rounded == 0.0 else rounded
+        val = float(sorted_vals[lo] + frac * (sorted_vals[hi] - sorted_vals[lo]))
+    return 0.0 if val == 0.0 else val
 
 
 def compute_thresholds(rows: list[dict], config: AppConfig) -> dict[str, float]:
@@ -383,8 +392,8 @@ def compute_thresholds(rows: list[dict], config: AppConfig) -> dict[str, float]:
         "min_accuracy_percentage": compute_quantile(
             [r["accuracy_percentage"] for r in rows], config.min_accuracy_quantile
         ),
-        "max_wrong_response_percentage": compute_quantile(
-            [r["wrong_response_percentage"] for r in rows], config.max_wrong_response_quantile
+        "max_hallucination_rate_percentage": compute_quantile(
+            [r["hallucination_rate_percentage"] for r in rows], config.max_hallucination_rate_quantile
         ),
         "max_eval_time_per_task_seconds": compute_quantile(
             [r["eval_time_per_task"] for r in rows], config.max_eval_time_quantile
@@ -421,7 +430,7 @@ def match_model_entries(rows: list[dict], entries: list[str], filename: str) -> 
 def ranking_sort_key(row: dict) -> tuple:
     return (
         -row["intelligence_index"],
-        row["wrong_response_percentage"],
+        row["hallucination_rate_percentage"],
         row["eval_time_per_task"],
         -row["accuracy_percentage"],
         row["model_name"].lower(),
@@ -444,8 +453,8 @@ def enrich_and_sort(
         failed_rules: list[str] = []
         if row["intelligence_index"] < thresholds["min_intelligence_index"]:
             failed_rules.append("Intelligence Index")
-        if row["wrong_response_percentage"] > thresholds["max_wrong_response_percentage"]:
-            failed_rules.append("Wrong Response (%)")
+        if row["hallucination_rate_percentage"] > thresholds["max_hallucination_rate_percentage"]:
+            failed_rules.append("Hallucination Rate (%)")
         if row["accuracy_percentage"] < thresholds["min_accuracy_percentage"]:
             failed_rules.append("Right Response (%)")
         if row["eval_time_per_task"] > thresholds["max_eval_time_per_task_seconds"]:
@@ -550,7 +559,7 @@ def write_csv(rows: list[dict], path: Path) -> None:
                     "Model",
                     "Slug",
                     "Intelligence Index",
-                    "Wrong Response (%)",
+                    "Hallucination Rate (%)",
                     "Right Response (%)",
                     "Eval Time per Task (s)",
                     "Highlight",
@@ -565,7 +574,7 @@ def write_csv(rows: list[dict], path: Path) -> None:
                         row["model_name"],
                         row["slug"] or "",
                         f"{row['intelligence_index']:.2f}",
-                        f"{row['wrong_response_percentage']:.2f}",
+                        f"{row['hallucination_rate_percentage']:.2f}",
                         f"{row['accuracy_percentage']:.2f}",
                         f"{row['eval_time_per_task']:.2f}",
                         row["highlight"],
@@ -635,7 +644,7 @@ def run(force: bool = False) -> None:
         "quantiles": {
             "min_intelligence_index_quantile": config.min_intelligence_index_quantile,
             "min_accuracy_quantile": config.min_accuracy_quantile,
-            "max_wrong_response_quantile": config.max_wrong_response_quantile,
+            "max_hallucination_rate_quantile": config.max_hallucination_rate_quantile,
             "max_eval_time_quantile": config.max_eval_time_quantile,
         },
         "include_deprecated": config.include_deprecated,
