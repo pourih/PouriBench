@@ -13,7 +13,7 @@ const DEFAULT_SORT_DIR = {
   rank: "asc",
   model_name: "asc",
   intelligence_index: "desc",
-  wrong_response_percentage: "asc",
+  hallucination_rate_percentage: "asc",
   accuracy_percentage: "desc",
   eval_time_per_task: "asc",
 };
@@ -29,6 +29,10 @@ const searchInput = document.getElementById("search-input");
 const filterFree = document.getElementById("filter-free");
 const filterRecommended = document.getElementById("filter-recommended");
 const headerCells = Array.from(document.querySelectorAll("th[data-sort]"));
+
+function formatThreshold(value, decimals = 1) {
+  return Number.isFinite(value) ? Number(value).toFixed(decimals) : "-";
+}
 
 function showStatus(message) {
   statusBanner.textContent = message;
@@ -83,28 +87,28 @@ function renderSummary(metadata) {
   summaryGrid.appendChild(
     createSummaryCard(
       "Min Intelligence Index",
-      `>= ${thresholds.min_intelligence_index ?? "-"}`,
+      `>= ${formatThreshold(thresholds.min_intelligence_index)}`,
       `Quantile: ${quantiles.min_intelligence_index_quantile ?? "-"}`
     )
   );
   summaryGrid.appendChild(
     createSummaryCard(
-      "Max Wrong Response",
-      `<= ${thresholds.max_wrong_response_percentage ?? "-"}%`,
-      `Quantile: ${quantiles.max_wrong_response_quantile ?? "-"}`
+      "Max Hallucination Rate",
+      `<= ${formatThreshold(thresholds.max_hallucination_rate_percentage)}%`,
+      `Quantile: ${quantiles.max_hallucination_rate_quantile ?? "-"}`
     )
   );
   summaryGrid.appendChild(
     createSummaryCard(
       "Min Right Response",
-      `>= ${thresholds.min_accuracy_percentage ?? "-"}%`,
+      `>= ${formatThreshold(thresholds.min_accuracy_percentage)}%`,
       `Quantile: ${quantiles.min_accuracy_quantile ?? "-"}`
     )
   );
   summaryGrid.appendChild(
     createSummaryCard(
       "Max Eval Time",
-      `<= ${thresholds.max_eval_time_per_task_seconds ?? "-"}s`,
+      `<= ${formatThreshold(thresholds.max_eval_time_per_task_seconds)}s`,
       `Quantile: ${quantiles.max_eval_time_quantile ?? "-"}`
     )
   );
@@ -208,7 +212,7 @@ function renderTable() {
 
     for (const metricKey of [
       "intelligence_index",
-      "wrong_response_percentage",
+      "hallucination_rate_percentage",
       "accuracy_percentage",
       "eval_time_per_task",
     ]) {
