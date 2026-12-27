@@ -1,21 +1,21 @@
 {
   "metadata": {
-    "updated_at_utc": "2026-12-27T19:32:53Z",
+    "updated_at_utc": "2026-12-27T19:38:59Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "8dd7e5feb2724567a4305b2110465c94bda1fd8e924545816cc8b8e3ae441118",
+    "source_fingerprint": "654358a363a8142af39acd170f6a184760650083121466c61d4630f7a93fca87",
     "quantiles": {
       "min_intelligence_index_quantile": 0.5,
       "min_accuracy_quantile": 0.5,
-      "max_hallucination_rate_quantile": 0.5,
+      "max_hallucination_rate_quantile": 0.55,
       "max_eval_time_quantile": 0.75
     },
     "include_deprecated": true,
     "computed_thresholds": {
       "min_intelligence_index": 37.4344274081691,
       "min_accuracy_percentage": 47.43333333333333,
-      "max_hallucination_rate_percentage": 40.380859375,
+      "max_hallucination_rate_percentage": 42.122251060057465,
       "max_eval_time_per_task_seconds": 24.904877841427147
     },
     "counts": {
@@ -27,10 +27,10 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 17,
-      "excluded_total": 92,
-      "free_filtered": 6,
-      "recommended_filtered": 2,
+      "filtered_total": 18,
+      "excluded_total": 91,
+      "free_filtered": 7,
+      "recommended_filtered": 3,
       "free_all": 35,
       "recommended_all": 4
     },
@@ -382,6 +382,22 @@
       "rank": 14
     },
     {
+      "id": "16a28c51-9618-4dda-9924-da1c3a9aa219",
+      "slug": "claude-sonnet-5-6-low",
+      "model_name": "Claude Sonnet 5.6 (Low, Default Fallback)",
+      "deprecated": false,
+      "intelligence_index": 45.9235210984581,
+      "hallucination_rate_percentage": 41.74757281553398,
+      "accuracy_percentage": 69.1,
+      "eval_time_per_task": 1.330971077441118,
+      "is_free": true,
+      "is_recommended": true,
+      "highlight": "recommended",
+      "passes_all": true,
+      "failed_rules": [],
+      "rank": 15
+    },
+    {
       "id": "e8d443ba-8aca-4830-a186-ae869bb9c6fe",
       "slug": "gpt-6-1-terra-xhigh",
       "model_name": "GPT-6.1 Terra (Xhigh)",
@@ -395,7 +411,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 15
+      "rank": 16
     },
     {
       "id": "93e0c33d-1f89-4533-897a-0ec4a428eabc",
@@ -411,7 +427,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 16
+      "rank": 17
     },
     {
       "id": "09fea5f5-7217-452d-b693-fcca01e07bdf",
@@ -427,7 +443,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 17
+      "rank": 18
     }
   ]
 }

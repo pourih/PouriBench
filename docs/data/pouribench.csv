@@ -13,6 +13,7 @@ Rank,Model,Slug,Intelligence Index,Hallucination Rate (%),Right Response (%),Eva
 12,Gemini 4 Carbon (Low),gemini-4-carbon-low,50.29,19.76,49.23,0.60,none,false,false
 13,Gemini Helium (High),gemini-helium-high,50.08,15.81,53.83,10.58,recommended,true,true
 14,Gemini 4 Hydrogen (High),gemini-4-hydrogen-high,47.27,8.68,48.17,9.64,recommended,true,true
-15,GPT-6.1 Terra (Xhigh),gpt-6-1-terra-xhigh,41.07,36.75,48.03,24.90,none,false,false
-16,Gemini Helium (Medium),gemini-helium-medium,39.92,19.87,52.87,2.40,free,true,false
-17,Gemini 4 Neon (Low),gemini-4-neon-low,38.80,18.75,56.63,4.07,none,false,false
+15,"Claude Sonnet 5.6 (Low, Default Fallback)",claude-sonnet-5-6-low,45.92,41.75,69.10,1.33,recommended,true,true
+16,GPT-6.1 Terra (Xhigh),gpt-6-1-terra-xhigh,41.07,36.75,48.03,24.90,none,false,false
+17,Gemini Helium (Medium),gemini-helium-medium,39.92,19.87,52.87,2.40,free,true,false
+18,Gemini 4 Neon (Low),gemini-4-neon-low,38.80,18.75,56.63,4.07,none,false,false
