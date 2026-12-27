@@ -15,5 +15,5 @@ Rank,Model,Slug,Intelligence Index,Hallucination Rate (%),Right Response (%),Eva
 14,"Claude Sonnet 5.6 (Low, Default Fallback)",claude-sonnet-5-6-low,45.92,41.75,69.10,1.33,recommended,true,true
 15,Gemini Helium (Medium),gemini-helium-medium,39.92,19.87,52.87,2.40,free,true,false
 16,Gemini 4 Neon (Low),gemini-4-neon-low,38.80,18.75,56.63,4.07,none,false,false
-17,Step 5,step-5,36.55,36.10,50.13,14.95,free,true,false
+17,Step 5,step-5,36.55,36.10,50.13,14.95,recommended,true,true
 18,Gemini 4 Hydrogen (Medium),gemini-4-hydrogen-medium,36.39,12.45,48.33,5.85,free,true,false
