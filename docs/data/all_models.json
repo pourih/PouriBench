@@ -1,22 +1,22 @@
 {
   "metadata": {
-    "updated_at_utc": "2026-12-27T16:34:21Z",
+    "updated_at_utc": "2026-12-27T19:12:56Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "9b49863860ae9b22c6ab038aeafe3aa26506084aa306a9fee127c889ae759ffe",
+    "source_fingerprint": "79c81126ab43f2b4608b28e21993160839902c7434b4f283fbb8e438dc778c1c",
     "quantiles": {
       "min_intelligence_index_quantile": 0.5,
-      "min_accuracy_quantile": 0.4,
-      "max_wrong_response_quantile": 0.5,
-      "max_eval_time_quantile": 0.75
+      "min_accuracy_quantile": 0.5,
+      "max_hallucination_rate_quantile": 0.5,
+      "max_eval_time_quantile": 0.5
     },
     "include_deprecated": true,
     "computed_thresholds": {
-      "min_intelligence_index": 37.4,
-      "min_accuracy_percentage": 40.8,
-      "max_wrong_response_percentage": 20.3,
-      "max_eval_time_per_task_seconds": 24.9
+      "min_intelligence_index": 37.4344274081691,
+      "min_accuracy_percentage": 47.43333333333333,
+      "max_hallucination_rate_percentage": 40.380859375,
+      "max_eval_time_per_task_seconds": 9.380283284531425
     },
     "counts": {
       "raw_total": 228,
@@ -27,14 +27,15 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 27,
-      "excluded_total": 82,
-      "free_filtered": 9,
-      "recommended_filtered": 4,
+      "filtered_total": 10,
+      "excluded_total": 99,
+      "free_filtered": 4,
+      "recommended_filtered": 0,
       "free_all": 35,
       "recommended_all": 4
     },
     "warnings": [
+      "Config file pouribench_config.json not found; using built-in defaults.",
       "Skipped 'Muse Wonder Full (Max)': missing evalTimePerTask.",
       "Skipped 'Kimi K3.2 Flash (Max)': missing evalTimePerTask.",
       "Skipped 'Ling 3.3 Flash': missing evalTimePerTask.",
@@ -163,14 +164,16 @@
       "model_name": "Claude Opus 5.6 (Max, Default Fallback)",
       "deprecated": false,
       "intelligence_index": 65.2297308162856,
-      "wrong_response_percentage": 7.366666666666703,
+      "hallucination_rate_percentage": 30.952380952380953,
       "accuracy_percentage": 76.2,
       "eval_time_per_task": 19.57810799073182,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Eval Time per Task (s)"
+      ],
       "rank": 1
     },
     {
@@ -179,7 +182,7 @@
       "model_name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
       "deprecated": false,
       "intelligence_index": 62.0567375476528,
-      "wrong_response_percentage": 8.633333333333297,
+      "hallucination_rate_percentage": 36.122733612273365,
       "accuracy_percentage": 76.1,
       "eval_time_per_task": 3.7899312869978514,
       "is_free": false,
@@ -195,7 +198,7 @@
       "model_name": "Claude Fable 5.2 (Max, Default Fallback)",
       "deprecated": false,
       "intelligence_index": 61.8857992847575,
-      "wrong_response_percentage": 12.366666666666646,
+      "hallucination_rate_percentage": 59.26517571884984,
       "accuracy_percentage": 79.13333333333334,
       "eval_time_per_task": 50.52170384510552,
       "is_free": false,
@@ -203,6 +206,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 3
@@ -213,7 +217,7 @@
       "model_name": "GPT-6.3 Astra (Max)",
       "deprecated": false,
       "intelligence_index": 61.4582919833131,
-      "wrong_response_percentage": 22.166666666666657,
+      "hallucination_rate_percentage": 64.0038498556304,
       "accuracy_percentage": 65.36666666666666,
       "eval_time_per_task": 108.32527992433397,
       "is_free": false,
@@ -221,7 +225,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 4
@@ -232,7 +236,7 @@
       "model_name": "Claude Opus 5.6 (High, Default Fallback)",
       "deprecated": false,
       "intelligence_index": 61.2017898455013,
-      "wrong_response_percentage": 8.700000000000017,
+      "hallucination_rate_percentage": 34.70744680851064,
       "accuracy_percentage": 74.93333333333332,
       "eval_time_per_task": 2.8212277609482865,
       "is_free": false,
@@ -248,7 +252,7 @@
       "model_name": "GPT-6.3 Astra (Persistent)",
       "deprecated": false,
       "intelligence_index": 60.7478498983591,
-      "wrong_response_percentage": 22.400000000000034,
+      "hallucination_rate_percentage": 66.33761105626851,
       "accuracy_percentage": 66.23333333333333,
       "eval_time_per_task": 135.1057760854847,
       "is_free": false,
@@ -256,7 +260,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 6
@@ -267,7 +271,7 @@
       "model_name": "Gemini 4 Neon (Xhigh)",
       "deprecated": false,
       "intelligence_index": 59.3904493611637,
-      "wrong_response_percentage": 5.699999999999967,
+      "hallucination_rate_percentage": 14.418212478920742,
       "accuracy_percentage": 60.46666666666667,
       "eval_time_per_task": 193.99602541479197,
       "is_free": false,
@@ -285,7 +289,7 @@
       "model_name": "Claude Sonnet 5.6 (Max, Default Fallback)",
       "deprecated": false,
       "intelligence_index": 59.3083817933741,
-      "wrong_response_percentage": 9.833333333333293,
+      "hallucination_rate_percentage": 34.624413145539904,
       "accuracy_percentage": 71.6,
       "eval_time_per_task": 9.380283284531425,
       "is_free": true,
@@ -301,14 +305,16 @@
       "model_name": "Claude Fable 5.2 (Xhigh, Default Fallback)",
       "deprecated": false,
       "intelligence_index": 59.0355135616159,
-      "wrong_response_percentage": 13.266666666666637,
+      "hallucination_rate_percentage": 60.39453717754173,
       "accuracy_percentage": 78.03333333333333,
       "eval_time_per_task": 7.211542297076633,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 9
     },
     {
@@ -317,14 +323,17 @@
       "model_name": "GPT-6.3 Astra (Xhigh)",
       "deprecated": false,
       "intelligence_index": 58.9294033955331,
-      "wrong_response_percentage": 20.26666666666666,
+      "hallucination_rate_percentage": 58.18181818181818,
       "accuracy_percentage": 65.16666666666666,
       "eval_time_per_task": 21.54946948210899,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)",
+        "Eval Time per Task (s)"
+      ],
       "rank": 10
     },
     {
@@ -333,7 +342,7 @@
       "model_name": "Claude Opus 5.6 (Medium, Default Fallback)",
       "deprecated": false,
       "intelligence_index": 58.9123694324357,
-      "wrong_response_percentage": 9.099999999999966,
+      "hallucination_rate_percentage": 35.225806451612904,
       "accuracy_percentage": 74.16666666666667,
       "eval_time_per_task": 2.2091362655807583,
       "is_free": false,
@@ -349,7 +358,7 @@
       "model_name": "Claude Opus 5.6 (Low, Default Fallback)",
       "deprecated": false,
       "intelligence_index": 58.7071304407288,
-      "wrong_response_percentage": 9.366666666666674,
+      "hallucination_rate_percentage": 36.25806451612903,
       "accuracy_percentage": 74.16666666666667,
       "eval_time_per_task": 2.1229489402458026,
       "is_free": false,
@@ -365,14 +374,16 @@
       "model_name": "Claude Fable 5.2 (High, Default Fallback)",
       "deprecated": false,
       "intelligence_index": 58.0533971742478,
-      "wrong_response_percentage": 13.200000000000031,
+      "hallucination_rate_percentage": 57.979502196193266,
       "accuracy_percentage": 77.23333333333333,
       "eval_time_per_task": 4.227207647395114,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 13
     },
     {
@@ -381,14 +392,16 @@
       "model_name": "GPT-6.3 Astra (High)",
       "deprecated": false,
       "intelligence_index": 57.6399601431962,
-      "wrong_response_percentage": 19.699999999999996,
+      "hallucination_rate_percentage": 52.956989247311824,
       "accuracy_percentage": 62.8,
       "eval_time_per_task": 7.516180135167577,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 14
     },
     {
@@ -397,7 +410,7 @@
       "model_name": "Claude Sonnet 5.6 (Xhigh, Default Fallback)",
       "deprecated": false,
       "intelligence_index": 57.3980468690018,
-      "wrong_response_percentage": 11.233333333333341,
+      "hallucination_rate_percentage": 38.91454965357968,
       "accuracy_percentage": 71.13333333333334,
       "eval_time_per_task": 3.718770799285561,
       "is_free": true,
@@ -413,14 +426,16 @@
       "model_name": "Gemini 4 Neon (High)",
       "deprecated": false,
       "intelligence_index": 56.8318463351923,
-      "wrong_response_percentage": 5.633333333333297,
+      "hallucination_rate_percentage": 13.875205254515599,
       "accuracy_percentage": 59.4,
       "eval_time_per_task": 24.7601923229143,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Eval Time per Task (s)"
+      ],
       "rank": 16
     },
     {
@@ -429,7 +444,7 @@
       "model_name": "Gemini 4 Carbon (High)",
       "deprecated": false,
       "intelligence_index": 55.3158529821156,
-      "wrong_response_percentage": 4.766666666666666,
+      "hallucination_rate_percentage": 11.421725239616613,
       "accuracy_percentage": 58.266666666666666,
       "eval_time_per_task": 152.64777544951204,
       "is_free": false,
@@ -447,7 +462,7 @@
       "model_name": "Gemini Helium (Xhigh)",
       "deprecated": false,
       "intelligence_index": 55.3116012239496,
-      "wrong_response_percentage": 7.96666666666664,
+      "hallucination_rate_percentage": 18.078668683812403,
       "accuracy_percentage": 55.93333333333334,
       "eval_time_per_task": 128.45007311863534,
       "is_free": true,
@@ -465,7 +480,7 @@
       "model_name": "Claude Opus 5.5 (Max, Default Fallback)",
       "deprecated": true,
       "intelligence_index": 55.1326026904028,
-      "wrong_response_percentage": 17.366666666666703,
+      "hallucination_rate_percentage": 50.33816425120773,
       "accuracy_percentage": 65.5,
       "eval_time_per_task": 77.45849631812729,
       "is_free": false,
@@ -473,6 +488,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 19
@@ -483,7 +499,7 @@
       "model_name": "Claude Sonnet 5.6 (High, Default Fallback)",
       "deprecated": false,
       "intelligence_index": 54.2498241094267,
-      "wrong_response_percentage": 11.53333333333336,
+      "hallucination_rate_percentage": 39.1845979614949,
       "accuracy_percentage": 70.56666666666666,
       "eval_time_per_task": 2.2179214214194745,
       "is_free": true,
@@ -499,7 +515,7 @@
       "model_name": "GPT-6.2 Sol (Max)",
       "deprecated": false,
       "intelligence_index": 53.8089402758824,
-      "wrong_response_percentage": 21.266666666666623,
+      "hallucination_rate_percentage": 55.43006081668115,
       "accuracy_percentage": 61.633333333333326,
       "eval_time_per_task": 79.99303744015887,
       "is_free": false,
@@ -507,7 +523,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 21
@@ -518,14 +534,16 @@
       "model_name": "GPT-6.3 Astra (Medium)",
       "deprecated": false,
       "intelligence_index": 53.6787721354343,
-      "wrong_response_percentage": 19.800000000000033,
+      "hallucination_rate_percentage": 50.042122999157534,
       "accuracy_percentage": 60.43333333333333,
       "eval_time_per_task": 1.9639131795091034,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 22
     },
     {
@@ -534,14 +552,16 @@
       "model_name": "Claude Fable 5.2 (Medium, Default Fallback)",
       "deprecated": false,
       "intelligence_index": 53.638650087941,
-      "wrong_response_percentage": 13.466666666666669,
+      "hallucination_rate_percentage": 58.465991316931984,
       "accuracy_percentage": 76.96666666666667,
       "eval_time_per_task": 3.323805666385999,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 23
     },
     {
@@ -550,7 +570,7 @@
       "model_name": "Claude Opus 5.5 (Xhigh, Default Fallback)",
       "deprecated": true,
       "intelligence_index": 53.5729037882185,
-      "wrong_response_percentage": 22.400000000000034,
+      "hallucination_rate_percentage": 64.99032882011605,
       "accuracy_percentage": 65.53333333333333,
       "eval_time_per_task": 6.166564209919689,
       "is_free": false,
@@ -558,7 +578,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Wrong Response (%)"
+        "Hallucination Rate (%)"
       ],
       "rank": 24
     },
@@ -568,14 +588,16 @@
       "model_name": "Gemini 4 Carbon (Medium)",
       "deprecated": false,
       "intelligence_index": 53.4660820958358,
-      "wrong_response_percentage": 2.166666666666636,
+      "hallucination_rate_percentage": 4.242819843342036,
       "accuracy_percentage": 48.93333333333334,
       "eval_time_per_task": 14.4391366949393,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Eval Time per Task (s)"
+      ],
       "rank": 25
     },
     {
@@ -584,7 +606,7 @@
       "model_name": "Claude Sonnet 5.5 (Max, Default Fallback)",
       "deprecated": true,
       "intelligence_index": 52.2018477095094,
-      "wrong_response_percentage": 20.999999999999968,
+      "hallucination_rate_percentage": 43.269230769230774,
       "accuracy_percentage": 51.46666666666667,
       "eval_time_per_task": 98.50722090762228,
       "is_free": true,
@@ -592,7 +614,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 26
@@ -603,7 +625,7 @@
       "model_name": "GPT-6.2 Sol (Xhigh)",
       "deprecated": false,
       "intelligence_index": 51.7941421673906,
-      "wrong_response_percentage": 22.099999999999994,
+      "hallucination_rate_percentage": 56.234096692111954,
       "accuracy_percentage": 60.699999999999996,
       "eval_time_per_task": 29.152730639593184,
       "is_free": false,
@@ -611,7 +633,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 27
@@ -622,7 +644,7 @@
       "model_name": "GPT-6.2 Sol (High)",
       "deprecated": false,
       "intelligence_index": 51.0594778465979,
-      "wrong_response_percentage": 23.133333333333333,
+      "hallucination_rate_percentage": 59.98271391529818,
       "accuracy_percentage": 61.43333333333333,
       "eval_time_per_task": 9.505142279572246,
       "is_free": false,
@@ -630,7 +652,8 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Wrong Response (%)"
+        "Hallucination Rate (%)",
+        "Eval Time per Task (s)"
       ],
       "rank": 28
     },
@@ -640,7 +663,7 @@
       "model_name": "Gemini 4 Hydrogen (Xhigh)",
       "deprecated": false,
       "intelligence_index": 50.8867628376171,
-      "wrong_response_percentage": 4.199999999999967,
+      "hallucination_rate_percentage": 8.47913862718708,
       "accuracy_percentage": 50.46666666666667,
       "eval_time_per_task": 103.43218170403591,
       "is_free": true,
@@ -658,14 +681,16 @@
       "model_name": "Claude Fable 5.2 (Low, Default Fallback)",
       "deprecated": false,
       "intelligence_index": 50.6421645700685,
-      "wrong_response_percentage": 13.366666666666696,
+      "hallucination_rate_percentage": 56.399437412095644,
       "accuracy_percentage": 76.3,
       "eval_time_per_task": 2.8506303025007664,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 30
     },
     {
@@ -674,14 +699,16 @@
       "model_name": "Gemini 4 Neon (Medium)",
       "deprecated": false,
       "intelligence_index": 50.5078511325897,
-      "wrong_response_percentage": 6.833333333333336,
+      "hallucination_rate_percentage": 16.24405705229794,
       "accuracy_percentage": 57.93333333333334,
       "eval_time_per_task": 9.931434126706764,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Eval Time per Task (s)"
+      ],
       "rank": 31
     },
     {
@@ -690,7 +717,7 @@
       "model_name": "Gemini 4 Carbon (Low)",
       "deprecated": false,
       "intelligence_index": 50.2886005279265,
-      "wrong_response_percentage": 10.033333333333331,
+      "hallucination_rate_percentage": 19.763624425476035,
       "accuracy_percentage": 49.233333333333334,
       "eval_time_per_task": 0.5950477534486383,
       "is_free": false,
@@ -706,14 +733,16 @@
       "model_name": "Gemini Helium (High)",
       "deprecated": false,
       "intelligence_index": 50.0758202059422,
-      "wrong_response_percentage": 7.300000000000033,
+      "hallucination_rate_percentage": 15.812274368231046,
       "accuracy_percentage": 53.833333333333336,
       "eval_time_per_task": 10.5785643071499,
       "is_free": true,
       "is_recommended": true,
       "highlight": "recommended",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Eval Time per Task (s)"
+      ],
       "rank": 33
     },
     {
@@ -722,14 +751,16 @@
       "model_name": "Claude Sonnet 5.6 (Medium, Default Fallback)",
       "deprecated": false,
       "intelligence_index": 49.0657375386896,
-      "wrong_response_percentage": 12.933333333333287,
+      "hallucination_rate_percentage": 42.684268426842685,
       "accuracy_percentage": 69.69999999999999,
       "eval_time_per_task": 1.531289862669817,
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 34
     },
     {
@@ -738,7 +769,7 @@
       "model_name": "GPT-6.2 Sol (Medium)",
       "deprecated": false,
       "intelligence_index": 47.8942122420326,
-      "wrong_response_percentage": 24.96666666666666,
+      "hallucination_rate_percentage": 61.142857142857146,
       "accuracy_percentage": 59.166666666666664,
       "eval_time_per_task": 2.865064005603183,
       "is_free": false,
@@ -746,7 +777,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Wrong Response (%)"
+        "Hallucination Rate (%)"
       ],
       "rank": 35
     },
@@ -756,7 +787,7 @@
       "model_name": "Claude Opus 5.5 (High, Default Fallback)",
       "deprecated": true,
       "intelligence_index": 47.6419973115874,
-      "wrong_response_percentage": 22.466666666666626,
+      "hallucination_rate_percentage": 63.88625592417062,
       "accuracy_percentage": 64.83333333333333,
       "eval_time_per_task": 3.7285705801993307,
       "is_free": false,
@@ -764,7 +795,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Wrong Response (%)"
+        "Hallucination Rate (%)"
       ],
       "rank": 36
     },
@@ -774,14 +805,16 @@
       "model_name": "Gemini 4 Hydrogen (High)",
       "deprecated": false,
       "intelligence_index": 47.2728301231341,
-      "wrong_response_percentage": 4.499999999999972,
+      "hallucination_rate_percentage": 8.681672025723474,
       "accuracy_percentage": 48.16666666666667,
       "eval_time_per_task": 9.641366386306517,
       "is_free": true,
       "is_recommended": true,
       "highlight": "recommended",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Eval Time per Task (s)"
+      ],
       "rank": 37
     },
     {
@@ -790,7 +823,7 @@
       "model_name": "GPT-6.1 Terra (Max)",
       "deprecated": false,
       "intelligence_index": 47.0572821758839,
-      "wrong_response_percentage": 18.066666666666634,
+      "hallucination_rate_percentage": 34.50031826861871,
       "accuracy_percentage": 47.63333333333333,
       "eval_time_per_task": 130.74764428682352,
       "is_free": false,
@@ -808,7 +841,7 @@
       "model_name": "Claude Sonnet 5.5 (Xhigh, Default Fallback)",
       "deprecated": true,
       "intelligence_index": 46.3952173084171,
-      "wrong_response_percentage": 30.299999999999997,
+      "hallucination_rate_percentage": 61.710794297352344,
       "accuracy_percentage": 50.9,
       "eval_time_per_task": 5.925489979972081,
       "is_free": true,
@@ -816,7 +849,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Wrong Response (%)"
+        "Hallucination Rate (%)"
       ],
       "rank": 39
     },
@@ -826,14 +859,16 @@
       "model_name": "Claude Sonnet 5.6 (Low, Default Fallback)",
       "deprecated": false,
       "intelligence_index": 45.9235210984581,
-      "wrong_response_percentage": 12.899999999999991,
+      "hallucination_rate_percentage": 41.74757281553398,
       "accuracy_percentage": 69.1,
       "eval_time_per_task": 1.330971077441118,
       "is_free": true,
       "is_recommended": true,
       "highlight": "recommended",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 40
     },
     {
@@ -842,7 +877,7 @@
       "model_name": "Claude Opus 5.5 (Medium, Default Fallback)",
       "deprecated": true,
       "intelligence_index": 44.7075793419515,
-      "wrong_response_percentage": 24.133333333333297,
+      "hallucination_rate_percentage": 66.85133887349953,
       "accuracy_percentage": 63.9,
       "eval_time_per_task": 3.3027312090693264,
       "is_free": false,
@@ -850,7 +885,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Wrong Response (%)"
+        "Hallucination Rate (%)"
       ],
       "rank": 41
     },
@@ -860,7 +895,7 @@
       "model_name": "MiniMax-M4 (Max)",
       "deprecated": false,
       "intelligence_index": 43.3937687997794,
-      "wrong_response_percentage": 24.56666666666667,
+      "hallucination_rate_percentage": 41.61490683229814,
       "accuracy_percentage": 40.96666666666667,
       "eval_time_per_task": 59.57442702127889,
       "is_free": false,
@@ -868,7 +903,8 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
+        "Right Response (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 42
@@ -879,7 +915,7 @@
       "model_name": "Kimi K3.1 Pro (Max)",
       "deprecated": false,
       "intelligence_index": 43.1575362954712,
-      "wrong_response_percentage": 19.066666666666638,
+      "hallucination_rate_percentage": 37.33681462140992,
       "accuracy_percentage": 48.93333333333334,
       "eval_time_per_task": 129.903950921269,
       "is_free": true,
@@ -897,7 +933,7 @@
       "model_name": "GPT-6.1 Terra (Xhigh)",
       "deprecated": false,
       "intelligence_index": 41.0686596540158,
-      "wrong_response_percentage": 19.10000000000003,
+      "hallucination_rate_percentage": 36.75432969852469,
       "accuracy_percentage": 48.03333333333333,
       "eval_time_per_task": 24.904877841427147,
       "is_free": false,
@@ -915,7 +951,7 @@
       "model_name": "Muse Wonder (Max)",
       "deprecated": false,
       "intelligence_index": 40.3102676643246,
-      "wrong_response_percentage": 12.933333333333337,
+      "hallucination_rate_percentage": 20.87143625605164,
       "accuracy_percentage": 38.03333333333334,
       "eval_time_per_task": 13.668517784355346,
       "is_free": false,
@@ -923,7 +959,8 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Right Response (%)"
+        "Right Response (%)",
+        "Eval Time per Task (s)"
       ],
       "rank": 45
     },
@@ -933,7 +970,7 @@
       "model_name": "Gemini Helium (Medium)",
       "deprecated": false,
       "intelligence_index": 39.9245351842949,
-      "wrong_response_percentage": 9.36666666666666,
+      "hallucination_rate_percentage": 19.872701555869874,
       "accuracy_percentage": 52.86666666666666,
       "eval_time_per_task": 2.4045375643412146,
       "is_free": true,
@@ -949,7 +986,7 @@
       "model_name": "DeepSeek V4.1 Flash 1214 (Max)",
       "deprecated": false,
       "intelligence_index": 39.5650351114304,
-      "wrong_response_percentage": 39.3,
+      "hallucination_rate_percentage": 64.18072945019053,
       "accuracy_percentage": 38.766666666666666,
       "eval_time_per_task": 6.034641282199878,
       "is_free": true,
@@ -957,7 +994,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Right Response (%)"
       ],
       "rank": 47
@@ -968,14 +1005,17 @@
       "model_name": "Qwen4 Max",
       "deprecated": false,
       "intelligence_index": 39.4395314368925,
-      "wrong_response_percentage": 16.000000000000004,
+      "hallucination_rate_percentage": 28.419182948490228,
       "accuracy_percentage": 43.7,
       "eval_time_per_task": 20.952853135539577,
       "is_free": true,
       "is_recommended": true,
       "highlight": "recommended",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Right Response (%)",
+        "Eval Time per Task (s)"
+      ],
       "rank": 48
     },
     {
@@ -984,7 +1024,7 @@
       "model_name": "Gemini 4 Neon (Low)",
       "deprecated": false,
       "intelligence_index": 38.7964784032115,
-      "wrong_response_percentage": 8.133333333333333,
+      "hallucination_rate_percentage": 18.754803996925443,
       "accuracy_percentage": 56.63333333333333,
       "eval_time_per_task": 4.065846071304334,
       "is_free": false,
@@ -1000,7 +1040,7 @@
       "model_name": "GPT-6.3 Astra (Low)",
       "deprecated": false,
       "intelligence_index": 38.6282534911332,
-      "wrong_response_percentage": 21.166666666666664,
+      "hallucination_rate_percentage": 51.20967741935484,
       "accuracy_percentage": 58.666666666666664,
       "eval_time_per_task": 0.8647314622085396,
       "is_free": false,
@@ -1008,7 +1048,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Wrong Response (%)"
+        "Hallucination Rate (%)"
       ],
       "rank": 50
     },
@@ -1018,14 +1058,16 @@
       "model_name": "GPT-6.1 Terra (High)",
       "deprecated": false,
       "intelligence_index": 37.9312786790921,
-      "wrong_response_percentage": 19.499999999999964,
+      "hallucination_rate_percentage": 36.97850821744627,
       "accuracy_percentage": 47.266666666666666,
       "eval_time_per_task": 9.078935614834862,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Right Response (%)"
+      ],
       "rank": 51
     },
     {
@@ -1034,7 +1076,7 @@
       "model_name": "MiniMax-M4 (Low)",
       "deprecated": false,
       "intelligence_index": 37.8277340231236,
-      "wrong_response_percentage": 40.43333333333333,
+      "hallucination_rate_percentage": 66.86879823594268,
       "accuracy_percentage": 39.53333333333333,
       "eval_time_per_task": 12.700431180328893,
       "is_free": false,
@@ -1042,8 +1084,9 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Wrong Response (%)",
-        "Right Response (%)"
+        "Hallucination Rate (%)",
+        "Right Response (%)",
+        "Eval Time per Task (s)"
       ],
       "rank": 52
     },
@@ -1053,7 +1096,7 @@
       "model_name": "Claude Sonnet 5.5 (High, Default Fallback)",
       "deprecated": true,
       "intelligence_index": 37.6668881691849,
-      "wrong_response_percentage": 31.60000000000003,
+      "hallucination_rate_percentage": 63.624161073825505,
       "accuracy_percentage": 50.33333333333333,
       "eval_time_per_task": 3.7519899912218166,
       "is_free": true,
@@ -1061,7 +1104,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Wrong Response (%)"
+        "Hallucination Rate (%)"
       ],
       "rank": 53
     },
@@ -1071,7 +1114,7 @@
       "model_name": "SubQ Savant 1.5",
       "deprecated": false,
       "intelligence_index": 37.5222702669219,
-      "wrong_response_percentage": 38.4,
+      "hallucination_rate_percentage": 63.752075262866626,
       "accuracy_percentage": 39.766666666666666,
       "eval_time_per_task": 46.206020364878604,
       "is_free": false,
@@ -1079,7 +1122,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "Eval Time per Task (s)"
       ],
@@ -1091,7 +1134,7 @@
       "model_name": "DeepSeek V4.1 Flash 1214 (High)",
       "deprecated": false,
       "intelligence_index": 37.4344274081691,
-      "wrong_response_percentage": 37.13333333333333,
+      "hallucination_rate_percentage": 59.73190348525469,
       "accuracy_percentage": 37.833333333333336,
       "eval_time_per_task": 5.724633950192767,
       "is_free": true,
@@ -1099,7 +1142,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Right Response (%)"
       ],
       "rank": 55
@@ -1110,7 +1153,7 @@
       "model_name": "Muse Ember 1.1 (Max)",
       "deprecated": false,
       "intelligence_index": 37.3731626783421,
-      "wrong_response_percentage": 18.13333333333334,
+      "hallucination_rate_percentage": 24.16703687250111,
       "accuracy_percentage": 24.96666666666667,
       "eval_time_per_task": 16.150627596898897,
       "is_free": false,
@@ -1119,7 +1162,8 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Right Response (%)"
+        "Right Response (%)",
+        "Eval Time per Task (s)"
       ],
       "rank": 56
     },
@@ -1129,7 +1173,7 @@
       "model_name": "GLM-5.4 (Max)",
       "deprecated": false,
       "intelligence_index": 37.1729820912623,
-      "wrong_response_percentage": 8.833333333333336,
+      "hallucination_rate_percentage": 11.942316358720143,
       "accuracy_percentage": 26.033333333333335,
       "eval_time_per_task": 20.683562920246604,
       "is_free": false,
@@ -1138,7 +1182,8 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Right Response (%)"
+        "Right Response (%)",
+        "Eval Time per Task (s)"
       ],
       "rank": 57
     },
@@ -1148,7 +1193,7 @@
       "model_name": "Muse Wonder (High)",
       "deprecated": false,
       "intelligence_index": 36.7372685996199,
-      "wrong_response_percentage": 13.700000000000003,
+      "hallucination_rate_percentage": 22.168284789644012,
       "accuracy_percentage": 38.2,
       "eval_time_per_task": 8.212287373579843,
       "is_free": false,
@@ -1167,7 +1212,7 @@
       "model_name": "Mistral 5 Flash (Max)",
       "deprecated": false,
       "intelligence_index": 36.7367742815907,
-      "wrong_response_percentage": 28.533333333333335,
+      "hallucination_rate_percentage": 45.10010537407798,
       "accuracy_percentage": 36.733333333333334,
       "eval_time_per_task": 25.866507519775062,
       "is_free": false,
@@ -1176,7 +1221,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "Eval Time per Task (s)"
       ],
@@ -1188,7 +1233,7 @@
       "model_name": "Step 5",
       "deprecated": false,
       "intelligence_index": 36.5511156943619,
-      "wrong_response_percentage": 18.000000000000036,
+      "hallucination_rate_percentage": 36.096256684491976,
       "accuracy_percentage": 50.13333333333333,
       "eval_time_per_task": 14.94980178144468,
       "is_free": true,
@@ -1196,7 +1241,8 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index"
+        "Intelligence Index",
+        "Eval Time per Task (s)"
       ],
       "rank": 60
     },
@@ -1206,7 +1252,7 @@
       "model_name": "Gemini 4 Hydrogen (Medium)",
       "deprecated": false,
       "intelligence_index": 36.3880762802963,
-      "wrong_response_percentage": 6.433333333333337,
+      "hallucination_rate_percentage": 12.451612903225806,
       "accuracy_percentage": 48.333333333333336,
       "eval_time_per_task": 5.848328640212437,
       "is_free": true,
@@ -1224,7 +1270,7 @@
       "model_name": "GPT-6.2 Sol (Low)",
       "deprecated": false,
       "intelligence_index": 35.9125644548588,
-      "wrong_response_percentage": 29.86666666666663,
+      "hallucination_rate_percentage": 65.83394562821455,
       "accuracy_percentage": 54.63333333333333,
       "eval_time_per_task": 0.45846525259370385,
       "is_free": false,
@@ -1233,7 +1279,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)"
+        "Hallucination Rate (%)"
       ],
       "rank": 62
     },
@@ -1243,7 +1289,7 @@
       "model_name": "Muse Ember 1.1 (Xhigh)",
       "deprecated": false,
       "intelligence_index": 35.7025840551655,
-      "wrong_response_percentage": 15.16666666666666,
+      "hallucination_rate_percentage": 20.097173144876326,
       "accuracy_percentage": 24.53333333333333,
       "eval_time_per_task": 12.035864239860325,
       "is_free": false,
@@ -1252,7 +1298,8 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Right Response (%)"
+        "Right Response (%)",
+        "Eval Time per Task (s)"
       ],
       "rank": 63
     },
@@ -1262,7 +1309,7 @@
       "model_name": "Amazon Ergo",
       "deprecated": false,
       "intelligence_index": 35.0742516666963,
-      "wrong_response_percentage": 14.933333333333302,
+      "hallucination_rate_percentage": 22.626262626262626,
       "accuracy_percentage": 34.0,
       "eval_time_per_task": 16.038292445274795,
       "is_free": true,
@@ -1271,7 +1318,8 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Right Response (%)"
+        "Right Response (%)",
+        "Eval Time per Task (s)"
       ],
       "rank": 64
     },
@@ -1281,7 +1329,7 @@
       "model_name": "Grok 4.7 (Xhigh)",
       "deprecated": false,
       "intelligence_index": 34.3925547933829,
-      "wrong_response_percentage": 11.466666666666697,
+      "hallucination_rate_percentage": 20.011634671320536,
       "accuracy_percentage": 42.699999999999996,
       "eval_time_per_task": 69.07018426776055,
       "is_free": false,
@@ -1290,6 +1338,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
+        "Right Response (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 65
@@ -1300,7 +1349,7 @@
       "model_name": "Claude Haiku 5.5 (Max)",
       "deprecated": false,
       "intelligence_index": 34.1524263353636,
-      "wrong_response_percentage": 22.36666666666667,
+      "hallucination_rate_percentage": 34.23469387755102,
       "accuracy_percentage": 34.66666666666667,
       "eval_time_per_task": 46.59098375111331,
       "is_free": true,
@@ -1309,7 +1358,6 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
         "Right Response (%)",
         "Eval Time per Task (s)"
       ],
@@ -1321,7 +1369,7 @@
       "model_name": "Muse Ember 1.1 (High)",
       "deprecated": false,
       "intelligence_index": 33.7883294287895,
-      "wrong_response_percentage": 16.333333333333336,
+      "hallucination_rate_percentage": 21.68141592920354,
       "accuracy_percentage": 24.666666666666668,
       "eval_time_per_task": 8.759154314481174,
       "is_free": false,
@@ -1340,7 +1388,7 @@
       "model_name": "GPT-6.1 Terra (Medium)",
       "deprecated": false,
       "intelligence_index": 33.6983098706993,
-      "wrong_response_percentage": 20.83333333333333,
+      "hallucination_rate_percentage": 39.632213062777424,
       "accuracy_percentage": 47.43333333333333,
       "eval_time_per_task": 4.744407230858033,
       "is_free": false,
@@ -1348,8 +1396,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index",
-        "Wrong Response (%)"
+        "Intelligence Index"
       ],
       "rank": 68
     },
@@ -1359,7 +1406,7 @@
       "model_name": "Grok 4.7 (High)",
       "deprecated": false,
       "intelligence_index": 33.6937905364694,
-      "wrong_response_percentage": 11.766666666666666,
+      "hallucination_rate_percentage": 20.206067544361765,
       "accuracy_percentage": 41.766666666666666,
       "eval_time_per_task": 44.00371102569353,
       "is_free": false,
@@ -1368,6 +1415,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
+        "Right Response (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 69
@@ -1378,7 +1426,7 @@
       "model_name": "Mistral 5 Nano (Max)",
       "deprecated": false,
       "intelligence_index": 33.5236430325685,
-      "wrong_response_percentage": 14.166666666666664,
+      "hallucination_rate_percentage": 17.634854771784234,
       "accuracy_percentage": 19.666666666666664,
       "eval_time_per_task": 10.71945433097998,
       "is_free": false,
@@ -1387,7 +1435,8 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Right Response (%)"
+        "Right Response (%)",
+        "Eval Time per Task (s)"
       ],
       "rank": 70
     },
@@ -1397,7 +1446,7 @@
       "model_name": "Tencent Hy4",
       "deprecated": false,
       "intelligence_index": 32.2165328078716,
-      "wrong_response_percentage": 44.56666666666666,
+      "hallucination_rate_percentage": 89.07395069953364,
       "accuracy_percentage": 49.96666666666666,
       "eval_time_per_task": 169.89047607874042,
       "is_free": true,
@@ -1406,7 +1455,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 71
@@ -1417,7 +1466,7 @@
       "model_name": "Claude Opus 5.5 (Low, Default Fallback)",
       "deprecated": true,
       "intelligence_index": 31.7665146569328,
-      "wrong_response_percentage": 24.300000000000026,
+      "hallucination_rate_percentage": 66.27272727272727,
       "accuracy_percentage": 63.33333333333333,
       "eval_time_per_task": 2.4586651047461245,
       "is_free": false,
@@ -1426,7 +1475,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)"
+        "Hallucination Rate (%)"
       ],
       "rank": 72
     },
@@ -1436,7 +1485,7 @@
       "model_name": "DeepSeek V4.1 Flash 1017 (Max)",
       "deprecated": true,
       "intelligence_index": 31.3714567426907,
-      "wrong_response_percentage": 38.7,
+      "hallucination_rate_percentage": 64.0728476821192,
       "accuracy_percentage": 39.6,
       "eval_time_per_task": 5.832274580392426,
       "is_free": true,
@@ -1445,7 +1494,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Right Response (%)"
       ],
       "rank": 73
@@ -1456,7 +1505,7 @@
       "model_name": "Claude Haiku 5.5 (Xhigh)",
       "deprecated": false,
       "intelligence_index": 31.206458614232,
-      "wrong_response_percentage": 25.933333333333337,
+      "hallucination_rate_percentage": 39.154504277805735,
       "accuracy_percentage": 33.766666666666666,
       "eval_time_per_task": 5.597615135572266,
       "is_free": true,
@@ -1465,7 +1514,6 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
         "Right Response (%)"
       ],
       "rank": 74
@@ -1476,7 +1524,7 @@
       "model_name": "Muse Glimmer 1.5 (Xhigh)",
       "deprecated": false,
       "intelligence_index": 30.9563487396769,
-      "wrong_response_percentage": 26.83333333333333,
+      "hallucination_rate_percentage": 33.92330383480826,
       "accuracy_percentage": 20.9,
       "eval_time_per_task": 28.921686110288032,
       "is_free": false,
@@ -1485,7 +1533,6 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
         "Right Response (%)",
         "Eval Time per Task (s)"
       ],
@@ -1497,7 +1544,7 @@
       "model_name": "Ling 3.2 Flash",
       "deprecated": false,
       "intelligence_index": 29.5380824027701,
-      "wrong_response_percentage": 23.633333333333333,
+      "hallucination_rate_percentage": 34.65298142717498,
       "accuracy_percentage": 31.8,
       "eval_time_per_task": 20.04528584389843,
       "is_free": false,
@@ -1506,8 +1553,8 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
-        "Right Response (%)"
+        "Right Response (%)",
+        "Eval Time per Task (s)"
       ],
       "rank": 76
     },
@@ -1517,7 +1564,7 @@
       "model_name": "ERNIE 5.5 Flash Preview",
       "deprecated": false,
       "intelligence_index": 28.9112183936716,
-      "wrong_response_percentage": 28.23333333333333,
+      "hallucination_rate_percentage": 42.79939363314805,
       "accuracy_percentage": 34.03333333333333,
       "eval_time_per_task": 4.160696472199182,
       "is_free": false,
@@ -1526,7 +1573,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Right Response (%)"
       ],
       "rank": 77
@@ -1537,7 +1584,7 @@
       "model_name": "GPT-6.1 Terra (Non-reasoning)",
       "deprecated": false,
       "intelligence_index": 28.2594403273815,
-      "wrong_response_percentage": 45.7,
+      "hallucination_rate_percentage": 77.10911136107987,
       "accuracy_percentage": 40.733333333333334,
       "eval_time_per_task": 0.2391873009014113,
       "is_free": false,
@@ -1546,7 +1593,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Right Response (%)"
       ],
       "rank": 78
@@ -1557,7 +1604,7 @@
       "model_name": "Grok 4.7 (Low)",
       "deprecated": false,
       "intelligence_index": 27.884776826714,
-      "wrong_response_percentage": 18.333333333333336,
+      "hallucination_rate_percentage": 33.78378378378378,
       "accuracy_percentage": 45.733333333333334,
       "eval_time_per_task": 18.898092700304332,
       "is_free": false,
@@ -1565,7 +1612,9 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index"
+        "Intelligence Index",
+        "Right Response (%)",
+        "Eval Time per Task (s)"
       ],
       "rank": 79
     },
@@ -1575,7 +1624,7 @@
       "model_name": "Inkling 2 Small",
       "deprecated": false,
       "intelligence_index": 27.8827352044188,
-      "wrong_response_percentage": 17.666666666666664,
+      "hallucination_rate_percentage": 26.67337695017615,
       "accuracy_percentage": 33.766666666666666,
       "eval_time_per_task": 9.688381981057592,
       "is_free": false,
@@ -1584,7 +1633,8 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Right Response (%)"
+        "Right Response (%)",
+        "Eval Time per Task (s)"
       ],
       "rank": 80
     },
@@ -1594,7 +1644,7 @@
       "model_name": "Claude Sonnet 5.5 (Medium, Default Fallback)",
       "deprecated": true,
       "intelligence_index": 27.8701246680907,
-      "wrong_response_percentage": 27.133333333333365,
+      "hallucination_rate_percentage": 50.030731407498465,
       "accuracy_percentage": 45.766666666666666,
       "eval_time_per_task": 1.9853838300309001,
       "is_free": true,
@@ -1603,7 +1653,8 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)"
+        "Hallucination Rate (%)",
+        "Right Response (%)"
       ],
       "rank": 81
     },
@@ -1613,7 +1664,7 @@
       "model_name": "MiMo-V2.6-Pro",
       "deprecated": false,
       "intelligence_index": 27.4768553366941,
-      "wrong_response_percentage": 39.266666666666666,
+      "hallucination_rate_percentage": 60.22494887525562,
       "accuracy_percentage": 34.8,
       "eval_time_per_task": 104.779485922645,
       "is_free": false,
@@ -1622,7 +1673,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "Eval Time per Task (s)"
       ],
@@ -1634,7 +1685,7 @@
       "model_name": "GLM-5.4 (Low)",
       "deprecated": false,
       "intelligence_index": 26.548212711893,
-      "wrong_response_percentage": 36.8,
+      "hallucination_rate_percentage": 53.93258426966292,
       "accuracy_percentage": 31.766666666666666,
       "eval_time_per_task": 1.333799676029948,
       "is_free": false,
@@ -1643,7 +1694,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Right Response (%)"
       ],
       "rank": 83
@@ -1654,7 +1705,7 @@
       "model_name": "Claude Haiku 5.5 (High)",
       "deprecated": false,
       "intelligence_index": 26.2634377735964,
-      "wrong_response_percentage": 26.533333333333335,
+      "hallucination_rate_percentage": 38.924205378973106,
       "accuracy_percentage": 31.833333333333336,
       "eval_time_per_task": 3.3702304987223313,
       "is_free": true,
@@ -1663,7 +1714,6 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
         "Right Response (%)"
       ],
       "rank": 84
@@ -1674,7 +1724,7 @@
       "model_name": "GLM-5.3-Flash (Max)",
       "deprecated": false,
       "intelligence_index": 25.8963797387377,
-      "wrong_response_percentage": 27.533333333333328,
+      "hallucination_rate_percentage": 38.347260909935,
       "accuracy_percentage": 28.199999999999996,
       "eval_time_per_task": 53.62015137353338,
       "is_free": true,
@@ -1683,7 +1733,6 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
         "Right Response (%)",
         "Eval Time per Task (s)"
       ],
@@ -1695,7 +1744,7 @@
       "model_name": "Gemini Helium (Low)",
       "deprecated": false,
       "intelligence_index": 25.1091515509855,
-      "wrong_response_percentage": 14.466666666666633,
+      "hallucination_rate_percentage": 29.665071770334926,
       "accuracy_percentage": 51.233333333333334,
       "eval_time_per_task": 1.1813539391064023,
       "is_free": true,
@@ -1713,7 +1762,7 @@
       "model_name": "GPT-6.1 Terra (Low)",
       "deprecated": false,
       "intelligence_index": 25.0242179884643,
-      "wrong_response_percentage": 22.63333333333336,
+      "hallucination_rate_percentage": 41.579914268218005,
       "accuracy_percentage": 45.56666666666666,
       "eval_time_per_task": 2.249713154608125,
       "is_free": false,
@@ -1722,7 +1771,8 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)"
+        "Hallucination Rate (%)",
+        "Right Response (%)"
       ],
       "rank": 87
     },
@@ -1732,7 +1782,7 @@
       "model_name": "Mistral Large 4 (High)",
       "deprecated": false,
       "intelligence_index": 24.4039183130241,
-      "wrong_response_percentage": 20.86666666666667,
+      "hallucination_rate_percentage": 28.1981981981982,
       "accuracy_percentage": 26.0,
       "eval_time_per_task": 29.468423087789507,
       "is_free": false,
@@ -1741,7 +1791,6 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
         "Right Response (%)",
         "Eval Time per Task (s)"
       ],
@@ -1753,7 +1802,7 @@
       "model_name": "GPT-6 Luna (Max)",
       "deprecated": false,
       "intelligence_index": 24.3862418614957,
-      "wrong_response_percentage": 47.900000000000006,
+      "hallucination_rate_percentage": 79.3484262838211,
       "accuracy_percentage": 39.63333333333333,
       "eval_time_per_task": 34.130310527042,
       "is_free": false,
@@ -1762,7 +1811,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "Eval Time per Task (s)"
       ],
@@ -1774,7 +1823,7 @@
       "model_name": "Qwen4 35B A3B (Xhigh)",
       "deprecated": false,
       "intelligence_index": 23.9683373004586,
-      "wrong_response_percentage": 16.566666666666663,
+      "hallucination_rate_percentage": 20.435855263157894,
       "accuracy_percentage": 18.933333333333334,
       "eval_time_per_task": 22.344948327776052,
       "is_free": false,
@@ -1783,7 +1832,8 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Right Response (%)"
+        "Right Response (%)",
+        "Eval Time per Task (s)"
       ],
       "rank": 90
     },
@@ -1793,7 +1843,7 @@
       "model_name": "Claude Sonnet 5.5 (Low, Default Fallback)",
       "deprecated": true,
       "intelligence_index": 23.0915454560917,
-      "wrong_response_percentage": 25.7333333333333,
+      "hallucination_rate_percentage": 47.654320987654316,
       "accuracy_percentage": 46.0,
       "eval_time_per_task": 1.8310431331523427,
       "is_free": true,
@@ -1802,7 +1852,8 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)"
+        "Hallucination Rate (%)",
+        "Right Response (%)"
       ],
       "rank": 91
     },
@@ -1812,7 +1863,7 @@
       "model_name": "Solar Mini 4.5",
       "deprecated": false,
       "intelligence_index": 22.7560738813961,
-      "wrong_response_percentage": 15.899999999999997,
+      "hallucination_rate_percentage": 20.09267059814659,
       "accuracy_percentage": 20.866666666666667,
       "eval_time_per_task": 6.747664144187603,
       "is_free": false,
@@ -1831,7 +1882,7 @@
       "model_name": "Tencent Hy4 Flash",
       "deprecated": false,
       "intelligence_index": 22.2505986690725,
-      "wrong_response_percentage": 59.866666666666696,
+      "hallucination_rate_percentage": 92.38683127572016,
       "accuracy_percentage": 35.199999999999996,
       "eval_time_per_task": 50.998942250591384,
       "is_free": true,
@@ -1840,7 +1891,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "Eval Time per Task (s)"
       ],
@@ -1852,7 +1903,7 @@
       "model_name": "Claude Haiku 5.5 (Medium)",
       "deprecated": false,
       "intelligence_index": 22.1049688065803,
-      "wrong_response_percentage": 27.566666666666663,
+      "hallucination_rate_percentage": 40.380859375,
       "accuracy_percentage": 31.733333333333334,
       "eval_time_per_task": 2.6625168604411127,
       "is_free": true,
@@ -1861,7 +1912,6 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
         "Right Response (%)"
       ],
       "rank": 94
@@ -1872,7 +1922,7 @@
       "model_name": "Gemini 4 Hydrogen (Low)",
       "deprecated": false,
       "intelligence_index": 22.0302924315659,
-      "wrong_response_percentage": 10.133333333333333,
+      "hallucination_rate_percentage": 18.846869187848732,
       "accuracy_percentage": 46.233333333333334,
       "eval_time_per_task": 2.1923519178045954,
       "is_free": true,
@@ -1880,7 +1930,8 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index"
+        "Intelligence Index",
+        "Right Response (%)"
       ],
       "rank": 95
     },
@@ -1890,7 +1941,7 @@
       "model_name": "Gemini Helium (Minimal)",
       "deprecated": false,
       "intelligence_index": 20.878648602724,
-      "wrong_response_percentage": 30.333333333333336,
+      "hallucination_rate_percentage": 59.167750325097536,
       "accuracy_percentage": 48.733333333333334,
       "eval_time_per_task": 0.17972437036907024,
       "is_free": true,
@@ -1899,7 +1950,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)"
+        "Hallucination Rate (%)"
       ],
       "rank": 96
     },
@@ -1909,7 +1960,7 @@
       "model_name": "GPT-6 Luna (Xhigh)",
       "deprecated": false,
       "intelligence_index": 20.5705904258077,
-      "wrong_response_percentage": 51.566666666666706,
+      "hallucination_rate_percentage": 83.98479913137894,
       "accuracy_percentage": 38.6,
       "eval_time_per_task": 13.177848978086432,
       "is_free": false,
@@ -1918,8 +1969,9 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
-        "Right Response (%)"
+        "Hallucination Rate (%)",
+        "Right Response (%)",
+        "Eval Time per Task (s)"
       ],
       "rank": 97
     },
@@ -1929,7 +1981,7 @@
       "model_name": "Inkling 2 Mini",
       "deprecated": false,
       "intelligence_index": 19.0080106895478,
-      "wrong_response_percentage": 29.100000000000005,
+      "hallucination_rate_percentage": 36.61912751677852,
       "accuracy_percentage": 20.533333333333335,
       "eval_time_per_task": 61.59913383667884,
       "is_free": false,
@@ -1938,7 +1990,6 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
         "Right Response (%)",
         "Eval Time per Task (s)"
       ],
@@ -1950,7 +2001,7 @@
       "model_name": "GPT-6 Luna (High)",
       "deprecated": false,
       "intelligence_index": 18.7714935364878,
-      "wrong_response_percentage": 51.8,
+      "hallucination_rate_percentage": 84.91803278688525,
       "accuracy_percentage": 39.0,
       "eval_time_per_task": 8.896183103336119,
       "is_free": false,
@@ -1959,7 +2010,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Right Response (%)"
       ],
       "rank": 99
@@ -1970,7 +2021,7 @@
       "model_name": "Claude Haiku 5.5 (Low)",
       "deprecated": false,
       "intelligence_index": 17.1695616775473,
-      "wrong_response_percentage": 28.199999999999992,
+      "hallucination_rate_percentage": 40.4978458592628,
       "accuracy_percentage": 30.366666666666664,
       "eval_time_per_task": 2.135795116114039,
       "is_free": true,
@@ -1979,7 +2030,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Right Response (%)"
       ],
       "rank": 100
@@ -1990,7 +2041,7 @@
       "model_name": "GPT-6 Luna (Medium)",
       "deprecated": false,
       "intelligence_index": 16.2768997184439,
-      "wrong_response_percentage": 52.2666666666667,
+      "hallucination_rate_percentage": 85.26373028820011,
       "accuracy_percentage": 38.7,
       "eval_time_per_task": 5.813729203778046,
       "is_free": false,
@@ -1999,7 +2050,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Right Response (%)"
       ],
       "rank": 101
@@ -2010,7 +2061,7 @@
       "model_name": "Beam 1.0",
       "deprecated": false,
       "intelligence_index": 15.3987763518086,
-      "wrong_response_percentage": 28.400000000000006,
+      "hallucination_rate_percentage": 41.000962463907605,
       "accuracy_percentage": 30.733333333333334,
       "eval_time_per_task": 3.5740198379194483,
       "is_free": false,
@@ -2019,7 +2070,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Right Response (%)"
       ],
       "rank": 102
@@ -2030,7 +2081,7 @@
       "model_name": "Qwen4 35B A3B (Non-reasoning)",
       "deprecated": false,
       "intelligence_index": 14.0167244654815,
-      "wrong_response_percentage": 41.86666666666663,
+      "hallucination_rate_percentage": 50.58397100281917,
       "accuracy_percentage": 17.233333333333334,
       "eval_time_per_task": 1.0507906317157736,
       "is_free": false,
@@ -2039,7 +2090,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Right Response (%)"
       ],
       "rank": 103
@@ -2050,7 +2101,7 @@
       "model_name": "Nemotron 3.5 Super VL",
       "deprecated": false,
       "intelligence_index": 12.5096467208245,
-      "wrong_response_percentage": 24.03333333333334,
+      "hallucination_rate_percentage": 30.486257928118395,
       "accuracy_percentage": 21.166666666666668,
       "eval_time_per_task": 10.542526569364103,
       "is_free": false,
@@ -2059,8 +2110,8 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
-        "Right Response (%)"
+        "Right Response (%)",
+        "Eval Time per Task (s)"
       ],
       "rank": 104
     },
@@ -2070,7 +2121,7 @@
       "model_name": "GPT-6 Luna (Non-reasoning)",
       "deprecated": false,
       "intelligence_index": 8.99641589286335,
-      "wrong_response_percentage": 55.9,
+      "hallucination_rate_percentage": 79.97138769670958,
       "accuracy_percentage": 30.099999999999998,
       "eval_time_per_task": 0.15638675026029009,
       "is_free": false,
@@ -2079,7 +2130,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Right Response (%)"
       ],
       "rank": 105
@@ -2090,7 +2141,7 @@
       "model_name": "GPT-6 Luna (Low)",
       "deprecated": false,
       "intelligence_index": 8.92492523894711,
-      "wrong_response_percentage": 54.2,
+      "hallucination_rate_percentage": 84.82003129890454,
       "accuracy_percentage": 36.1,
       "eval_time_per_task": 2.97951524804538,
       "is_free": false,
@@ -2099,7 +2150,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
+        "Hallucination Rate (%)",
         "Right Response (%)"
       ],
       "rank": 106
@@ -2110,7 +2161,7 @@
       "model_name": "Muse Glimmer (High)",
       "deprecated": true,
       "intelligence_index": 6.06190459558912,
-      "wrong_response_percentage": 60.19999999999997,
+      "hallucination_rate_percentage": 83.57242017584451,
       "accuracy_percentage": 27.96666666666667,
       "eval_time_per_task": 20.063712159630935,
       "is_free": true,
@@ -2119,8 +2170,9 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
-        "Right Response (%)"
+        "Hallucination Rate (%)",
+        "Right Response (%)",
+        "Eval Time per Task (s)"
       ],
       "rank": 107
     },
@@ -2130,7 +2182,7 @@
       "model_name": "Command A+",
       "deprecated": false,
       "intelligence_index": 5.90826133642644,
-      "wrong_response_percentage": 12.500000000000002,
+      "hallucination_rate_percentage": 13.863216266173753,
       "accuracy_percentage": 9.833333333333332,
       "eval_time_per_task": 13.446871773836756,
       "is_free": false,
@@ -2139,7 +2191,8 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Right Response (%)"
+        "Right Response (%)",
+        "Eval Time per Task (s)"
       ],
       "rank": 108
     },
@@ -2149,7 +2202,7 @@
       "model_name": "North Mini Code",
       "deprecated": false,
       "intelligence_index": 3.27174433134254,
-      "wrong_response_percentage": 68.16666666666666,
+      "hallucination_rate_percentage": 83.50347080440996,
       "accuracy_percentage": 18.366666666666667,
       "eval_time_per_task": 24.426846761221988,
       "is_free": false,
@@ -2158,8 +2211,9 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Wrong Response (%)",
-        "Right Response (%)"
+        "Hallucination Rate (%)",
+        "Right Response (%)",
+        "Eval Time per Task (s)"
       ],
       "rank": 109
     }
