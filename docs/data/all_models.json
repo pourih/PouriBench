@@ -1,20 +1,20 @@
 {
   "metadata": {
-    "updated_at_utc": "2026-12-27T16:25:36Z",
+    "updated_at_utc": "2026-12-27T16:34:21Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "e450d3ff82c99065979be703aac78f14a1dac359e58db960da633f77b932e040",
+    "source_fingerprint": "9b49863860ae9b22c6ab038aeafe3aa26506084aa306a9fee127c889ae759ffe",
     "quantiles": {
       "min_intelligence_index_quantile": 0.5,
-      "min_accuracy_quantile": 0.44,
+      "min_accuracy_quantile": 0.4,
       "max_wrong_response_quantile": 0.5,
       "max_eval_time_quantile": 0.75
     },
     "include_deprecated": true,
     "computed_thresholds": {
       "min_intelligence_index": 37.4,
-      "min_accuracy_percentage": 44.7,
+      "min_accuracy_percentage": 40.8,
       "max_wrong_response_percentage": 20.3,
       "max_eval_time_per_task_seconds": 24.9
     },
@@ -27,10 +27,10 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 26,
-      "excluded_total": 83,
-      "free_filtered": 8,
-      "recommended_filtered": 3,
+      "filtered_total": 27,
+      "excluded_total": 82,
+      "free_filtered": 9,
+      "recommended_filtered": 4,
       "free_all": 35,
       "recommended_all": 4
     },
@@ -869,7 +869,6 @@
       "passes_all": false,
       "failed_rules": [
         "Wrong Response (%)",
-        "Right Response (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 42
@@ -975,10 +974,8 @@
       "is_free": true,
       "is_recommended": true,
       "highlight": "recommended",
-      "passes_all": false,
-      "failed_rules": [
-        "Right Response (%)"
-      ],
+      "passes_all": true,
+      "failed_rules": [],
       "rank": 48
     },
     {
@@ -1293,7 +1290,6 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Right Response (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 65
@@ -1372,7 +1368,6 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Right Response (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 69
