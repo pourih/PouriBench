@@ -1,22 +1,22 @@
 {
   "metadata": {
-    "updated_at_utc": "2026-12-27T19:19:11Z",
+    "updated_at_utc": "2026-12-27T19:28:08Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "c3b14f5af5fa8174ec0dfcc946aa658dd3a3a7ef6d88e9633320d7594db2a319",
+    "source_fingerprint": "2d8f8f1f2dbba3170b02886696d996607f289b54b9fbcde2e5203fa41cc9af3a",
     "quantiles": {
       "min_intelligence_index_quantile": 0.5,
       "min_accuracy_quantile": 0.5,
       "max_hallucination_rate_quantile": 0.5,
-      "max_eval_time_quantile": 0.5
+      "max_eval_time_quantile": 0.67
     },
     "include_deprecated": true,
     "computed_thresholds": {
       "min_intelligence_index": 37.4344274081691,
       "min_accuracy_percentage": 47.43333333333333,
       "max_hallucination_rate_percentage": 40.380859375,
-      "max_eval_time_per_task_seconds": 9.380283284531425
+      "max_eval_time_per_task_seconds": 19.7462920178718
     },
     "counts": {
       "raw_total": 228,
@@ -27,10 +27,10 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 10,
-      "excluded_total": 99,
-      "free_filtered": 4,
-      "recommended_filtered": 0,
+      "filtered_total": 15,
+      "excluded_total": 94,
+      "free_filtered": 6,
+      "recommended_filtered": 2,
       "free_all": 35,
       "recommended_all": 4
     },
@@ -158,6 +158,22 @@
   },
   "models": [
     {
+      "id": "a2357475-4e83-47bf-91a7-bf69f9c24c90",
+      "slug": "claude-opus-5-6",
+      "model_name": "Claude Opus 5.6 (Max, Default Fallback)",
+      "deprecated": false,
+      "intelligence_index": 65.2297308162856,
+      "hallucination_rate_percentage": 30.952380952380953,
+      "accuracy_percentage": 76.2,
+      "eval_time_per_task": 19.57810799073182,
+      "is_free": false,
+      "is_recommended": false,
+      "highlight": "none",
+      "passes_all": true,
+      "failed_rules": [],
+      "rank": 1
+    },
+    {
       "id": "54a371c8-20a4-4ea9-a615-61d0cc549c63",
       "slug": "claude-opus-5-6-xhigh",
       "model_name": "Claude Opus 5.6 (Xhigh, Default Fallback)",
@@ -171,7 +187,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 1
+      "rank": 2
     },
     {
       "id": "8dbfd68d-413f-4bfa-85e2-f862679a7268",
@@ -187,7 +203,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "33fa44c1-6be4-4eb6-9543-bca3a6f6a132",
@@ -203,7 +219,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "1eb28e69-c8b9-46bb-b40e-0faf2b8c8ed9",
@@ -219,7 +235,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 4
+      "rank": 5
     },
     {
       "id": "a4420f12-6102-455f-a699-d3fd4487be86",
@@ -235,7 +251,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "48835014-e7ce-46c1-b892-c0c32a1cb157",
@@ -251,7 +267,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "4e04b9e9-385d-4660-8645-a29301d6eca6",
@@ -267,7 +283,39 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 7
+      "rank": 8
+    },
+    {
+      "id": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
+      "slug": "gemini-4-carbon-medium",
+      "model_name": "Gemini 4 Carbon (Medium)",
+      "deprecated": false,
+      "intelligence_index": 53.4660820958358,
+      "hallucination_rate_percentage": 4.242819843342036,
+      "accuracy_percentage": 48.93333333333334,
+      "eval_time_per_task": 14.4391366949393,
+      "is_free": false,
+      "is_recommended": false,
+      "highlight": "none",
+      "passes_all": true,
+      "failed_rules": [],
+      "rank": 9
+    },
+    {
+      "id": "2ba1a8f6-e052-4a33-b178-4db1e86157e4",
+      "slug": "gemini-4-neon-medium",
+      "model_name": "Gemini 4 Neon (Medium)",
+      "deprecated": false,
+      "intelligence_index": 50.5078511325897,
+      "hallucination_rate_percentage": 16.24405705229794,
+      "accuracy_percentage": 57.93333333333334,
+      "eval_time_per_task": 9.931434126706764,
+      "is_free": false,
+      "is_recommended": false,
+      "highlight": "none",
+      "passes_all": true,
+      "failed_rules": [],
+      "rank": 10
     },
     {
       "id": "b3866703-a9f7-4ea2-8f3f-b361c90aaf0e",
@@ -283,7 +331,39 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 8
+      "rank": 11
+    },
+    {
+      "id": "2d6fe409-b577-4a78-9a14-1945c8bb47ce",
+      "slug": "gemini-helium-high",
+      "model_name": "Gemini Helium (High)",
+      "deprecated": false,
+      "intelligence_index": 50.0758202059422,
+      "hallucination_rate_percentage": 15.812274368231046,
+      "accuracy_percentage": 53.833333333333336,
+      "eval_time_per_task": 10.5785643071499,
+      "is_free": true,
+      "is_recommended": true,
+      "highlight": "recommended",
+      "passes_all": true,
+      "failed_rules": [],
+      "rank": 12
+    },
+    {
+      "id": "dae0262d-26a4-44d1-925a-6f2731cbda6a",
+      "slug": "gemini-4-hydrogen-high",
+      "model_name": "Gemini 4 Hydrogen (High)",
+      "deprecated": false,
+      "intelligence_index": 47.2728301231341,
+      "hallucination_rate_percentage": 8.681672025723474,
+      "accuracy_percentage": 48.16666666666667,
+      "eval_time_per_task": 9.641366386306517,
+      "is_free": true,
+      "is_recommended": true,
+      "highlight": "recommended",
+      "passes_all": true,
+      "failed_rules": [],
+      "rank": 13
     },
     {
       "id": "93e0c33d-1f89-4533-897a-0ec4a428eabc",
@@ -299,7 +379,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 9
+      "rank": 14
     },
     {
       "id": "09fea5f5-7217-452d-b693-fcca01e07bdf",
@@ -315,7 +395,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 10
+      "rank": 15
     }
   ]
 }
