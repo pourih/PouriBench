@@ -1,22 +1,22 @@
 {
   "metadata": {
-    "updated_at_utc": "2026-12-27T16:13:43Z",
+    "updated_at_utc": "2026-12-27T16:25:36Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "0454aadb594a667ba8e578deb734fb81906ae6b7af4d543d829711214cf88b8e",
+    "source_fingerprint": "e450d3ff82c99065979be703aac78f14a1dac359e58db960da633f77b932e040",
     "quantiles": {
       "min_intelligence_index_quantile": 0.5,
       "min_accuracy_quantile": 0.44,
       "max_wrong_response_quantile": 0.5,
-      "max_eval_time_quantile": 0.74
+      "max_eval_time_quantile": 0.75
     },
     "include_deprecated": true,
     "computed_thresholds": {
       "min_intelligence_index": 37.4,
       "min_accuracy_percentage": 44.7,
       "max_wrong_response_percentage": 20.3,
-      "max_eval_time_per_task_seconds": 24.7
+      "max_eval_time_per_task_seconds": 24.9
     },
     "counts": {
       "raw_total": 228,
@@ -27,8 +27,8 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 25,
-      "excluded_total": 84,
+      "filtered_total": 26,
+      "excluded_total": 83,
       "free_filtered": 8,
       "recommended_filtered": 3,
       "free_all": 35,
@@ -334,6 +334,22 @@
       "rank": 11
     },
     {
+      "id": "9b696f5b-b5d2-4b1f-9ed5-7c1446ec8421",
+      "slug": "gemini-4-neon-high",
+      "model_name": "Gemini 4 Neon (High)",
+      "deprecated": false,
+      "intelligence_index": 56.8318463351923,
+      "wrong_response_percentage": 5.633333333333297,
+      "accuracy_percentage": 59.4,
+      "eval_time_per_task": 24.7601923229143,
+      "is_free": false,
+      "is_recommended": false,
+      "highlight": "none",
+      "passes_all": true,
+      "failed_rules": [],
+      "rank": 12
+    },
+    {
       "id": "4e04b9e9-385d-4660-8645-a29301d6eca6",
       "slug": "claude-sonnet-5-6-high",
       "model_name": "Claude Sonnet 5.6 (High, Default Fallback)",
@@ -347,7 +363,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "8bab92b8-d8af-4816-acd1-0e8620b7612c",
@@ -363,7 +379,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "0c9b4e05-9259-42cc-b40e-d6acbbeaa7e8",
@@ -379,7 +395,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "0d3eaafd-54ed-4f78-bdd7-05a2db883986",
@@ -395,7 +411,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 15
+      "rank": 16
     },
     {
       "id": "cfc7acb1-d903-4858-9b6c-6c7776caf8f9",
@@ -411,7 +427,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 16
+      "rank": 17
     },
     {
       "id": "2ba1a8f6-e052-4a33-b178-4db1e86157e4",
@@ -427,7 +443,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 17
+      "rank": 18
     },
     {
       "id": "b3866703-a9f7-4ea2-8f3f-b361c90aaf0e",
@@ -443,7 +459,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 18
+      "rank": 19
     },
     {
       "id": "2d6fe409-b577-4a78-9a14-1945c8bb47ce",
@@ -459,7 +475,7 @@
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 19
+      "rank": 20
     },
     {
       "id": "ba23f5c7-86e7-4292-913b-f6602720d8cd",
@@ -475,7 +491,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 20
+      "rank": 21
     },
     {
       "id": "dae0262d-26a4-44d1-925a-6f2731cbda6a",
@@ -491,7 +507,7 @@
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 21
+      "rank": 22
     },
     {
       "id": "16a28c51-9618-4dda-9924-da1c3a9aa219",
@@ -507,7 +523,7 @@
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 22
+      "rank": 23
     },
     {
       "id": "93e0c33d-1f89-4533-897a-0ec4a428eabc",
@@ -523,7 +539,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 23
+      "rank": 24
     },
     {
       "id": "09fea5f5-7217-452d-b693-fcca01e07bdf",
@@ -539,7 +555,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 24
+      "rank": 25
     },
     {
       "id": "ea3e1f50-f62d-41d2-849a-9af0413e4d37",
@@ -555,7 +571,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 25
+      "rank": 26
     }
   ]
 }
