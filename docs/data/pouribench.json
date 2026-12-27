@@ -1,22 +1,22 @@
 {
   "metadata": {
-    "updated_at_utc": "2026-12-26T12:23:03Z",
+    "updated_at_utc": "2026-12-27T16:13:43Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "40a2ce88c8d30ff9aca73dcee3fb7c1b53a4771b5751e50a1428a6f3578dc5a1",
+    "source_fingerprint": "0454aadb594a667ba8e578deb734fb81906ae6b7af4d543d829711214cf88b8e",
     "quantiles": {
       "min_intelligence_index_quantile": 0.5,
-      "min_accuracy_quantile": 0.435,
+      "min_accuracy_quantile": 0.44,
       "max_wrong_response_quantile": 0.5,
-      "max_eval_time_quantile": 0.7326
+      "max_eval_time_quantile": 0.74
     },
     "include_deprecated": true,
     "computed_thresholds": {
       "min_intelligence_index": 37.4,
-      "min_accuracy_percentage": 43.7,
+      "min_accuracy_percentage": 44.7,
       "max_wrong_response_percentage": 20.3,
-      "max_eval_time_per_task_seconds": 24.5
+      "max_eval_time_per_task_seconds": 24.7
     },
     "counts": {
       "raw_total": 228,
@@ -27,10 +27,10 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 26,
-      "excluded_total": 83,
-      "free_filtered": 9,
-      "recommended_filtered": 4,
+      "filtered_total": 25,
+      "excluded_total": 84,
+      "free_filtered": 8,
+      "recommended_filtered": 3,
       "free_all": 35,
       "recommended_all": 4
     },
@@ -526,22 +526,6 @@
       "rank": 23
     },
     {
-      "id": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
-      "slug": "qwen4-max",
-      "model_name": "Qwen4 Max",
-      "deprecated": false,
-      "intelligence_index": 39.4395314368925,
-      "wrong_response_percentage": 16.000000000000004,
-      "accuracy_percentage": 43.7,
-      "eval_time_per_task": 20.952853135539577,
-      "is_free": true,
-      "is_recommended": true,
-      "highlight": "recommended",
-      "passes_all": true,
-      "failed_rules": [],
-      "rank": 24
-    },
-    {
       "id": "09fea5f5-7217-452d-b693-fcca01e07bdf",
       "slug": "gemini-4-neon-low",
       "model_name": "Gemini 4 Neon (Low)",
@@ -555,7 +539,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 25
+      "rank": 24
     },
     {
       "id": "ea3e1f50-f62d-41d2-849a-9af0413e4d37",
@@ -571,7 +555,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 26
+      "rank": 25
     }
   ]
 }
