@@ -1,7 +1,0 @@
-{
-  "min_intelligence_index_quantile": 0.50,
-  "min_accuracy_quantile": 0.40,
-  "max_wrong_response_quantile": 0.50,
-  "max_eval_time_quantile": 0.75,
-  "include_deprecated": true
-}
