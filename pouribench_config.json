@@ -17,7 +17,7 @@
     {
       "key": "terminal_bench_4_1",
       "label": "Terminal-Bench 4.1",
-      "url": "https://artificialanalysis.ai/api/evaluations/terminal-bench-4-1/models",
+      "url": "https://artificialanalysis.ai/api/evaluations/terminalbench-4-1/models",
       "score_fields": ["score", "accuracy", "passRate", "value"],
       "direction": "high",
       "quantile": 0.3333,
@@ -67,7 +67,7 @@
     {
       "key": "aa_lcr",
       "label": "AA-LCR v1.1",
-      "url": "https://artificialanalysis.ai/api/evaluations/aa-lcr/models",
+      "url": "https://artificialanalysis.ai/api/evaluations/artificial-analysis-long-context-reasoning/models",
       "score_fields": ["score", "accuracy", "value"],
       "direction": "high",
       "quantile": 0.3333,
@@ -107,7 +107,7 @@
     {
       "key": "vials_aa_v2",
       "label": "VIALS-AA v2",
-      "url": "https://artificialanalysis.ai/api/evaluations/vials-aa-v2/models",
+      "url": "https://artificialanalysis.ai/api/evaluations/vials-aa/models",
       "score_fields": ["score", "accuracy", "value"],
       "direction": "high",
       "quantile": 0.3333,
