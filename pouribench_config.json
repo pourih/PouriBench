@@ -62,7 +62,7 @@
       "direction": "high",
       "quantile": 0.3333,
       "scale": "ratio_to_pct",
-      "enabled": true
+      "enabled": false
     },
     {
       "key": "healthbench",
@@ -92,7 +92,7 @@
       "direction": "high",
       "quantile": 0.3333,
       "scale": "ratio_to_pct",
-      "enabled": true
+      "enabled": false
     }
   ]
 }
