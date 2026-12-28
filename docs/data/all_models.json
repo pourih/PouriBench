@@ -1,22 +1,22 @@
 {
   "metadata": {
-    "updated_at_utc": "2026-12-28T15:30:37Z",
+    "updated_at_utc": "2026-12-28T18:16:24Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "15e0adcd7357bdd095ba5a477fb2f1a7a4575efd97576573ec1657fee0cdab49",
+    "source_fingerprint": "821e9546ce72bf772941879ccfc8df719e65b67cae4d4096d3de5a4bce081e8e",
     "quantiles": {
-      "min_intelligence_index_quantile": 0.44,
-      "min_accuracy_quantile": 0.51,
-      "max_hallucination_rate_quantile": 0.56,
-      "max_eval_time_quantile": 0.64
+      "min_intelligence_index_quantile": 0.33,
+      "min_accuracy_quantile": 0.33,
+      "max_hallucination_rate_quantile": 0.67,
+      "max_eval_time_quantile": 0.67
     },
     "include_deprecated": true,
     "computed_thresholds": {
-      "min_intelligence_index": 36.1598306040863,
-      "min_accuracy_percentage": 47.66533333333333,
-      "max_hallucination_rate_percentage": 42.73952852586926,
-      "max_eval_time_per_task_seconds": 15.865456842611852
+      "min_intelligence_index": 31.31205741644557,
+      "min_accuracy_percentage": 38.664,
+      "max_hallucination_rate_percentage": 55.71951373183624,
+      "max_eval_time_per_task_seconds": 17.96108296780493
     },
     "counts": {
       "raw_total": 228,
@@ -27,8 +27,8 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 18,
-      "excluded_total": 91,
+      "filtered_total": 23,
+      "excluded_total": 86,
       "free_filtered": 10,
       "recommended_filtered": 4,
       "free_all": 35,
@@ -397,10 +397,8 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": false,
-      "failed_rules": [
-        "Hallucination Rate (%)"
-      ],
+      "passes_all": true,
+      "failed_rules": [],
       "rank": 14
     },
     {
@@ -487,7 +485,6 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 19
@@ -522,7 +519,6 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 21
@@ -539,10 +535,8 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": false,
-      "failed_rules": [
-        "Hallucination Rate (%)"
-      ],
+      "passes_all": true,
+      "failed_rules": [],
       "rank": 22
     },
     {
@@ -611,7 +605,6 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 26
@@ -819,7 +812,6 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Right Response (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 38
@@ -890,7 +882,6 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Right Response (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 42
@@ -979,8 +970,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)",
-        "Right Response (%)"
+        "Hallucination Rate (%)"
       ],
       "rank": 47
     },
@@ -998,7 +988,6 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Right Response (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 48
@@ -1031,10 +1020,8 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": false,
-      "failed_rules": [
-        "Hallucination Rate (%)"
-      ],
+      "passes_all": true,
+      "failed_rules": [],
       "rank": 50
     },
     {
@@ -1049,10 +1036,8 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": false,
-      "failed_rules": [
-        "Right Response (%)"
-      ],
+      "passes_all": true,
+      "failed_rules": [],
       "rank": 51
     },
     {
@@ -1069,8 +1054,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)",
-        "Right Response (%)"
+        "Hallucination Rate (%)"
       ],
       "rank": 52
     },
@@ -1107,7 +1091,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 54
@@ -1200,7 +1183,6 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)",
         "Right Response (%)",
         "Eval Time per Task (s)"
       ],
@@ -1252,7 +1234,6 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index",
         "Hallucination Rate (%)"
       ],
       "rank": 62
@@ -1271,7 +1252,6 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index",
         "Right Response (%)"
       ],
       "rank": 63
@@ -1290,9 +1270,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index",
-        "Right Response (%)",
-        "Eval Time per Task (s)"
+        "Right Response (%)"
       ],
       "rank": 64
     },
@@ -1310,8 +1288,6 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index",
-        "Right Response (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 65
@@ -1330,7 +1306,6 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index",
         "Right Response (%)",
         "Eval Time per Task (s)"
       ],
@@ -1350,7 +1325,6 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index",
         "Right Response (%)"
       ],
       "rank": 67
@@ -1367,11 +1341,8 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": false,
-      "failed_rules": [
-        "Intelligence Index",
-        "Right Response (%)"
-      ],
+      "passes_all": true,
+      "failed_rules": [],
       "rank": 68
     },
     {
@@ -1388,8 +1359,6 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index",
-        "Right Response (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 69
@@ -1408,7 +1377,6 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index",
         "Right Response (%)"
       ],
       "rank": 70
@@ -1427,7 +1395,6 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index",
         "Hallucination Rate (%)",
         "Eval Time per Task (s)"
       ],
@@ -1447,7 +1414,6 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index",
         "Hallucination Rate (%)"
       ],
       "rank": 72
@@ -1466,9 +1432,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index",
-        "Hallucination Rate (%)",
-        "Right Response (%)"
+        "Hallucination Rate (%)"
       ],
       "rank": 73
     },
@@ -1506,8 +1470,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Right Response (%)",
-        "Eval Time per Task (s)"
+        "Right Response (%)"
       ],
       "rank": 75
     },
@@ -1546,7 +1509,6 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Hallucination Rate (%)",
         "Right Response (%)"
       ],
       "rank": 77
@@ -1566,8 +1528,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Hallucination Rate (%)",
-        "Right Response (%)"
+        "Hallucination Rate (%)"
       ],
       "rank": 78
     },
@@ -1586,7 +1547,6 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Right Response (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 79
@@ -1624,9 +1584,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index",
-        "Hallucination Rate (%)",
-        "Right Response (%)"
+        "Intelligence Index"
       ],
       "rank": 81
     },
@@ -1666,7 +1624,6 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Hallucination Rate (%)",
         "Right Response (%)"
       ],
       "rank": 83
@@ -1742,8 +1699,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index",
-        "Right Response (%)"
+        "Intelligence Index"
       ],
       "rank": 87
     },
@@ -1783,7 +1739,6 @@
       "failed_rules": [
         "Intelligence Index",
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 89
@@ -1822,9 +1777,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index",
-        "Hallucination Rate (%)",
-        "Right Response (%)"
+        "Intelligence Index"
       ],
       "rank": 91
     },
@@ -1901,8 +1854,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Intelligence Index",
-        "Right Response (%)"
+        "Intelligence Index"
       ],
       "rank": 95
     },
@@ -1980,8 +1932,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Hallucination Rate (%)",
-        "Right Response (%)"
+        "Hallucination Rate (%)"
       ],
       "rank": 99
     },
@@ -2019,8 +1970,7 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Hallucination Rate (%)",
-        "Right Response (%)"
+        "Hallucination Rate (%)"
       ],
       "rank": 101
     },
@@ -2058,7 +2008,6 @@
       "passes_all": false,
       "failed_rules": [
         "Intelligence Index",
-        "Hallucination Rate (%)",
         "Right Response (%)"
       ],
       "rank": 103
@@ -2138,8 +2087,7 @@
       "failed_rules": [
         "Intelligence Index",
         "Hallucination Rate (%)",
-        "Right Response (%)",
-        "Eval Time per Task (s)"
+        "Right Response (%)"
       ],
       "rank": 107
     },
