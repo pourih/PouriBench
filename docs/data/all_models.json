@@ -1,20 +1,20 @@
 {
   "metadata": {
-    "updated_at_utc": "2026-12-28T21:59:35Z",
+    "updated_at_utc": "2026-12-28T22:09:18Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "a717e5f8461f7f330bf2d733476c370bf2556be64dca1cdfe622dd30735519f3",
+    "source_fingerprint": "a9480dd31d865f04085d0049b57800678290701c8e2ef57fa2806a6ab20892b5",
     "sort_order": "hallucination_rate_percentage_asc",
     "quantiles": {
       "min_accuracy_quantile": 0.3333,
-      "max_hallucination_rate_quantile": 0.6667,
+      "max_hallucination_rate_quantile": 0.5373,
       "max_eval_time_quantile": 0.6667
     },
     "include_deprecated": true,
     "computed_thresholds": {
       "min_accuracy_percentage": 34.022,
-      "max_hallucination_rate_percentage": 59.45646292957074,
+      "max_hallucination_rate_percentage": 49.94886650385542,
       "max_eval_time_per_task_seconds": 20.518591760778346,
       "evals": {
         "frontiercode_2_0": 17.570591719696946,
@@ -307,8 +307,8 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 38,
-      "excluded_total": 163,
+      "filtered_total": 30,
+      "excluded_total": 171,
       "free_filtered": 9,
       "recommended_filtered": 3,
       "free_all": 35,
@@ -4109,6 +4109,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "FrontierCode 2.0",
         "GDP.pdf v1.1",
         "AA-LCR v1.1"
@@ -4142,8 +4143,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 110
     },
     {
@@ -4175,6 +4178,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 111
@@ -4208,6 +4212,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "FrontierCode 2.0",
         "Terminal-Bench 4.1",
@@ -4245,8 +4250,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 113
     },
     {
@@ -4278,6 +4285,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "FrontierCode 2.0"
       ],
       "rank": 114
@@ -4311,6 +4319,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 115
@@ -4344,6 +4353,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "MMMU-Pro"
       ],
       "rank": 116
@@ -4377,6 +4387,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "Eval Time per Task (s)",
         "TB-Science 0.1",
@@ -4413,8 +4424,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 118
     },
     {
@@ -4446,6 +4459,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "FrontierCode 2.0",
         "FrontierPhysics",
@@ -4484,6 +4498,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "HealthBench"
       ],
       "rank": 120
@@ -4517,6 +4532,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Eval Time per Task (s)",
         "HealthBench",
         "MKA"
@@ -4552,6 +4568,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 122
@@ -4585,6 +4602,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "HealthBench"
       ],
       "rank": 123
@@ -4618,6 +4636,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Eval Time per Task (s)",
         "HealthBench"
       ],
@@ -4650,8 +4669,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 125
     },
     {
@@ -4683,6 +4704,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Eval Time per Task (s)",
         "HealthBench"
       ],
@@ -4715,8 +4737,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 127
     },
     {
@@ -4748,6 +4772,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "HealthBench"
       ],
       "rank": 128
@@ -4779,8 +4804,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 129
     },
     {
@@ -4810,8 +4837,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 130
     },
     {
@@ -4843,6 +4872,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Eval Time per Task (s)",
         "HealthBench"
       ],
@@ -4877,6 +4907,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "FrontierCode 2.0",
         "Terminal-Bench 4.1",
         "FrontierPhysics",
@@ -4914,6 +4945,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 133
@@ -4945,8 +4977,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 134
     },
     {
