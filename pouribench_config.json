@@ -15,6 +15,16 @@
       "enabled": true
     },
     {
+      "key": "terminal_bench_4_1",
+      "label": "Terminal-Bench 4.1",
+      "url": "https://artificialanalysis.ai/api/evaluations/terminal-bench-4-1/models",
+      "score_fields": ["score", "accuracy", "passRate", "value"],
+      "direction": "high",
+      "quantile": 0.3333,
+      "scale": "auto",
+      "enabled": true
+    },
+    {
       "key": "frontierphysics",
       "label": "FrontierPhysics",
       "url": "https://artificialanalysis.ai/api/evaluations/frontierphysics/models",
@@ -55,14 +65,14 @@
       "enabled": true
     },
     {
-      "key": "ifbench",
-      "label": "IFBench",
-      "url": "https://artificialanalysis.ai/api/evaluations/ifbench/models",
-      "score_fields": ["score"],
+      "key": "aa_lcr",
+      "label": "AA-LCR v1.1",
+      "url": "https://artificialanalysis.ai/api/evaluations/aa-lcr/models",
+      "score_fields": ["score", "accuracy", "value"],
       "direction": "high",
       "quantile": 0.3333,
-      "scale": "ratio_to_pct",
-      "enabled": false
+      "scale": "auto",
+      "enabled": true
     },
     {
       "key": "healthbench",
@@ -85,14 +95,24 @@
       "enabled": true
     },
     {
-      "key": "global_mmlu_lite",
-      "label": "Global-MMLU-Lite",
-      "url": "https://artificialanalysis.ai/api/evaluations/global-mmlu-lite/models",
-      "score_fields": ["score"],
+      "key": "mmmu_pro",
+      "label": "MMMU-Pro",
+      "url": "https://artificialanalysis.ai/api/evaluations/mmmu-pro/models",
+      "score_fields": ["score", "accuracy", "value"],
       "direction": "high",
       "quantile": 0.3333,
-      "scale": "ratio_to_pct",
-      "enabled": false
+      "scale": "auto",
+      "enabled": true
+    },
+    {
+      "key": "vials_aa_v2",
+      "label": "VIALS-AA v2",
+      "url": "https://artificialanalysis.ai/api/evaluations/vials-aa-v2/models",
+      "score_fields": ["score", "accuracy", "value"],
+      "direction": "high",
+      "quantile": 0.3333,
+      "scale": "auto",
+      "enabled": true
     }
   ]
 }
