@@ -12,7 +12,7 @@
       <div>
         <h1>PouriBench</h1>
         <p class="subtitle">
-          Filtered LLM ranking based on Artificial Analysis Omniscience benchmarks
+          Filtered LLM ranking using Artificial Analysis Omniscience plus per-eval tertile cutoffs, ranked by Hallucination Rate
         </p>
       </div>
       <div class="header-links">
@@ -69,13 +69,13 @@
     <div class="table-wrap">
       <table id="leaderboard-table">
         <thead>
-          <tr>
+          <tr id="table-head-row">
             <th data-sort="rank" class="sortable num">Rank</th>
             <th data-sort="model_name" class="sortable">Model</th>
-            <th data-sort="intelligence_index" class="sortable num">Intelligence Index</th>
             <th data-sort="hallucination_rate_percentage" class="sortable num">Hallucination Rate (%)</th>
             <th data-sort="accuracy_percentage" class="sortable num">Right Response (%)</th>
             <th data-sort="eval_time_per_task" class="sortable num">Eval Time (s)</th>
+            <th data-sort="evals_scored" class="sortable num">Scored</th>
             <th id="status-col-header" class="hidden">Status</th>
           </tr>
         </thead>
@@ -87,7 +87,7 @@
       <p>
         Data source:
         <a href="https://artificialanalysis.ai/" target="_blank" rel="noopener">Artificial Analysis</a>
-        (AA-Omniscience evaluations).
+        (AA-Omniscience and selected benchmark evaluations).
       </p>
       <p id="updated-at">Last updated: pending first run</p>
     </footer>
