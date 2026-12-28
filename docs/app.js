@@ -1,6 +1,8 @@
 const state = {
   filteredPayload: null,
   allPayload: null,
+  evalDefs: [],
+  dataWarnings: [],
   view: "filtered",
   search: "",
   onlyFree: false,
@@ -12,36 +14,43 @@ const state = {
 const DEFAULT_SORT_DIR = {
   rank: "asc",
   model_name: "asc",
-  intelligence_index: "desc",
   hallucination_rate_percentage: "asc",
   accuracy_percentage: "desc",
   eval_time_per_task: "asc",
+  evals_scored: "desc",
 };
 
 const summaryGrid = document.getElementById("summary-grid");
+const tableHeadRow = document.getElementById("table-head-row");
 const tableBody = document.getElementById("table-body");
 const statusBanner = document.getElementById("status-banner");
-const statusColHeader = document.getElementById("status-col-header");
 const updatedAtEl = document.getElementById("updated-at");
 const tabFiltered = document.getElementById("tab-filtered");
 const tabAll = document.getElementById("tab-all");
 const searchInput = document.getElementById("search-input");
 const filterFree = document.getElementById("filter-free");
 const filterRecommended = document.getElementById("filter-recommended");
-const headerCells = Array.from(document.querySelectorAll("th[data-sort]"));
 
 function formatThreshold(value, decimals = 1) {
   return Number.isFinite(value) ? Number(value).toFixed(decimals) : "-";
 }
 
-function showStatus(message) {
-  statusBanner.textContent = message;
+function updateStatusBanner(extraMessage = "") {
+  const parts = [];
+  if (extraMessage) {
+    parts.push(extraMessage);
+  }
+  const endpointWarnings = state.dataWarnings.filter((w) => w.startsWith("["));
+  if (endpointWarnings.length > 0) {
+    parts.push(`Source warnings (${endpointWarnings.length}): ${endpointWarnings.join(" | ")}`);
+  }
+  if (parts.length === 0) {
+    statusBanner.textContent = "";
+    statusBanner.classList.add("hidden");
+    return;
+  }
+  statusBanner.textContent = parts.join(" — ");
   statusBanner.classList.remove("hidden");
-}
-
-function hideStatus() {
-  statusBanner.textContent = "";
-  statusBanner.classList.add("hidden");
 }
 
 function createSummaryCard(label, value, subtext) {
@@ -69,6 +78,43 @@ function createSummaryCard(label, value, subtext) {
   return card;
 }
 
+function renderHeaderRow() {
+  tableHeadRow.replaceChildren();
+
+  const fixedColumns = [
+    { key: "rank", label: "Rank", className: "sortable num" },
+    { key: "model_name", label: "Model", className: "sortable" },
+    { key: "hallucination_rate_percentage", label: "Hallucination Rate (%)", className: "sortable num" },
+    { key: "accuracy_percentage", label: "Right Response (%)", className: "sortable num" },
+    { key: "eval_time_per_task", label: "Eval Time (s)", className: "sortable num" },
+    { key: "evals_scored", label: "Scored", className: "sortable num" },
+  ];
+
+  for (const col of fixedColumns) {
+    const th = document.createElement("th");
+    th.dataset.sort = col.key;
+    th.className = col.className;
+    th.textContent = col.label;
+    tableHeadRow.appendChild(th);
+  }
+
+  for (const ev of state.evalDefs) {
+    const th = document.createElement("th");
+    th.dataset.sort = `eval:${ev.key}`;
+    th.className = "sortable num";
+    th.textContent = ev.label;
+    tableHeadRow.appendChild(th);
+  }
+
+  const statusTh = document.createElement("th");
+  statusTh.id = "status-col-header";
+  statusTh.textContent = "Status";
+  if (state.view !== "all") {
+    statusTh.classList.add("hidden");
+  }
+  tableHeadRow.appendChild(statusTh);
+}
+
 function renderSummary(metadata) {
   summaryGrid.replaceChildren();
   if (!metadata) return;
@@ -82,13 +128,6 @@ function renderSummary(metadata) {
       "Models Passing",
       `${counts.filtered_total ?? 0} / ${counts.valid_total ?? 0}`,
       `${counts.excluded_total ?? 0} excluded, ${counts.recommended_filtered ?? 0} recommended, ${counts.free_filtered ?? 0} free`
-    )
-  );
-  summaryGrid.appendChild(
-    createSummaryCard(
-      "Min Intelligence Index",
-      `>= ${formatThreshold(thresholds.min_intelligence_index)}`,
-      `Quantile: ${quantiles.min_intelligence_index_quantile ?? "-"}`
     )
   );
   summaryGrid.appendChild(
@@ -113,9 +152,34 @@ function renderSummary(metadata) {
     )
   );
 
+  for (const ev of state.evalDefs) {
+    if (Number.isFinite(ev.threshold)) {
+      const op = ev.direction === "low" ? "<=" : ">=";
+      summaryGrid.appendChild(
+        createSummaryCard(
+          ev.label,
+          `${op} ${formatThreshold(ev.threshold)}`,
+          `q=${ev.quantile}, ${ev.matched_count ?? 0} models`
+        )
+      );
+    } else {
+      summaryGrid.appendChild(
+        createSummaryCard(ev.label, "Unavailable", `status: ${ev.status || "missing"}`)
+      );
+    }
+  }
+
   if (metadata.updated_at_utc) {
     updatedAtEl.textContent = `Last updated: ${metadata.updated_at_utc}`;
   }
+}
+
+function getRowSortValue(row, key) {
+  if (key.startsWith("eval:")) {
+    const evalKey = key.slice(5);
+    return row.eval_scores ? row.eval_scores[evalKey] : null;
+  }
+  return row[key];
 }
 
 function compareRows(a, b, key, dir) {
@@ -123,13 +187,23 @@ function compareRows(a, b, key, dir) {
   if (key === "model_name") {
     return a.model_name.localeCompare(b.model_name) * factor;
   }
-  const diff = (a[key] - b[key]) * factor;
+
+  const valA = getRowSortValue(a, key);
+  const valB = getRowSortValue(b, key);
+  const validA = Number.isFinite(valA);
+  const validB = Number.isFinite(valB);
+
+  if (!validA && !validB) return a.rank - b.rank;
+  if (!validA) return 1;
+  if (!validB) return -1;
+
+  const diff = (valA - valB) * factor;
   if (diff !== 0) return diff;
   return a.rank - b.rank;
 }
 
 function updateSortIndicators() {
-  for (const th of headerCells) {
+  for (const th of tableHeadRow.querySelectorAll("th[data-sort]")) {
     th.classList.remove("sort-asc", "sort-desc");
     if (th.dataset.sort === state.sortKey) {
       th.classList.add(state.sortDir === "asc" ? "sort-asc" : "sort-desc");
@@ -152,7 +226,10 @@ function renderTable() {
   }
 
   const isAllView = state.view === "all";
-  statusColHeader.classList.toggle("hidden", !isAllView);
+  const statusColHeader = document.getElementById("status-col-header");
+  if (statusColHeader) {
+    statusColHeader.classList.toggle("hidden", !isAllView);
+  }
 
   const query = state.search.trim().toLowerCase();
   const visible = payload.models
@@ -172,10 +249,10 @@ function renderTable() {
   tableBody.replaceChildren();
 
   if (visible.length === 0) {
-    showStatus("No models match your current filters.");
+    updateStatusBanner("No models match your current filters.");
     return;
   }
-  hideStatus();
+  updateStatusBanner();
 
   for (const row of visible) {
     const tr = document.createElement("tr");
@@ -211,14 +288,26 @@ function renderTable() {
     tr.appendChild(modelTd);
 
     for (const metricKey of [
-      "intelligence_index",
       "hallucination_rate_percentage",
       "accuracy_percentage",
       "eval_time_per_task",
     ]) {
       const td = document.createElement("td");
       td.className = "num";
-      td.textContent = Number(row[metricKey]).toFixed(2);
+      td.textContent = Number.isFinite(row[metricKey]) ? Number(row[metricKey]).toFixed(2) : "-";
+      tr.appendChild(td);
+    }
+
+    const scoredTd = document.createElement("td");
+    scoredTd.className = "num";
+    scoredTd.textContent = `${row.evals_scored ?? 0}/${row.evals_available ?? 0}`;
+    tr.appendChild(scoredTd);
+
+    for (const ev of state.evalDefs) {
+      const td = document.createElement("td");
+      td.className = "num";
+      const val = row.eval_scores ? row.eval_scores[ev.key] : null;
+      td.textContent = Number.isFinite(val) ? Number(val).toFixed(2) : "-";
       tr.appendChild(td);
     }
 
@@ -265,21 +354,26 @@ filterRecommended.addEventListener("change", (event) => {
   renderTable();
 });
 
-for (const th of headerCells) {
-  th.addEventListener("click", () => {
-    const key = th.dataset.sort;
-    if (state.sortKey === key) {
-      state.sortDir = state.sortDir === "asc" ? "desc" : "asc";
+tableHeadRow.addEventListener("click", (event) => {
+  const th = event.target.closest("th[data-sort]");
+  if (!th) return;
+  const key = th.dataset.sort;
+  if (state.sortKey === key) {
+    state.sortDir = state.sortDir === "asc" ? "desc" : "asc";
+  } else {
+    state.sortKey = key;
+    if (key.startsWith("eval:")) {
+      const ev = state.evalDefs.find((e) => `eval:${e.key}` === key);
+      state.sortDir = ev && ev.direction === "low" ? "asc" : "desc";
     } else {
-      state.sortKey = key;
       state.sortDir = DEFAULT_SORT_DIR[key] || "asc";
     }
-    renderTable();
-  });
-}
+  }
+  renderTable();
+});
 
 async function init() {
-  showStatus("Loading PouriBench data...");
+  updateStatusBanner("Loading PouriBench data...");
   try {
     const [filteredResp, allResp] = await Promise.all([
       fetch("./data/pouribench.json", { cache: "no-store" }),
@@ -287,7 +381,7 @@ async function init() {
     ]);
 
     if (!filteredResp.ok || !allResp.ok) {
-      showStatus(
+      updateStatusBanner(
         "Leaderboard data has not been generated yet. Run the Update PouriBench GitHub Action to populate docs/data/."
       );
       return;
@@ -295,10 +389,15 @@ async function init() {
 
     state.filteredPayload = await filteredResp.json();
     state.allPayload = await allResp.json();
-    renderSummary(state.filteredPayload.metadata);
+    const metadata = state.filteredPayload.metadata || {};
+    state.evalDefs = Array.isArray(metadata.eval_definitions) ? metadata.eval_definitions : [];
+    state.dataWarnings = Array.isArray(metadata.warnings) ? metadata.warnings : [];
+
+    renderHeaderRow();
+    renderSummary(metadata);
     renderTable();
   } catch (err) {
-    showStatus(`Could not load leaderboard data: ${err.message}`);
+    updateStatusBanner(`Could not load leaderboard data: ${err.message}`);
   }
 }
 
