@@ -2,10 +2,10 @@ Rank,Model,Slug,Hallucination Rate (%),Right Response (%),Eval Time per Task (s)
 1,Gemini 4 Carbon (Medium),gemini-4-carbon-medium,4.24,48.93,15.87,7,11,39.45,61.62,15.58,62.86,67.40,38.00,,,,89.25,,none,false,false
 2,Gemini 4 Hydrogen (High),gemini-4-hydrogen-high,8.68,48.17,9.62,7,11,36.33,56.06,11.38,44.76,54.90,41.80,,55.04,,,,recommended,true,true
 3,Gemini 4 Hydrogen (Medium),gemini-4-hydrogen-medium,12.45,48.33,5.94,7,11,31.52,28.79,6.66,17.62,47.70,41.80,,55.26,,,,free,true,false
-4,Gemini 4 Neon (High),gemini-4-neon-high,13.88,59.40,26.21,8,11,43.28,63.64,20.79,65.71,68.40,42.00,,54.56,54.59,,,none,false,false
+4,Gemini 4 Neon (High),gemini-4-neon-high,13.88,59.40,26.21,8,11,43.28,63.64,20.79,65.71,68.40,42.00,,54.56,54.59,,,recommended,true,true
 5,Gemini 4 Argon (Medium),gemini-4-argon-medium,15.41,48.97,0.98,6,11,25.02,56.06,,48.57,42.50,,78.33,,,88.32,,none,false,false
 6,Gemini Helium (High),gemini-helium-high,15.81,53.83,10.46,6,11,37.06,58.59,11.34,51.43,57.10,36.40,,,,,,recommended,true,true
-7,Gemini 4 Neon (Medium),gemini-4-neon-medium,16.24,57.93,9.71,8,11,36.93,55.05,11.96,54.76,63.60,43.20,,54.61,50.91,,,recommended,true,true
+7,Gemini 4 Neon (Medium),gemini-4-neon-medium,16.24,57.93,9.71,8,11,36.93,55.05,11.96,54.76,63.60,43.20,,54.61,50.91,,,none,false,false
 8,Gemini 4 Carbon (Low),gemini-4-carbon-low,19.76,49.23,0.62,6,11,29.62,62.12,12.00,62.38,61.90,43.40,,,,,,none,false,false
 9,Gemini Helium (Medium),gemini-helium-medium,19.87,52.87,2.37,6,11,23.77,39.39,6.75,31.43,45.00,42.00,,,,,,free,true,false
 10,Muse Wonder (Max),muse-wonder,20.87,38.03,9.14,9,11,27.88,53.54,10.29,28.57,39.00,46.20,80.67,,47.49,,58.29,none,false,false
