@@ -5,4 +5,4 @@
 Gemini 4 Hydrogen (High)
 Gemini Helium (High)
 Claude Sonnet 5.6 (Max, Default Fallback)
-Gemini 4 Neon (Medium)
+Gemini 4 Neon (High)
