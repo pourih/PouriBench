@@ -30,7 +30,7 @@
       "url": "https://artificialanalysis.ai/api/evaluations/frontierphysics/models",
       "score_fields": ["score"],
       "direction": "high",
-      "quantile": 0.1400,
+      "quantile": 0.3000,
       "scale": "ratio_to_pct",
       "enabled": true
     },
