@@ -318,17 +318,6 @@ def load_config(path: Path) -> tuple[AppConfig, list[str], bytes]:
     if not isinstance(include_deprecated, bool):
         raise ValueError("Config 'include_deprecated' must be a boolean (true or false).")
 
-    config = AppConfig(
-        min_accuracy_quantile=validate_quantile("min_accuracy_quantile", raw["min_accuracy_quantile"]),
-        max_hallucination_rate_quantile=validate_quantile(
-            "max_hallucination_rate_quantile", raw["max_hallucination_rate_quantile"]
-        ),
-        max_eval_time_quantile=validate_quantile("max_eval_time_quantile", raw["max_eval_time_quantile"]),
-        include_deprecated=include_deprecated,
-        evals=parse_eval_configs(raw["evals"]),
-    )
-    return config, warnings, raw_bytes
-
     exclude_anthropic = raw["exclude_anthropic"]
     if not isinstance(exclude_anthropic, bool):
         raise ValueError("Config 'exclude_anthropic' must be a boolean (true or false).")
@@ -343,6 +332,7 @@ def load_config(path: Path) -> tuple[AppConfig, list[str], bytes]:
         exclude_anthropic=exclude_anthropic,
         evals=parse_eval_configs(raw["evals"]),
     )
+    return config, warnings, raw_bytes
 
 
 def load_model_list(path: Path) -> tuple[list[str], bytes, list[str]]:
@@ -876,7 +866,7 @@ def enrich_and_sort(
 
         if exclude_anthropic and "claude" in row["model_name"].lower():
             failed_rules.append("Being made by Anthropic")
-        
+
         is_recommended = idx in rec_indices
         is_free = (idx in free_indices) or is_recommended
         highlight = "recommended" if is_recommended else ("free" if is_free else "none")
