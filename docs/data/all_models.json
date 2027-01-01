@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "updated_at_utc": "2027-01-01T20:04:51Z",
+    "updated_at_utc": "2027-01-01T20:12:02Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "bd6bcd060a98ccba9ae9646c0e53eb106e30261ebfb453d6fd3c1535796ccca1",
+    "source_fingerprint": "fde646b8c1f5c77ec18122201ddf140ab6a117db4fb37f929c601394ad5b7f4c",
     "sort_order": "hallucination_rate_percentage_asc",
     "quantiles": {
       "min_accuracy_quantile": 0.19,
@@ -19,11 +19,11 @@
       "max_hallucination_rate_percentage": 34.87658756005491,
       "max_eval_time_per_task_seconds": 65.93823836691038,
       "evals": {
-        "frontiercode_2_0": 18.541122222222256,
+        "frontiercode_2_0": 23.230277777777783,
         "terminal_bench_4_1": 18.67621212121214,
         "frontierphysics": 2.5189952531645567,
         "terminal_bench_science": 6.501523809523807,
-        "hle_diamond": 19.89582,
+        "hle_diamond": 20.5105,
         "gdp_pdf": 34.9,
         "aa_lcr": 78.3320333333333,
         "mmmu_pro": 78.0530346820809,
@@ -38,9 +38,9 @@
         "key": "frontiercode_2_0",
         "label": "FrontierCode 2.0",
         "direction": "high",
-        "quantile": 0.3333,
+        "quantile": 0.418,
         "status": "ok",
-        "threshold": 18.541122222222256,
+        "threshold": 23.230277777777783,
         "matched_count": 201
       },
       {
@@ -74,9 +74,9 @@
         "key": "hle_diamond",
         "label": "HLE-Diamond",
         "direction": "high",
-        "quantile": 0.3333,
+        "quantile": 0.345,
         "status": "ok",
-        "threshold": 19.89582,
+        "threshold": 20.5105,
         "matched_count": 210
       },
       {
@@ -149,13 +149,13 @@
         "label": "FrontierCode 2.0",
         "url": "https://artificialanalysis.ai/api/evaluations/frontiercode-2-0/models",
         "direction": "high",
-        "quantile": 0.3333,
+        "quantile": 0.418,
         "enabled": true,
         "raw_count": 225,
         "matched_count": 201,
         "detected_score_field": "score",
         "detected_scale": "ratio_to_pct",
-        "threshold": 18.541122222222256,
+        "threshold": 23.230277777777783,
         "status": "ok",
         "error": null
       },
@@ -209,13 +209,13 @@
         "label": "HLE-Diamond",
         "url": "https://artificialanalysis.ai/api/evaluations/hle-diamond/models",
         "direction": "high",
-        "quantile": 0.3333,
+        "quantile": 0.345,
         "enabled": true,
         "raw_count": 266,
         "matched_count": 210,
         "detected_score_field": "score",
         "detected_scale": "ratio_to_pct",
-        "threshold": 19.89582,
+        "threshold": 20.5105,
         "status": "ok",
         "error": null
       },
@@ -334,9 +334,9 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 25,
-      "excluded_total": 187,
-      "free_filtered": 8,
+      "filtered_total": 24,
+      "excluded_total": 188,
+      "free_filtered": 7,
       "recommended_filtered": 4,
       "free_all": 60,
       "recommended_all": 4,
@@ -976,7 +976,7 @@
         "critpt_v2": 62.0
       },
       "evals_scored": 8,
-      "evals_passed": 7,
+      "evals_passed": 6,
       "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
@@ -984,6 +984,7 @@
       "passes_all": false,
       "failed_rules": [
         "Right Response (%)",
+        "FrontierCode 2.0",
         "FrontierPhysics"
       ],
       "rank": 18
@@ -1845,7 +1846,7 @@
         "critpt_v2": 61.7142857142857
       },
       "evals_scored": 9,
-      "evals_passed": 7,
+      "evals_passed": 6,
       "evals_available": 12,
       "is_free": true,
       "is_recommended": false,
@@ -1853,6 +1854,7 @@
       "passes_all": false,
       "failed_rules": [
         "FrontierPhysics",
+        "HLE-Diamond",
         "GDP.pdf v1.1"
       ],
       "rank": 42
@@ -1997,13 +1999,15 @@
         "critpt_v2": 68.0
       },
       "evals_scored": 8,
-      "evals_passed": 8,
+      "evals_passed": 7,
       "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
-      "failed_rules": [],
+      "failed_rules": [
+        "FrontierCode 2.0"
+      ],
       "rank": 46
     },
     {
@@ -2681,13 +2685,14 @@
         "critpt_v2": 62.2857142857143
       },
       "evals_scored": 12,
-      "evals_passed": 8,
+      "evals_passed": 7,
       "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "FrontierCode 2.0",
         "Terminal-Bench 4.1",
         "TB-Science 0.1",
         "HLE-Diamond",
@@ -2788,14 +2793,15 @@
         "critpt_v2": null
       },
       "evals_scored": 5,
-      "evals_passed": 4,
+      "evals_passed": 3,
       "evals_available": 12,
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
-      "passes_all": true,
+      "passes_all": false,
       "failed_rules": [
-        "Terminal-Bench 4.1"
+        "Terminal-Bench 4.1",
+        "HLE-Diamond"
       ],
       "rank": 67
     },
@@ -3375,7 +3381,7 @@
         "critpt_v2": 57.428571428571395
       },
       "evals_scored": 9,
-      "evals_passed": 7,
+      "evals_passed": 6,
       "evals_available": 12,
       "is_free": true,
       "is_recommended": false,
@@ -3383,6 +3389,7 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
+        "FrontierCode 2.0",
         "FrontierPhysics",
         "HLE-Diamond"
       ],
@@ -3446,7 +3453,7 @@
         "critpt_v2": 62.5714285714286
       },
       "evals_scored": 11,
-      "evals_passed": 7,
+      "evals_passed": 6,
       "evals_available": 12,
       "is_free": true,
       "is_recommended": false,
@@ -3454,6 +3461,7 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
+        "FrontierCode 2.0",
         "FrontierPhysics",
         "GDP.pdf v1.1",
         "AA-LCR v1.1",
@@ -3593,7 +3601,7 @@
         "critpt_v2": 62.2857142857143
       },
       "evals_scored": 8,
-      "evals_passed": 6,
+      "evals_passed": 5,
       "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
@@ -3601,6 +3609,7 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
+        "FrontierCode 2.0",
         "Terminal-Bench 4.1",
         "TB-Science 0.1"
       ],
@@ -4060,7 +4069,7 @@
         "critpt_v2": 57.714285714285694
       },
       "evals_scored": 10,
-      "evals_passed": 8,
+      "evals_passed": 7,
       "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
@@ -4068,6 +4077,7 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
+        "FrontierCode 2.0",
         "FrontierPhysics",
         "GDP.pdf v1.1"
       ],
@@ -4529,7 +4539,7 @@
         "critpt_v2": 78.5714285714286
       },
       "evals_scored": 9,
-      "evals_passed": 7,
+      "evals_passed": 6,
       "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
@@ -4537,6 +4547,7 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
+        "FrontierCode 2.0",
         "AA-Briefcase v1.1",
         "GDPval-AA v2.1"
       ],
@@ -4858,7 +4869,7 @@
         "critpt_v2": 50.2857142857143
       },
       "evals_scored": 10,
-      "evals_passed": 4,
+      "evals_passed": 3,
       "evals_available": 12,
       "is_free": true,
       "is_recommended": false,
@@ -4867,6 +4878,7 @@
       "failed_rules": [
         "Hallucination Rate (%)",
         "Eval Time per Task (s)",
+        "FrontierCode 2.0",
         "TB-Science 0.1",
         "HLE-Diamond",
         "AA-LCR v1.1",
@@ -5007,7 +5019,7 @@
         "critpt_v2": 65.1428571428571
       },
       "evals_scored": 9,
-      "evals_passed": 7,
+      "evals_passed": 6,
       "evals_available": 12,
       "is_free": true,
       "is_recommended": false,
@@ -5015,6 +5027,7 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
+        "FrontierCode 2.0",
         "Terminal-Bench 4.1",
         "AA-Briefcase v1.1"
       ],
@@ -5670,7 +5683,7 @@
         "critpt_v2": 67.14285714285711
       },
       "evals_scored": 8,
-      "evals_passed": 8,
+      "evals_passed": 7,
       "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
@@ -5678,6 +5691,7 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
+        "FrontierCode 2.0",
         "Being made by Anthropic"
       ],
       "rank": 146
@@ -6587,7 +6601,7 @@
         "critpt_v2": 57.99999999999999
       },
       "evals_scored": 9,
-      "evals_passed": 8,
+      "evals_passed": 7,
       "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
@@ -6595,6 +6609,7 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
+        "FrontierCode 2.0",
         "GDP.pdf v1.1"
       ],
       "rank": 171
@@ -6887,7 +6902,7 @@
         "critpt_v2": null
       },
       "evals_scored": 8,
-      "evals_passed": 7,
+      "evals_passed": 6,
       "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
@@ -6895,6 +6910,7 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
+        "FrontierCode 2.0",
         "HLE-Diamond"
       ],
       "rank": 179
@@ -7430,7 +7446,7 @@
         "critpt_v2": 53.4285714285714
       },
       "evals_scored": 12,
-      "evals_passed": 5,
+      "evals_passed": 4,
       "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
@@ -7438,6 +7454,7 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
+        "FrontierCode 2.0",
         "Terminal-Bench 4.1",
         "TB-Science 0.1",
         "HLE-Diamond",
@@ -7910,7 +7927,7 @@
         "critpt_v2": 45.4285714285714
       },
       "evals_scored": 9,
-      "evals_passed": 3,
+      "evals_passed": 2,
       "evals_available": 12,
       "is_free": true,
       "is_recommended": false,
@@ -7918,6 +7935,7 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
+        "FrontierCode 2.0",
         "Terminal-Bench 4.1",
         "TB-Science 0.1",
         "HLE-Diamond",
@@ -7988,7 +8006,7 @@
         "critpt_v2": 52.2857142857143
       },
       "evals_scored": 9,
-      "evals_passed": 4,
+      "evals_passed": 3,
       "evals_available": 12,
       "is_free": true,
       "is_recommended": false,
@@ -7996,6 +8014,7 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
+        "FrontierCode 2.0",
         "Terminal-Bench 4.1",
         "FrontierPhysics",
         "TB-Science 0.1",
@@ -8070,7 +8089,7 @@
         "critpt_v2": 51.4285714285714
       },
       "evals_scored": 10,
-      "evals_passed": 8,
+      "evals_passed": 7,
       "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
@@ -8078,6 +8097,7 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
+        "FrontierCode 2.0",
         "TB-Science 0.1",
         "CritPt v2"
       ],
@@ -8190,7 +8210,7 @@
         "critpt_v2": 51.1428571428571
       },
       "evals_scored": 9,
-      "evals_passed": 3,
+      "evals_passed": 2,
       "evals_available": 12,
       "is_free": true,
       "is_recommended": false,
@@ -8201,6 +8221,7 @@
         "FrontierCode 2.0",
         "Terminal-Bench 4.1",
         "TB-Science 0.1",
+        "HLE-Diamond",
         "AA-Briefcase v1.1",
         "AutomationBench-AA v1.5",
         "CritPt v2"

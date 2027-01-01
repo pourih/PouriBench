@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "updated_at_utc": "2027-01-01T20:04:51Z",
+    "updated_at_utc": "2027-01-01T20:12:02Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "bd6bcd060a98ccba9ae9646c0e53eb106e30261ebfb453d6fd3c1535796ccca1",
+    "source_fingerprint": "fde646b8c1f5c77ec18122201ddf140ab6a117db4fb37f929c601394ad5b7f4c",
     "sort_order": "hallucination_rate_percentage_asc",
     "quantiles": {
       "min_accuracy_quantile": 0.19,
@@ -19,11 +19,11 @@
       "max_hallucination_rate_percentage": 34.87658756005491,
       "max_eval_time_per_task_seconds": 65.93823836691038,
       "evals": {
-        "frontiercode_2_0": 18.541122222222256,
+        "frontiercode_2_0": 23.230277777777783,
         "terminal_bench_4_1": 18.67621212121214,
         "frontierphysics": 2.5189952531645567,
         "terminal_bench_science": 6.501523809523807,
-        "hle_diamond": 19.89582,
+        "hle_diamond": 20.5105,
         "gdp_pdf": 34.9,
         "aa_lcr": 78.3320333333333,
         "mmmu_pro": 78.0530346820809,
@@ -38,9 +38,9 @@
         "key": "frontiercode_2_0",
         "label": "FrontierCode 2.0",
         "direction": "high",
-        "quantile": 0.3333,
+        "quantile": 0.418,
         "status": "ok",
-        "threshold": 18.541122222222256,
+        "threshold": 23.230277777777783,
         "matched_count": 201
       },
       {
@@ -74,9 +74,9 @@
         "key": "hle_diamond",
         "label": "HLE-Diamond",
         "direction": "high",
-        "quantile": 0.3333,
+        "quantile": 0.345,
         "status": "ok",
-        "threshold": 19.89582,
+        "threshold": 20.5105,
         "matched_count": 210
       },
       {
@@ -149,13 +149,13 @@
         "label": "FrontierCode 2.0",
         "url": "https://artificialanalysis.ai/api/evaluations/frontiercode-2-0/models",
         "direction": "high",
-        "quantile": 0.3333,
+        "quantile": 0.418,
         "enabled": true,
         "raw_count": 225,
         "matched_count": 201,
         "detected_score_field": "score",
         "detected_scale": "ratio_to_pct",
-        "threshold": 18.541122222222256,
+        "threshold": 23.230277777777783,
         "status": "ok",
         "error": null
       },
@@ -209,13 +209,13 @@
         "label": "HLE-Diamond",
         "url": "https://artificialanalysis.ai/api/evaluations/hle-diamond/models",
         "direction": "high",
-        "quantile": 0.3333,
+        "quantile": 0.345,
         "enabled": true,
         "raw_count": 266,
         "matched_count": 210,
         "detected_score_field": "score",
         "detected_scale": "ratio_to_pct",
-        "threshold": 19.89582,
+        "threshold": 20.5105,
         "status": "ok",
         "error": null
       },
@@ -334,9 +334,9 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 25,
-      "excluded_total": 187,
-      "free_filtered": 8,
+      "filtered_total": 24,
+      "excluded_total": 188,
+      "free_filtered": 7,
       "recommended_filtered": 4,
       "free_all": 60,
       "recommended_all": 4,
@@ -1047,13 +1047,15 @@
         "critpt_v2": 68.0
       },
       "evals_scored": 8,
-      "evals_passed": 8,
+      "evals_passed": 7,
       "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
-      "failed_rules": [],
+      "failed_rules": [
+        "FrontierCode 2.0"
+      ],
       "rank": 21
     },
     {
@@ -1153,40 +1155,6 @@
       "passes_all": true,
       "failed_rules": [],
       "rank": 24
-    },
-    {
-      "id": "8df710d3-9dae-4498-9b4e-9818238e6f31",
-      "slug": "qwen3-8-2-4t-a95b",
-      "model_name": "Qwen3.8 2.4T A95B",
-      "deprecated": false,
-      "hallucination_rate_percentage": 34.45092322643343,
-      "accuracy_percentage": 31.4,
-      "eval_time_per_task": 38.71082081441132,
-      "eval_scores": {
-        "frontiercode_2_0": null,
-        "terminal_bench_4_1": 11.1111111111111,
-        "frontierphysics": null,
-        "terminal_bench_science": null,
-        "hle_diamond": 20.1,
-        "gdp_pdf": null,
-        "aa_lcr": 80.3333333333333,
-        "mmmu_pro": null,
-        "aa_briefcase": 1424.8,
-        "automationbench_aa": null,
-        "gdpval_aa": 1616.96,
-        "critpt_v2": null
-      },
-      "evals_scored": 5,
-      "evals_passed": 4,
-      "evals_available": 12,
-      "is_free": true,
-      "is_recommended": false,
-      "highlight": "free",
-      "passes_all": true,
-      "failed_rules": [
-        "Terminal-Bench 4.1"
-      ],
-      "rank": 25
     }
   ]
 }

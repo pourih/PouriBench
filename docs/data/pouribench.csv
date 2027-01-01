@@ -23,4 +23,3 @@ Rank,Model,Slug,Hallucination Rate (%),Right Response (%),Eval Time per Task (s)
 22,Qwen3.8 Max (0902),qwen3-8-max,27.06,29.53,19.84,9,12,23.63,38.89,,11.90,24.00,,80.33,82.77,1592.21,,1680.07,51.43,free,true,false
 23,Qwen4 Max,qwen4-max,28.42,43.70,18.81,10,12,26.45,49.49,2.54,23.33,44.90,35.00,,,1676.23,73.63,1815.13,66.00,recommended,true,true
 24,Kimi K3.2 Flash (Max),kimi-k3-2-flash,30.79,35.80,19.04,10,12,30.33,58.59,10.40,37.62,39.30,49.00,,82.77,1746.60,75.74,,58.86,none,false,false
-25,Qwen3.8 2.4T A95B,qwen3-8-2-4t-a95b,34.45,31.40,38.71,5,12,,11.11,,,20.10,,80.33,,1424.80,,1616.96,,free,true,false
