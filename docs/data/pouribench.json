@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "updated_at_utc": "2027-01-01T09:42:40Z",
+    "updated_at_utc": "2027-01-01T09:52:00Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "426845f9dca395cc01ce6d8a0620fd26524ebcdb75b965dcd3c5e2f8e05f72a9",
+    "source_fingerprint": "84e89eca34d46ffa34dce433660ce09bac2a7977a521ac898806a5855ce6c601",
     "sort_order": "hallucination_rate_percentage_asc",
     "quantiles": {
       "min_accuracy_quantile": 0.3333,
@@ -19,13 +19,13 @@
       "evals": {
         "frontiercode_2_0": 18.541122222222256,
         "terminal_bench_4_1": 18.67621212121214,
-        "frontierphysics": 1.4222939521896532,
+        "frontierphysics": 1.3844785076430508,
         "terminal_bench_science": 6.501523809523807,
         "hle_diamond": 19.89582,
         "gdp_pdf": 34.9,
         "aa_lcr": 78.3320333333333,
         "healthbench": 52.93660146816485,
-        "mka": 37.06405485338446,
+        "mka": 43.789615157155474,
         "mmmu_pro": 78.0530346820809,
         "vials_aa_v2": 31.611374407582936
       }
@@ -53,9 +53,9 @@
         "key": "frontierphysics",
         "label": "FrontierPhysics",
         "direction": "high",
-        "quantile": 0.15,
+        "quantile": 0.14,
         "status": "ok",
-        "threshold": 1.4222939521896532,
+        "threshold": 1.3844785076430508,
         "matched_count": 130
       },
       {
@@ -107,9 +107,9 @@
         "key": "mka",
         "label": "MKA",
         "direction": "high",
-        "quantile": 0.15,
+        "quantile": 0.3333,
         "status": "ok",
-        "threshold": 37.06405485338446,
+        "threshold": 43.789615157155474,
         "matched_count": 38
       },
       {
@@ -167,13 +167,13 @@
         "label": "FrontierPhysics",
         "url": "https://artificialanalysis.ai/api/evaluations/frontierphysics/models",
         "direction": "high",
-        "quantile": 0.15,
+        "quantile": 0.14,
         "enabled": true,
         "raw_count": 132,
         "matched_count": 130,
         "detected_score_field": "score",
         "detected_scale": "ratio_to_pct",
-        "threshold": 1.4222939521896532,
+        "threshold": 1.3844785076430508,
         "status": "ok",
         "error": null
       },
@@ -257,13 +257,13 @@
         "label": "MKA",
         "url": "https://artificialanalysis.ai/api/evaluations/mka/models",
         "direction": "high",
-        "quantile": 0.15,
+        "quantile": 0.3333,
         "enabled": true,
         "raw_count": 38,
         "matched_count": 38,
         "detected_score_field": "score",
         "detected_scale": "ratio_to_pct",
-        "threshold": 37.06405485338446,
+        "threshold": 43.789615157155474,
         "status": "ok",
         "error": null
       },
@@ -307,9 +307,9 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 37,
-      "excluded_total": 175,
-      "free_filtered": 12,
+      "filtered_total": 36,
+      "excluded_total": 176,
+      "free_filtered": 11,
       "recommended_filtered": 4,
       "free_all": 60,
       "recommended_all": 4,
@@ -627,37 +627,6 @@
       "rank": 9
     },
     {
-      "id": "09fea5f5-7217-452d-b693-fcca01e07bdf",
-      "slug": "gemini-4-neon-low",
-      "model_name": "Gemini 4 Neon (Low)",
-      "deprecated": false,
-      "hallucination_rate_percentage": 18.754803996925443,
-      "accuracy_percentage": 56.63333333333333,
-      "eval_time_per_task": 4.220874103803017,
-      "eval_scores": {
-        "frontiercode_2_0": 26.9490151515151,
-        "terminal_bench_4_1": 32.8282828282828,
-        "frontierphysics": 5.820325135191337,
-        "terminal_bench_science": 27.142857142857103,
-        "hle_diamond": 54.2,
-        "gdp_pdf": 43.6,
-        "aa_lcr": null,
-        "healthbench": 54.261813285764745,
-        "mka": 43.35029100117755,
-        "mmmu_pro": null,
-        "vials_aa_v2": null
-      },
-      "evals_scored": 8,
-      "evals_passed": 8,
-      "evals_available": 11,
-      "is_free": false,
-      "is_recommended": false,
-      "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
-      "rank": 10
-    },
-    {
       "id": "b3866703-a9f7-4ea2-8f3f-b361c90aaf0e",
       "slug": "gemini-4-carbon-low",
       "model_name": "Gemini 4 Carbon (Low)",
@@ -686,7 +655,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 11
+      "rank": 10
     },
     {
       "id": "93e0c33d-1f89-4533-897a-0ec4a428eabc",
@@ -715,6 +684,37 @@
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
+      "passes_all": true,
+      "failed_rules": [],
+      "rank": 11
+    },
+    {
+      "id": "883e83b3-b4f0-4045-9f0b-5a98405cb38e",
+      "slug": "ling-3-3-flash",
+      "model_name": "Ling 3.3 Flash",
+      "deprecated": false,
+      "hallucination_rate_percentage": 20.768064679130873,
+      "accuracy_percentage": 34.03333333333333,
+      "eval_time_per_task": 14.278608381780181,
+      "eval_scores": {
+        "frontiercode_2_0": 23.9140656565657,
+        "terminal_bench_4_1": 61.11111111111111,
+        "frontierphysics": 1.4093291010070594,
+        "terminal_bench_science": 39.047619047618994,
+        "hle_diamond": 37.1,
+        "gdp_pdf": 38.0,
+        "aa_lcr": null,
+        "healthbench": null,
+        "mka": null,
+        "mmmu_pro": null,
+        "vials_aa_v2": null
+      },
+      "evals_scored": 6,
+      "evals_passed": 6,
+      "evals_available": 11,
+      "is_free": false,
+      "is_recommended": false,
+      "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
       "rank": 12
@@ -937,37 +937,6 @@
       "rank": 19
     },
     {
-      "id": "7d064a11-6e78-4030-b535-cdf940615041",
-      "slug": "claude-haiku-5-5",
-      "model_name": "Claude Haiku 5.5 (Max)",
-      "deprecated": false,
-      "hallucination_rate_percentage": 34.23469387755102,
-      "accuracy_percentage": 34.66666666666667,
-      "eval_time_per_task": 46.997443184211726,
-      "eval_scores": {
-        "frontiercode_2_0": 34.9325505050505,
-        "terminal_bench_4_1": 34.343434343434296,
-        "frontierphysics": 5.933701292575395,
-        "terminal_bench_science": 20.0,
-        "hle_diamond": 29.599999999999998,
-        "gdp_pdf": 35.8,
-        "aa_lcr": 82.6666666666667,
-        "healthbench": 58.48216837943483,
-        "mka": 40.964208159414525,
-        "mmmu_pro": null,
-        "vials_aa_v2": 50.71090047393365
-      },
-      "evals_scored": 10,
-      "evals_passed": 10,
-      "evals_available": 11,
-      "is_free": true,
-      "is_recommended": false,
-      "highlight": "free",
-      "passes_all": true,
-      "failed_rules": [],
-      "rank": 20
-    },
-    {
       "id": "33fa44c1-6be4-4eb6-9543-bca3a6f6a132",
       "slug": "claude-sonnet-5-6",
       "model_name": "Claude Sonnet 5.6 (Max, Default Fallback)",
@@ -996,7 +965,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 21
+      "rank": 20
     },
     {
       "id": "8dbfd68d-413f-4bfa-85e2-f862679a7268",
@@ -1027,7 +996,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 22
+      "rank": 21
     },
     {
       "id": "1eb28e69-c8b9-46bb-b40e-0faf2b8c8ed9",
@@ -1058,7 +1027,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 23
+      "rank": 22
     },
     {
       "id": "54a371c8-20a4-4ea9-a615-61d0cc549c63",
@@ -1089,7 +1058,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 24
+      "rank": 23
     },
     {
       "id": "a4420f12-6102-455f-a699-d3fd4487be86",
@@ -1120,7 +1089,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 25
+      "rank": 24
     },
     {
       "id": "e8d443ba-8aca-4830-a186-ae869bb9c6fe",
@@ -1151,7 +1120,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 26
+      "rank": 25
     },
     {
       "id": "ea3e1f50-f62d-41d2-849a-9af0413e4d37",
@@ -1182,7 +1151,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 27
+      "rank": 26
     },
     {
       "id": "48835014-e7ce-46c1-b892-c0c32a1cb157",
@@ -1213,7 +1182,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 28
+      "rank": 27
     },
     {
       "id": "4e04b9e9-385d-4660-8645-a29301d6eca6",
@@ -1244,7 +1213,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 29
+      "rank": 28
     },
     {
       "id": "c441e158-a87d-4116-911b-93325e4b4f1c",
@@ -1275,7 +1244,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 30
+      "rank": 29
     },
     {
       "id": "16a28c51-9618-4dda-9924-da1c3a9aa219",
@@ -1306,7 +1275,7 @@
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 31
+      "rank": 30
     },
     {
       "id": "e05a4828-0536-4876-870d-a235023f992b",
@@ -1337,7 +1306,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 32
+      "rank": 31
     },
     {
       "id": "ba23f5c7-86e7-4292-913b-f6602720d8cd",
@@ -1368,7 +1337,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 33
+      "rank": 32
     },
     {
       "id": "a3f8100d-e38f-408b-b0fa-0085dae18dc1",
@@ -1399,7 +1368,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 34
+      "rank": 33
     },
     {
       "id": "1f541ef3-913f-4eb2-9d07-0e93c7a9a5e3",
@@ -1430,7 +1399,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 35
+      "rank": 34
     },
     {
       "id": "44cb7922-27b5-4333-b054-108e6178a519",
@@ -1461,7 +1430,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 36
+      "rank": 35
     },
     {
       "id": "e97a4ef5-e817-480e-9595-12f81dc4974f",
@@ -1492,7 +1461,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 37
+      "rank": 36
     }
   ]
 }

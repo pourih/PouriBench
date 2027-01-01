@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "updated_at_utc": "2027-01-01T09:42:40Z",
+    "updated_at_utc": "2027-01-01T09:52:00Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "426845f9dca395cc01ce6d8a0620fd26524ebcdb75b965dcd3c5e2f8e05f72a9",
+    "source_fingerprint": "84e89eca34d46ffa34dce433660ce09bac2a7977a521ac898806a5855ce6c601",
     "sort_order": "hallucination_rate_percentage_asc",
     "quantiles": {
       "min_accuracy_quantile": 0.3333,
@@ -19,13 +19,13 @@
       "evals": {
         "frontiercode_2_0": 18.541122222222256,
         "terminal_bench_4_1": 18.67621212121214,
-        "frontierphysics": 1.4222939521896532,
+        "frontierphysics": 1.3844785076430508,
         "terminal_bench_science": 6.501523809523807,
         "hle_diamond": 19.89582,
         "gdp_pdf": 34.9,
         "aa_lcr": 78.3320333333333,
         "healthbench": 52.93660146816485,
-        "mka": 37.06405485338446,
+        "mka": 43.789615157155474,
         "mmmu_pro": 78.0530346820809,
         "vials_aa_v2": 31.611374407582936
       }
@@ -53,9 +53,9 @@
         "key": "frontierphysics",
         "label": "FrontierPhysics",
         "direction": "high",
-        "quantile": 0.15,
+        "quantile": 0.14,
         "status": "ok",
-        "threshold": 1.4222939521896532,
+        "threshold": 1.3844785076430508,
         "matched_count": 130
       },
       {
@@ -107,9 +107,9 @@
         "key": "mka",
         "label": "MKA",
         "direction": "high",
-        "quantile": 0.15,
+        "quantile": 0.3333,
         "status": "ok",
-        "threshold": 37.06405485338446,
+        "threshold": 43.789615157155474,
         "matched_count": 38
       },
       {
@@ -167,13 +167,13 @@
         "label": "FrontierPhysics",
         "url": "https://artificialanalysis.ai/api/evaluations/frontierphysics/models",
         "direction": "high",
-        "quantile": 0.15,
+        "quantile": 0.14,
         "enabled": true,
         "raw_count": 132,
         "matched_count": 130,
         "detected_score_field": "score",
         "detected_scale": "ratio_to_pct",
-        "threshold": 1.4222939521896532,
+        "threshold": 1.3844785076430508,
         "status": "ok",
         "error": null
       },
@@ -257,13 +257,13 @@
         "label": "MKA",
         "url": "https://artificialanalysis.ai/api/evaluations/mka/models",
         "direction": "high",
-        "quantile": 0.15,
+        "quantile": 0.3333,
         "enabled": true,
         "raw_count": 38,
         "matched_count": 38,
         "detected_score_field": "score",
         "detected_scale": "ratio_to_pct",
-        "threshold": 37.06405485338446,
+        "threshold": 43.789615157155474,
         "status": "ok",
         "error": null
       },
@@ -307,9 +307,9 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 37,
-      "excluded_total": 175,
-      "free_filtered": 12,
+      "filtered_total": 36,
+      "excluded_total": 176,
+      "free_filtered": 11,
       "recommended_filtered": 4,
       "free_all": 60,
       "recommended_all": 4,
@@ -1096,13 +1096,15 @@
         "vials_aa_v2": null
       },
       "evals_scored": 8,
-      "evals_passed": 8,
+      "evals_passed": 7,
       "evals_available": 11,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "MKA"
+      ],
       "rank": 23
     },
     {
@@ -1262,7 +1264,7 @@
         "vials_aa_v2": 38.862559241706165
       },
       "evals_scored": 10,
-      "evals_passed": 9,
+      "evals_passed": 8,
       "evals_available": 11,
       "is_free": false,
       "is_recommended": false,
@@ -1270,7 +1272,8 @@
       "passes_all": false,
       "failed_rules": [
         "Eval Time per Task (s)",
-        "AA-LCR v1.1"
+        "AA-LCR v1.1",
+        "MKA"
       ],
       "rank": 28
     },
@@ -1476,15 +1479,13 @@
         "vials_aa_v2": null
       },
       "evals_scored": 6,
-      "evals_passed": 5,
+      "evals_passed": 6,
       "evals_available": 11,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": false,
-      "failed_rules": [
-        "FrontierPhysics"
-      ],
+      "passes_all": true,
+      "failed_rules": [],
       "rank": 34
     },
     {
@@ -2068,14 +2069,15 @@
         "vials_aa_v2": null
       },
       "evals_scored": 7,
-      "evals_passed": 7,
+      "evals_passed": 6,
       "evals_available": 11,
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Right Response (%)"
+        "Right Response (%)",
+        "MKA"
       ],
       "rank": 51
     },
@@ -2598,13 +2600,15 @@
         "vials_aa_v2": 50.71090047393365
       },
       "evals_scored": 10,
-      "evals_passed": 10,
+      "evals_passed": 9,
       "evals_available": 11,
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "MKA"
+      ],
       "rank": 66
     },
     {
@@ -2663,14 +2667,15 @@
         "vials_aa_v2": 63.03317535545023
       },
       "evals_scored": 10,
-      "evals_passed": 10,
+      "evals_passed": 9,
       "evals_available": 11,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Eval Time per Task (s)"
+        "Eval Time per Task (s)",
+        "MKA"
       ],
       "rank": 68
     },
@@ -5381,7 +5386,7 @@
         "vials_aa_v2": null
       },
       "evals_scored": 8,
-      "evals_passed": 6,
+      "evals_passed": 5,
       "evals_available": 11,
       "is_free": true,
       "is_recommended": false,
@@ -5390,7 +5395,8 @@
       "failed_rules": [
         "Hallucination Rate (%)",
         "TB-Science 0.1",
-        "HLE-Diamond"
+        "HLE-Diamond",
+        "MKA"
       ],
       "rank": 148
     },
@@ -5866,7 +5872,7 @@
         "vials_aa_v2": 37.91469194312796
       },
       "evals_scored": 10,
-      "evals_passed": 8,
+      "evals_passed": 7,
       "evals_available": 11,
       "is_free": true,
       "is_recommended": false,
@@ -5875,7 +5881,8 @@
       "failed_rules": [
         "Hallucination Rate (%)",
         "FrontierPhysics",
-        "GDP.pdf v1.1"
+        "GDP.pdf v1.1",
+        "MKA"
       ],
       "rank": 162
     },
