@@ -126,7 +126,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
     "max_hallucination_rate_quantile": 0.6667,
     "max_eval_time_quantile": 0.6667,
     "include_deprecated": True,
-    "exclude_anthropic": true,
+    "exclude_anthropic": True,
     "evals": DEFAULT_EVALS,
 }
 
