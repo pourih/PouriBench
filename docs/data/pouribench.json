@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "updated_at_utc": "2027-01-01T19:18:19Z",
+    "updated_at_utc": "2027-01-01T19:43:17Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "740cb11749943eb8e7e869ad5e7fecffb995cb02adc227fe640c0a3327474012",
+    "source_fingerprint": "d6e00163d4071e42822b860785276e5abefe43134623383c89cd2d4f8e384f41",
     "sort_order": "hallucination_rate_percentage_asc",
     "quantiles": {
       "min_accuracy_quantile": 0.3333,
@@ -13,6 +13,7 @@
     },
     "include_deprecated": true,
     "exclude_anthropic": true,
+    "max_failed_evals": 1,
     "computed_thresholds": {
       "min_accuracy_percentage": 34.03333333333333,
       "max_hallucination_rate_percentage": 34.87658756005491,
@@ -25,10 +26,11 @@
         "hle_diamond": 19.89582,
         "gdp_pdf": 34.9,
         "aa_lcr": 78.3320333333333,
-        "healthbench": 52.93660146816485,
-        "mka": 43.789615157155474,
         "mmmu_pro": 78.0530346820809,
-        "vials_aa_v2": 31.611374407582936
+        "aa_briefcase": 1324.855622,
+        "automationbench_aa": 52.87975957826615,
+        "gdpval_aa": 1339.36069,
+        "critpt_v2": 52.2857142857143
       }
     },
     "eval_definitions": [
@@ -96,24 +98,6 @@
         "matched_count": 118
       },
       {
-        "key": "healthbench",
-        "label": "HealthBench",
-        "direction": "high",
-        "quantile": 0.15,
-        "status": "ok",
-        "threshold": 52.93660146816485,
-        "matched_count": 46
-      },
-      {
-        "key": "mka",
-        "label": "MKA",
-        "direction": "high",
-        "quantile": 0.3333,
-        "status": "ok",
-        "threshold": 43.789615157155474,
-        "matched_count": 38
-      },
-      {
         "key": "mmmu_pro",
         "label": "MMMU-Pro",
         "direction": "high",
@@ -123,13 +107,40 @@
         "matched_count": 96
       },
       {
-        "key": "vials_aa_v2",
-        "label": "VIALS-AA v2",
+        "key": "aa_briefcase",
+        "label": "AA-Briefcase v1.1",
         "direction": "high",
-        "quantile": 0.15,
+        "quantile": 0.3333,
         "status": "ok",
-        "threshold": 31.611374407582936,
-        "matched_count": 27
+        "threshold": 1324.855622,
+        "matched_count": 212
+      },
+      {
+        "key": "automationbench_aa",
+        "label": "AutomationBench-AA v1.5",
+        "direction": "high",
+        "quantile": 0.3333,
+        "status": "ok",
+        "threshold": 52.87975957826615,
+        "matched_count": 159
+      },
+      {
+        "key": "gdpval_aa",
+        "label": "GDPval-AA v2.1",
+        "direction": "high",
+        "quantile": 0.3333,
+        "status": "ok",
+        "threshold": 1339.36069,
+        "matched_count": 134
+      },
+      {
+        "key": "critpt_v2",
+        "label": "CritPt v2",
+        "direction": "high",
+        "quantile": 0.3333,
+        "status": "ok",
+        "threshold": 52.2857142857143,
+        "matched_count": 190
       }
     ],
     "eval_sources": {
@@ -238,36 +249,6 @@
         "status": "ok",
         "error": null
       },
-      "healthbench": {
-        "key": "healthbench",
-        "label": "HealthBench",
-        "url": "https://artificialanalysis.ai/api/evaluations/healthbench/models",
-        "direction": "high",
-        "quantile": 0.15,
-        "enabled": true,
-        "raw_count": 48,
-        "matched_count": 46,
-        "detected_score_field": "score",
-        "detected_scale": "ratio_to_pct",
-        "threshold": 52.93660146816485,
-        "status": "ok",
-        "error": null
-      },
-      "mka": {
-        "key": "mka",
-        "label": "MKA",
-        "url": "https://artificialanalysis.ai/api/evaluations/mka/models",
-        "direction": "high",
-        "quantile": 0.3333,
-        "enabled": true,
-        "raw_count": 38,
-        "matched_count": 38,
-        "detected_score_field": "score",
-        "detected_scale": "ratio_to_pct",
-        "threshold": 43.789615157155474,
-        "status": "ok",
-        "error": null
-      },
       "mmmu_pro": {
         "key": "mmmu_pro",
         "label": "MMMU-Pro",
@@ -283,18 +264,63 @@
         "status": "ok",
         "error": null
       },
-      "vials_aa_v2": {
-        "key": "vials_aa_v2",
-        "label": "VIALS-AA v2",
-        "url": "https://artificialanalysis.ai/api/evaluations/vials-aa/models",
+      "aa_briefcase": {
+        "key": "aa_briefcase",
+        "label": "AA-Briefcase v1.1",
+        "url": "https://artificialanalysis.ai/api/evaluations/aa-briefcase/models",
         "direction": "high",
-        "quantile": 0.15,
+        "quantile": 0.3333,
         "enabled": true,
-        "raw_count": 27,
-        "matched_count": 27,
+        "raw_count": 360,
+        "matched_count": 212,
+        "detected_score_field": "score",
+        "detected_scale": "raw",
+        "threshold": 1324.855622,
+        "status": "ok",
+        "error": null
+      },
+      "automationbench_aa": {
+        "key": "automationbench_aa",
+        "label": "AutomationBench-AA v1.5",
+        "url": "https://artificialanalysis.ai/api/evaluations/automationbench-aa/models",
+        "direction": "high",
+        "quantile": 0.3333,
+        "enabled": true,
+        "raw_count": 166,
+        "matched_count": 159,
         "detected_score_field": "score",
         "detected_scale": "ratio_to_pct",
-        "threshold": 31.611374407582936,
+        "threshold": 52.87975957826615,
+        "status": "ok",
+        "error": null
+      },
+      "gdpval_aa": {
+        "key": "gdpval_aa",
+        "label": "GDPval-AA v2.1",
+        "url": "https://artificialanalysis.ai/api/evaluations/gdpval-aa/models",
+        "direction": "high",
+        "quantile": 0.3333,
+        "enabled": true,
+        "raw_count": 333,
+        "matched_count": 134,
+        "detected_score_field": "score",
+        "detected_scale": "raw",
+        "threshold": 1339.36069,
+        "status": "ok",
+        "error": null
+      },
+      "critpt_v2": {
+        "key": "critpt_v2",
+        "label": "CritPt v2",
+        "url": "https://artificialanalysis.ai/api/evaluations/critpt-v2/models",
+        "direction": "high",
+        "quantile": 0.3333,
+        "enabled": true,
+        "raw_count": 217,
+        "matched_count": 190,
+        "detected_score_field": "score",
+        "detected_scale": "ratio_to_pct",
+        "threshold": 52.2857142857143,
         "status": "ok",
         "error": null
       }
@@ -308,14 +334,14 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 17,
-      "excluded_total": 195,
+      "filtered_total": 21,
+      "excluded_total": 191,
       "free_filtered": 6,
       "recommended_filtered": 4,
       "free_all": 60,
       "recommended_all": 4,
-      "evals_enabled": 11,
-      "evals_active": 11
+      "evals_enabled": 12,
+      "evals_active": 12
     },
     "warnings": [
       "Skipped 'Muse Wonder Full (Max)': missing evalTimePerTask.",
@@ -364,20 +390,53 @@
         "hle_diamond": 67.4,
         "gdp_pdf": 38.0,
         "aa_lcr": null,
-        "healthbench": null,
-        "mka": null,
         "mmmu_pro": 89.2485549132948,
-        "vials_aa_v2": null
+        "aa_briefcase": 1595.3,
+        "automationbench_aa": 76.72379651457001,
+        "gdpval_aa": null,
+        "critpt_v2": 82.28571428571429
       },
-      "evals_scored": 7,
-      "evals_passed": 7,
-      "evals_available": 11,
+      "evals_scored": 10,
+      "evals_passed": 10,
+      "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
       "rank": 1
+    },
+    {
+      "id": "d366dfa1-d940-4788-aa73-d298c45699b3",
+      "slug": "gemini-4-argon",
+      "model_name": "Gemini 4 Argon (High)",
+      "deprecated": false,
+      "hallucination_rate_percentage": 4.25531914893617,
+      "accuracy_percentage": 48.3,
+      "eval_time_per_task": 12.283724552431703,
+      "eval_scores": {
+        "frontiercode_2_0": 25.7076262626263,
+        "terminal_bench_4_1": 58.0808080808081,
+        "frontierphysics": null,
+        "terminal_bench_science": 52.857142857142904,
+        "hle_diamond": 56.699999999999996,
+        "gdp_pdf": null,
+        "aa_lcr": 79.6666666666667,
+        "mmmu_pro": null,
+        "aa_briefcase": 1480.31,
+        "automationbench_aa": 76.56457656272983,
+        "gdpval_aa": 1639.81,
+        "critpt_v2": 72.8571428571429
+      },
+      "evals_scored": 9,
+      "evals_passed": 9,
+      "evals_available": 12,
+      "is_free": false,
+      "is_recommended": false,
+      "highlight": "none",
+      "passes_all": true,
+      "failed_rules": [],
+      "rank": 2
     },
     {
       "id": "dae0262d-26a4-44d1-925a-6f2731cbda6a",
@@ -395,20 +454,21 @@
         "hle_diamond": 54.900000000000006,
         "gdp_pdf": 41.8,
         "aa_lcr": null,
-        "healthbench": 55.043972686860855,
-        "mka": null,
         "mmmu_pro": null,
-        "vials_aa_v2": null
+        "aa_briefcase": 1493.54,
+        "automationbench_aa": 78.55641583620275,
+        "gdpval_aa": null,
+        "critpt_v2": 78.0
       },
-      "evals_scored": 7,
-      "evals_passed": 7,
-      "evals_available": 11,
+      "evals_scored": 9,
+      "evals_passed": 9,
+      "evals_available": 12,
       "is_free": true,
       "is_recommended": true,
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 2
+      "rank": 3
     },
     {
       "id": "7b62153e-a8ed-46cc-b630-e48f8ea6cc67",
@@ -426,20 +486,21 @@
         "hle_diamond": 59.4,
         "gdp_pdf": 47.8,
         "aa_lcr": null,
-        "healthbench": null,
-        "mka": null,
         "mmmu_pro": null,
-        "vials_aa_v2": null
+        "aa_briefcase": 1789.71,
+        "automationbench_aa": 85.52332902659904,
+        "gdpval_aa": null,
+        "critpt_v2": null
       },
-      "evals_scored": 6,
-      "evals_passed": 6,
-      "evals_available": 11,
+      "evals_scored": 8,
+      "evals_passed": 8,
+      "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 3
+      "rank": 4
     },
     {
       "id": "f0537484-af30-4a8a-bf34-368c552e5cfd",
@@ -457,20 +518,23 @@
         "hle_diamond": 47.699999999999996,
         "gdp_pdf": 41.8,
         "aa_lcr": null,
-        "healthbench": 55.26191517373147,
-        "mka": null,
         "mmmu_pro": null,
-        "vials_aa_v2": null
+        "aa_briefcase": 1296.51,
+        "automationbench_aa": 68.66386093036478,
+        "gdpval_aa": null,
+        "critpt_v2": 77.71428571428571
       },
-      "evals_scored": 7,
-      "evals_passed": 7,
-      "evals_available": 11,
+      "evals_scored": 9,
+      "evals_passed": 8,
+      "evals_available": 12,
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
       "passes_all": true,
-      "failed_rules": [],
-      "rank": 4
+      "failed_rules": [
+        "AA-Briefcase v1.1"
+      ],
+      "rank": 5
     },
     {
       "id": "9b696f5b-b5d2-4b1f-9ed5-7c1446ec8421",
@@ -488,20 +552,21 @@
         "hle_diamond": 68.4,
         "gdp_pdf": 42.0,
         "aa_lcr": null,
-        "healthbench": 54.559007368608356,
-        "mka": 54.59386898347637,
         "mmmu_pro": null,
-        "vials_aa_v2": null
+        "aa_briefcase": 1622.37,
+        "automationbench_aa": 87.28579893798413,
+        "gdpval_aa": null,
+        "critpt_v2": 76.5714285714286
       },
-      "evals_scored": 8,
-      "evals_passed": 8,
-      "evals_available": 11,
+      "evals_scored": 9,
+      "evals_passed": 9,
+      "evals_available": 12,
       "is_free": true,
       "is_recommended": true,
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "a765ad9c-d5ad-401a-bfeb-23164f5e9d86",
@@ -519,20 +584,21 @@
         "hle_diamond": 55.2,
         "gdp_pdf": 47.8,
         "aa_lcr": null,
-        "healthbench": null,
-        "mka": null,
         "mmmu_pro": null,
-        "vials_aa_v2": null
+        "aa_briefcase": 1725.58,
+        "automationbench_aa": 80.0076996995733,
+        "gdpval_aa": null,
+        "critpt_v2": null
       },
-      "evals_scored": 6,
-      "evals_passed": 6,
-      "evals_available": 11,
+      "evals_scored": 8,
+      "evals_passed": 8,
+      "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "48e6f735-f2bc-418f-b99f-3dc5a0ddda77",
@@ -550,20 +616,21 @@
         "hle_diamond": 42.5,
         "gdp_pdf": null,
         "aa_lcr": 78.3333333333333,
-        "healthbench": null,
-        "mka": null,
         "mmmu_pro": 88.3236994219653,
-        "vials_aa_v2": null
+        "aa_briefcase": 1462.57,
+        "automationbench_aa": 70.46416666449328,
+        "gdpval_aa": 1581.79,
+        "critpt_v2": 71.7142857142857
       },
-      "evals_scored": 6,
-      "evals_passed": 6,
-      "evals_available": 11,
+      "evals_scored": 10,
+      "evals_passed": 10,
+      "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "2d6fe409-b577-4a78-9a14-1945c8bb47ce",
@@ -581,20 +648,21 @@
         "hle_diamond": 57.099999999999994,
         "gdp_pdf": 36.4,
         "aa_lcr": null,
-        "healthbench": null,
-        "mka": null,
         "mmmu_pro": null,
-        "vials_aa_v2": null
+        "aa_briefcase": 1654.23,
+        "automationbench_aa": 80.52405749923913,
+        "gdpval_aa": null,
+        "critpt_v2": 79.14285714285711
       },
-      "evals_scored": 6,
-      "evals_passed": 6,
-      "evals_available": 11,
+      "evals_scored": 9,
+      "evals_passed": 9,
+      "evals_available": 12,
       "is_free": true,
       "is_recommended": true,
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "2ba1a8f6-e052-4a33-b178-4db1e86157e4",
@@ -612,20 +680,55 @@
         "hle_diamond": 63.6,
         "gdp_pdf": 43.2,
         "aa_lcr": null,
-        "healthbench": 54.61254541100713,
-        "mka": 50.90673340843892,
         "mmmu_pro": null,
-        "vials_aa_v2": null
+        "aa_briefcase": 1514.28,
+        "automationbench_aa": 78.37784914073534,
+        "gdpval_aa": null,
+        "critpt_v2": 78.0
       },
-      "evals_scored": 8,
-      "evals_passed": 8,
-      "evals_available": 11,
+      "evals_scored": 9,
+      "evals_passed": 9,
+      "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 9
+      "rank": 10
+    },
+    {
+      "id": "09fea5f5-7217-452d-b693-fcca01e07bdf",
+      "slug": "gemini-4-neon-low",
+      "model_name": "Gemini 4 Neon (Low)",
+      "deprecated": false,
+      "hallucination_rate_percentage": 18.754803996925443,
+      "accuracy_percentage": 56.63333333333333,
+      "eval_time_per_task": 4.219448909771381,
+      "eval_scores": {
+        "frontiercode_2_0": 26.9490151515151,
+        "terminal_bench_4_1": 32.8282828282828,
+        "frontierphysics": 5.820325135191337,
+        "terminal_bench_science": 27.142857142857103,
+        "hle_diamond": 54.2,
+        "gdp_pdf": 43.6,
+        "aa_lcr": null,
+        "mmmu_pro": null,
+        "aa_briefcase": 1290.34,
+        "automationbench_aa": 70.42087258442388,
+        "gdpval_aa": null,
+        "critpt_v2": 78.0
+      },
+      "evals_scored": 9,
+      "evals_passed": 8,
+      "evals_available": 12,
+      "is_free": false,
+      "is_recommended": false,
+      "highlight": "none",
+      "passes_all": true,
+      "failed_rules": [
+        "AA-Briefcase v1.1"
+      ],
+      "rank": 11
     },
     {
       "id": "b3866703-a9f7-4ea2-8f3f-b361c90aaf0e",
@@ -643,20 +746,21 @@
         "hle_diamond": 61.9,
         "gdp_pdf": 43.4,
         "aa_lcr": null,
-        "healthbench": null,
-        "mka": null,
         "mmmu_pro": null,
-        "vials_aa_v2": null
+        "aa_briefcase": 1555.76,
+        "automationbench_aa": 75.59460295673675,
+        "gdpval_aa": null,
+        "critpt_v2": 79.71428571428571
       },
-      "evals_scored": 6,
-      "evals_passed": 6,
-      "evals_available": 11,
+      "evals_scored": 9,
+      "evals_passed": 9,
+      "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 10
+      "rank": 12
     },
     {
       "id": "93e0c33d-1f89-4533-897a-0ec4a428eabc",
@@ -674,20 +778,89 @@
         "hle_diamond": 45.0,
         "gdp_pdf": 42.0,
         "aa_lcr": null,
-        "healthbench": null,
-        "mka": null,
         "mmmu_pro": null,
-        "vials_aa_v2": null
+        "aa_briefcase": 1516.32,
+        "automationbench_aa": 69.83395522159141,
+        "gdpval_aa": null,
+        "critpt_v2": 78.5714285714286
       },
-      "evals_scored": 6,
-      "evals_passed": 6,
-      "evals_available": 11,
+      "evals_scored": 9,
+      "evals_passed": 9,
+      "evals_available": 12,
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 11
+      "rank": 13
+    },
+    {
+      "id": "272f5f03-aea9-4675-a244-2b753b618cdf",
+      "slug": "grok-4-7-high",
+      "model_name": "Grok 4.7 (High)",
+      "deprecated": true,
+      "hallucination_rate_percentage": 20.206067544361765,
+      "accuracy_percentage": 41.766666666666666,
+      "eval_time_per_task": 46.115306183469464,
+      "eval_scores": {
+        "frontiercode_2_0": 27.5427777777778,
+        "terminal_bench_4_1": 25.7575757575758,
+        "frontierphysics": 6.504872017497782,
+        "terminal_bench_science": 11.4285714285714,
+        "hle_diamond": 23.599999999999998,
+        "gdp_pdf": 45.2,
+        "aa_lcr": 77.0,
+        "mmmu_pro": null,
+        "aa_briefcase": 1623.6,
+        "automationbench_aa": 65.12760177122242,
+        "gdpval_aa": 1722.55,
+        "critpt_v2": 55.71428571428571
+      },
+      "evals_scored": 11,
+      "evals_passed": 10,
+      "evals_available": 12,
+      "is_free": false,
+      "is_recommended": false,
+      "highlight": "none",
+      "passes_all": true,
+      "failed_rules": [
+        "AA-LCR v1.1"
+      ],
+      "rank": 14
+    },
+    {
+      "id": "883e83b3-b4f0-4045-9f0b-5a98405cb38e",
+      "slug": "ling-3-3-flash",
+      "model_name": "Ling 3.3 Flash",
+      "deprecated": false,
+      "hallucination_rate_percentage": 20.768064679130873,
+      "accuracy_percentage": 34.03333333333333,
+      "eval_time_per_task": 14.349129935846786,
+      "eval_scores": {
+        "frontiercode_2_0": 23.9140656565657,
+        "terminal_bench_4_1": 61.11111111111111,
+        "frontierphysics": 1.4093291010070594,
+        "terminal_bench_science": 39.047619047618994,
+        "hle_diamond": 37.1,
+        "gdp_pdf": 38.0,
+        "aa_lcr": null,
+        "mmmu_pro": null,
+        "aa_briefcase": 1632.49,
+        "automationbench_aa": 78.70906771767923,
+        "gdpval_aa": null,
+        "critpt_v2": null
+      },
+      "evals_scored": 8,
+      "evals_passed": 7,
+      "evals_available": 12,
+      "is_free": false,
+      "is_recommended": false,
+      "highlight": "none",
+      "passes_all": true,
+      "failed_rules": [
+        "FrontierPhysics"
+      ],
+      "rank": 15
     },
     {
       "id": "ff2f3f3d-783f-4e27-8a39-47237501a313",
@@ -705,20 +878,21 @@
         "hle_diamond": 39.0,
         "gdp_pdf": 46.2,
         "aa_lcr": 80.6666666666667,
-        "healthbench": null,
-        "mka": 47.48947737590245,
         "mmmu_pro": null,
-        "vials_aa_v2": 58.29383886255924
+        "aa_briefcase": 1645.22,
+        "automationbench_aa": 56.026530364407165,
+        "gdpval_aa": 1786.83,
+        "critpt_v2": 71.1428571428571
       },
-      "evals_scored": 9,
-      "evals_passed": 9,
-      "evals_available": 11,
+      "evals_scored": 11,
+      "evals_passed": 11,
+      "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 12
+      "rank": 16
     },
     {
       "id": "38a98e3d-779b-49ec-b005-230a3a72088a",
@@ -736,20 +910,21 @@
         "hle_diamond": 34.5,
         "gdp_pdf": 44.2,
         "aa_lcr": null,
-        "healthbench": null,
-        "mka": null,
         "mmmu_pro": 83.8150289017341,
-        "vials_aa_v2": null
+        "aa_briefcase": 1604.14,
+        "automationbench_aa": 55.313485831134166,
+        "gdpval_aa": null,
+        "critpt_v2": 70.85714285714289
       },
-      "evals_scored": 7,
-      "evals_passed": 7,
-      "evals_available": 11,
+      "evals_scored": 10,
+      "evals_passed": 10,
+      "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 13
+      "rank": 17
     },
     {
       "id": "c13a93ac-6049-4e35-88bb-82eab56800c3",
@@ -767,20 +942,21 @@
         "hle_diamond": 35.099999999999994,
         "gdp_pdf": 43.8,
         "aa_lcr": null,
-        "healthbench": null,
-        "mka": null,
         "mmmu_pro": null,
-        "vials_aa_v2": null
+        "aa_briefcase": 1569.54,
+        "automationbench_aa": 74.14762931638869,
+        "gdpval_aa": null,
+        "critpt_v2": null
       },
-      "evals_scored": 6,
-      "evals_passed": 6,
-      "evals_available": 11,
+      "evals_scored": 8,
+      "evals_passed": 8,
+      "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 14
+      "rank": 18
     },
     {
       "id": "9999672c-b687-4026-9c15-5cef02ff53bb",
@@ -798,20 +974,21 @@
         "hle_diamond": 33.7,
         "gdp_pdf": null,
         "aa_lcr": 83.0,
-        "healthbench": null,
-        "mka": null,
         "mmmu_pro": null,
-        "vials_aa_v2": null
+        "aa_briefcase": 1563.98,
+        "automationbench_aa": null,
+        "gdpval_aa": 1697.79,
+        "critpt_v2": 68.0
       },
-      "evals_scored": 5,
-      "evals_passed": 5,
-      "evals_available": 11,
+      "evals_scored": 8,
+      "evals_passed": 8,
+      "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 15
+      "rank": 19
     },
     {
       "id": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
@@ -829,20 +1006,21 @@
         "hle_diamond": 44.9,
         "gdp_pdf": 35.0,
         "aa_lcr": null,
-        "healthbench": null,
-        "mka": null,
         "mmmu_pro": null,
-        "vials_aa_v2": 31.753554502369667
+        "aa_briefcase": 1676.23,
+        "automationbench_aa": 73.62923143942614,
+        "gdpval_aa": 1815.13,
+        "critpt_v2": 66.0
       },
-      "evals_scored": 7,
-      "evals_passed": 7,
-      "evals_available": 11,
+      "evals_scored": 10,
+      "evals_passed": 10,
+      "evals_available": 12,
       "is_free": true,
       "is_recommended": true,
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 16
+      "rank": 20
     },
     {
       "id": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
@@ -860,20 +1038,21 @@
         "hle_diamond": 39.300000000000004,
         "gdp_pdf": 49.0,
         "aa_lcr": null,
-        "healthbench": null,
-        "mka": null,
         "mmmu_pro": 82.7745664739884,
-        "vials_aa_v2": null
+        "aa_briefcase": 1746.6,
+        "automationbench_aa": 75.74198131669131,
+        "gdpval_aa": null,
+        "critpt_v2": 58.8571428571429
       },
-      "evals_scored": 7,
-      "evals_passed": 7,
-      "evals_available": 11,
+      "evals_scored": 10,
+      "evals_passed": 10,
+      "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 17
+      "rank": 21
     }
   ]
 }
