@@ -12,7 +12,7 @@
       "url": "https://artificialanalysis.ai/api/evaluations/frontiercode-2-0/models",
       "score_fields": ["score"],
       "direction": "high",
-      "quantile": 0.3333,
+      "quantile": 0.4180,
       "scale": "ratio_to_pct",
       "enabled": true
     },
@@ -52,7 +52,7 @@
       "url": "https://artificialanalysis.ai/api/evaluations/hle-diamond/models",
       "score_fields": ["score"],
       "direction": "high",
-      "quantile": 0.3333,
+      "quantile": 0.3450,
       "scale": "ratio_to_pct",
       "enabled": true
     },
