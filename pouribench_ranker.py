@@ -126,6 +126,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
     "max_hallucination_rate_quantile": 0.6667,
     "max_eval_time_quantile": 0.6667,
     "include_deprecated": True,
+    "exclude_anthropic": true,
     "evals": DEFAULT_EVALS,
 }
 
@@ -157,6 +158,7 @@ class AppConfig:
     max_hallucination_rate_quantile: float
     max_eval_time_quantile: float
     include_deprecated: bool
+    exclude_anthropic: bool
     evals: tuple[EvalConfig, ...]
 
 
@@ -326,6 +328,21 @@ def load_config(path: Path) -> tuple[AppConfig, list[str], bytes]:
         evals=parse_eval_configs(raw["evals"]),
     )
     return config, warnings, raw_bytes
+
+    exclude_anthropic = raw["exclude_anthropic"]
+    if not isinstance(exclude_anthropic, bool):
+        raise ValueError("Config 'exclude_anthropic' must be a boolean (true or false).")
+
+    config = AppConfig(
+        min_accuracy_quantile=validate_quantile("min_accuracy_quantile", raw["min_accuracy_quantile"]),
+        max_hallucination_rate_quantile=validate_quantile(
+            "max_hallucination_rate_quantile", raw["max_hallucination_rate_quantile"]
+        ),
+        max_eval_time_quantile=validate_quantile("max_eval_time_quantile", raw["max_eval_time_quantile"]),
+        include_deprecated=include_deprecated,
+        exclude_anthropic=exclude_anthropic,
+        evals=parse_eval_configs(raw["evals"]),
+    )
 
 
 def load_model_list(path: Path) -> tuple[list[str], bytes, list[str]]:
@@ -816,6 +833,7 @@ def enrich_and_sort(
     eval_sources: dict[str, dict[str, Any]],
     free_entries: list[str],
     recommended_entries: list[str],
+    exclude_anthropic: bool = False,
 ) -> tuple[list[dict[str, Any]], list[str]]:
     free_indices, free_warnings = match_model_entries(rows, free_entries, FREE_MODELS_PATH.name)
     rec_indices, rec_warnings = match_model_entries(rows, recommended_entries, RECOMMENDED_MODELS_PATH.name)
@@ -856,6 +874,9 @@ def enrich_and_sort(
             else:
                 failed_rules.append(ev.label)
 
+        if exclude_anthropic and "claude" in row["model_name"].lower():
+            failed_rules.append("Being made by Anthropic")
+        
         is_recommended = idx in rec_indices
         is_free = (idx in free_indices) or is_recommended
         highlight = "recommended" if is_recommended else ("free" if is_free else "none")
@@ -1125,6 +1146,7 @@ def run(force: bool = False, strict: bool = False) -> None:
         eval_sources=eval_sources,
         free_entries=free_entries,
         recommended_entries=rec_entries,
+        exclude_anthropic=config.exclude_anthropic,
     )
     warnings.extend(match_warnings)
 
@@ -1165,6 +1187,7 @@ def run(force: bool = False, strict: bool = False) -> None:
             "max_eval_time_quantile": config.max_eval_time_quantile,
         },
         "include_deprecated": config.include_deprecated,
+        "exclude_anthropic": config.exclude_anthropic,
         "computed_thresholds": computed_thresholds,
         "eval_definitions": eval_defs,
         "eval_sources": eval_sources,
