@@ -127,6 +127,7 @@ DEFAULT_CONFIG: dict[str, Any] = {
     "max_eval_time_quantile": 0.6667,
     "include_deprecated": True,
     "exclude_anthropic": True,
+    "max_failed_evals": 1,
     "evals": DEFAULT_EVALS,
 }
 
@@ -159,6 +160,7 @@ class AppConfig:
     max_eval_time_quantile: float
     include_deprecated: bool
     exclude_anthropic: bool
+    max_failed_evals: int
     evals: tuple[EvalConfig, ...]
 
 
@@ -322,6 +324,10 @@ def load_config(path: Path) -> tuple[AppConfig, list[str], bytes]:
     if not isinstance(exclude_anthropic, bool):
         raise ValueError("Config 'exclude_anthropic' must be a boolean (true or false).")
 
+    max_failed_evals = raw["max_failed_evals"]
+    if isinstance(max_failed_evals, bool) or not isinstance(max_failed_evals, int) or max_failed_evals < 0:
+        raise ValueError("Config 'max_failed_evals' must be a non-negative integer (e.g. 0 or 1).")
+
     config = AppConfig(
         min_accuracy_quantile=validate_quantile("min_accuracy_quantile", raw["min_accuracy_quantile"]),
         max_hallucination_rate_quantile=validate_quantile(
@@ -330,6 +336,7 @@ def load_config(path: Path) -> tuple[AppConfig, list[str], bytes]:
         max_eval_time_quantile=validate_quantile("max_eval_time_quantile", raw["max_eval_time_quantile"]),
         include_deprecated=include_deprecated,
         exclude_anthropic=exclude_anthropic,
+        max_failed_evals=max_failed_evals,
         evals=parse_eval_configs(raw["evals"]),
     )
     return config, warnings, raw_bytes
@@ -824,6 +831,7 @@ def enrich_and_sort(
     free_entries: list[str],
     recommended_entries: list[str],
     exclude_anthropic: bool = False,
+    max_failed_evals: int = 0,
 ) -> tuple[list[dict[str, Any]], list[str]]:
     free_indices, free_warnings = match_model_entries(rows, free_entries, FREE_MODELS_PATH.name)
     rec_indices, rec_warnings = match_model_entries(rows, recommended_entries, RECOMMENDED_MODELS_PATH.name)
@@ -836,16 +844,21 @@ def enrich_and_sort(
     enriched: list[dict[str, Any]] = []
     for idx, row in enumerate(rows):
         failed_rules: list[str] = []
+        base_failed_count = 0
         if row["hallucination_rate_percentage"] > base_thresholds["max_hallucination_rate_percentage"]:
             failed_rules.append("Hallucination Rate (%)")
+            base_failed_count += 1
         if row["accuracy_percentage"] < base_thresholds["min_accuracy_percentage"]:
             failed_rules.append("Right Response (%)")
+            base_failed_count += 1
         if row["eval_time_per_task"] > base_thresholds["max_eval_time_per_task_seconds"]:
             failed_rules.append("Eval Time per Task (s)")
+            base_failed_count += 1
 
         normalized_scores: dict[str, float | None] = {}
         evals_scored = 0
         evals_passed = 0
+        eval_failed_count = 0
         for ev in eval_configs:
             if not ev.enabled:
                 continue
@@ -863,9 +876,11 @@ def enrich_and_sort(
                 evals_passed += 1
             else:
                 failed_rules.append(ev.label)
+                eval_failed_count += 1
 
         if exclude_anthropic and "claude" in row["model_name"].lower():
             failed_rules.append("Being made by Anthropic")
+            base_failed_count += 1
 
         is_recommended = idx in rec_indices
         is_free = (idx in free_indices) or is_recommended
@@ -881,7 +896,7 @@ def enrich_and_sort(
                 "is_free": is_free,
                 "is_recommended": is_recommended,
                 "highlight": highlight,
-                "passes_all": len(failed_rules) == 0,
+                "passes_all": base_failed_count == 0 and eval_failed_count <= max_failed_evals,
                 "failed_rules": failed_rules,
             }
         )
@@ -1137,6 +1152,7 @@ def run(force: bool = False, strict: bool = False) -> None:
         free_entries=free_entries,
         recommended_entries=rec_entries,
         exclude_anthropic=config.exclude_anthropic,
+        max_failed_evals=config.max_failed_evals,
     )
     warnings.extend(match_warnings)
 
@@ -1178,6 +1194,7 @@ def run(force: bool = False, strict: bool = False) -> None:
         },
         "include_deprecated": config.include_deprecated,
         "exclude_anthropic": config.exclude_anthropic,
+        "max_failed_evals": config.max_failed_evals,
         "computed_thresholds": computed_thresholds,
         "eval_definitions": eval_defs,
         "eval_sources": eval_sources,
