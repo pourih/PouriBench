@@ -1,3 +1,5 @@
+const THEME_STORAGE_KEY = "pouribench-theme";
+
 const state = {
   filteredPayload: null,
   allPayload: null,
@@ -20,7 +22,7 @@ const DEFAULT_SORT_DIR = {
   evals_scored: "desc",
 };
 
-const summaryGrid = document.getElementById("summary-grid");
+const summarySection = document.getElementById("summary-section");
 const tableHeadRow = document.getElementById("table-head-row");
 const tableBody = document.getElementById("table-body");
 const statusBanner = document.getElementById("status-banner");
@@ -30,6 +32,57 @@ const tabAll = document.getElementById("tab-all");
 const searchInput = document.getElementById("search-input");
 const filterFree = document.getElementById("filter-free");
 const filterRecommended = document.getElementById("filter-recommended");
+const themeToggleBtn = document.getElementById("theme-toggle");
+
+function getSavedTheme() {
+  try {
+    const val = localStorage.getItem(THEME_STORAGE_KEY);
+    return val === "dark" || val === "light" ? val : null;
+  } catch (e) {
+    return null;
+  }
+}
+
+function getSystemTheme() {
+  return window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+}
+
+function applyTheme(theme) {
+  document.documentElement.dataset.theme = theme;
+  if (themeToggleBtn) {
+    themeToggleBtn.textContent = theme === "dark" ? "Light mode" : "Dark mode";
+    themeToggleBtn.setAttribute("aria-pressed", String(theme === "dark"));
+  }
+}
+
+function initTheme() {
+  applyTheme(getSavedTheme() || getSystemTheme());
+
+  if (window.matchMedia) {
+    const mq = window.matchMedia("(prefers-color-scheme: dark)");
+    const onChange = (event) => {
+      if (!getSavedTheme()) {
+        applyTheme(event.matches ? "dark" : "light");
+      }
+    };
+    if (typeof mq.addEventListener === "function") {
+      mq.addEventListener("change", onChange);
+    } else if (typeof mq.addListener === "function") {
+      mq.addListener(onChange);
+    }
+  }
+
+  if (themeToggleBtn) {
+    themeToggleBtn.addEventListener("click", () => {
+      const current = document.documentElement.dataset.theme === "dark" ? "dark" : "light";
+      const next = current === "dark" ? "light" : "dark";
+      try {
+        localStorage.setItem(THEME_STORAGE_KEY, next);
+      } catch (e) {}
+      applyTheme(next);
+    });
+  }
+}
 
 function formatThreshold(value, decimals = 1) {
   return Number.isFinite(value) ? Number(value).toFixed(decimals) : "-";
@@ -53,19 +106,30 @@ function updateStatusBanner(extraMessage = "") {
   statusBanner.classList.remove("hidden");
 }
 
-function createSummaryCard(label, value, subtext) {
+function createSummaryCard(label, value, subtext, options = {}) {
   const card = document.createElement("div");
-  card.className = "summary-card";
+  card.className = options.primary ? "summary-card summary-card-primary" : "summary-card";
+
+  const labelRow = document.createElement("div");
+  labelRow.className = "summary-label-row";
 
   const labelEl = document.createElement("div");
   labelEl.className = "summary-label";
   labelEl.textContent = label;
+  labelRow.appendChild(labelEl);
+
+  if (options.tag) {
+    const tagEl = document.createElement("span");
+    tagEl.className = "primary-tag";
+    tagEl.textContent = options.tag;
+    labelRow.appendChild(tagEl);
+  }
 
   const valueEl = document.createElement("div");
   valueEl.className = "summary-value";
   valueEl.textContent = value;
 
-  card.appendChild(labelEl);
+  card.appendChild(labelRow);
   card.appendChild(valueEl);
 
   if (subtext) {
@@ -76,6 +140,43 @@ function createSummaryCard(label, value, subtext) {
   }
 
   return card;
+}
+
+function createEvalChip(ev) {
+  const chip = document.createElement("div");
+  chip.className = "eval-chip";
+
+  const top = document.createElement("div");
+  top.className = "eval-chip-top";
+
+  const nameEl = document.createElement("span");
+  nameEl.className = "eval-chip-name";
+  nameEl.title = ev.label;
+  nameEl.textContent = ev.label;
+
+  const valEl = document.createElement("span");
+  valEl.className = "eval-chip-val";
+  if (Number.isFinite(ev.threshold)) {
+    const op = ev.direction === "low" ? "<=" : ">=";
+    valEl.textContent = `${op} ${formatThreshold(ev.threshold)}`;
+  } else {
+    valEl.textContent = "N/A";
+  }
+
+  top.appendChild(nameEl);
+  top.appendChild(valEl);
+  chip.appendChild(top);
+
+  const subEl = document.createElement("div");
+  subEl.className = "eval-chip-sub";
+  if (Number.isFinite(ev.threshold)) {
+    subEl.textContent = `q=${ev.quantile} · ${ev.matched_count ?? 0} models`;
+  } else {
+    subEl.textContent = `status: ${ev.status || "missing"}`;
+  }
+  chip.appendChild(subEl);
+
+  return chip;
 }
 
 function renderHeaderRow() {
@@ -116,35 +217,39 @@ function renderHeaderRow() {
 }
 
 function renderSummary(metadata) {
-  summaryGrid.replaceChildren();
+  summarySection.replaceChildren();
   if (!metadata) return;
 
   const counts = metadata.counts || {};
   const thresholds = metadata.computed_thresholds || {};
   const quantiles = metadata.quantiles || {};
 
-  summaryGrid.appendChild(
+  const coreRow = document.createElement("div");
+  coreRow.className = "summary-core";
+
+  coreRow.appendChild(
     createSummaryCard(
       "Models Passing",
       `${counts.filtered_total ?? 0} / ${counts.valid_total ?? 0}`,
-      `${counts.excluded_total ?? 0} excluded, ${counts.recommended_filtered ?? 0} recommended, ${counts.free_filtered ?? 0} free`
+      `${counts.excluded_total ?? 0} excluded · ${counts.recommended_filtered ?? 0} rec · ${counts.free_filtered ?? 0} free`
     )
   );
-  summaryGrid.appendChild(
+  coreRow.appendChild(
     createSummaryCard(
       "Max Hallucination Rate",
       `<= ${formatThreshold(thresholds.max_hallucination_rate_percentage)}%`,
-      `Quantile: ${quantiles.max_hallucination_rate_quantile ?? "-"}`
+      `Quantile: ${quantiles.max_hallucination_rate_quantile ?? "-"}`,
+      { primary: true, tag: "Primary" }
     )
   );
-  summaryGrid.appendChild(
+  coreRow.appendChild(
     createSummaryCard(
       "Min Right Response",
       `>= ${formatThreshold(thresholds.min_accuracy_percentage)}%`,
       `Quantile: ${quantiles.min_accuracy_quantile ?? "-"}`
     )
   );
-  summaryGrid.appendChild(
+  coreRow.appendChild(
     createSummaryCard(
       "Max Eval Time",
       `<= ${formatThreshold(thresholds.max_eval_time_per_task_seconds)}s`,
@@ -152,21 +257,40 @@ function renderSummary(metadata) {
     )
   );
 
-  for (const ev of state.evalDefs) {
-    if (Number.isFinite(ev.threshold)) {
-      const op = ev.direction === "low" ? "<=" : ">=";
-      summaryGrid.appendChild(
-        createSummaryCard(
-          ev.label,
-          `${op} ${formatThreshold(ev.threshold)}`,
-          `q=${ev.quantile}, ${ev.matched_count ?? 0} models`
-        )
-      );
-    } else {
-      summaryGrid.appendChild(
-        createSummaryCard(ev.label, "Unavailable", `status: ${ev.status || "missing"}`)
-      );
+  summarySection.appendChild(coreRow);
+
+  if (state.evalDefs.length > 0) {
+    const evalsPanel = document.createElement("div");
+    evalsPanel.className = "evals-panel";
+
+    const panelHeader = document.createElement("div");
+    panelHeader.className = "evals-panel-header";
+
+    const panelTitle = document.createElement("span");
+    panelTitle.className = "evals-panel-title";
+    panelTitle.textContent = "Benchmark Eval Cutoffs";
+
+    const panelMeta = document.createElement("span");
+    panelMeta.className = "evals-panel-meta";
+    const activeCount = counts.evals_active ?? state.evalDefs.length;
+    const metaParts = [`${activeCount} active`];
+    if (Number.isFinite(metadata.max_failed_evals) && metadata.max_failed_evals > 0) {
+      const noun = metadata.max_failed_evals === 1 ? "eval miss" : "eval misses";
+      metaParts.push(`up to ${metadata.max_failed_evals} ${noun} forgiven`);
     }
+    panelMeta.textContent = metaParts.join(" · ");
+
+    panelHeader.appendChild(panelTitle);
+    panelHeader.appendChild(panelMeta);
+    evalsPanel.appendChild(panelHeader);
+
+    const evalsGrid = document.createElement("div");
+    evalsGrid.className = "evals-grid";
+    for (const ev of state.evalDefs) {
+      evalsGrid.appendChild(createEvalChip(ev));
+    }
+    evalsPanel.appendChild(evalsGrid);
+    summarySection.appendChild(evalsPanel);
   }
 
   if (metadata.updated_at_utc) {
@@ -315,8 +439,14 @@ function renderTable() {
       const statusTd = document.createElement("td");
       if (row.passes_all) {
         const forgiven = Array.isArray(row.failed_rules) ? row.failed_rules : [];
-        statusTd.textContent =
-          forgiven.length > 0 ? `Pass (forgiven: ${forgiven.join(", ")})` : "Pass";
+        if (forgiven.length > 0) {
+          const span = document.createElement("span");
+          span.className = "status-forgiven";
+          span.textContent = `Pass (forgiven: ${forgiven.join(", ")})`;
+          statusTd.appendChild(span);
+        } else {
+          statusTd.textContent = "Pass";
+        }
       } else {
         const failedText = (row.failed_rules || []).join(", ");
         statusTd.appendChild(createBadge(`Failed: ${failedText}`, "badge-failed"));
@@ -375,6 +505,7 @@ tableHeadRow.addEventListener("click", (event) => {
 });
 
 async function init() {
+  initTheme();
   updateStatusBanner("Loading PouriBench data...");
   try {
     const [filteredResp, allResp] = await Promise.all([
