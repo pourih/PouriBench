@@ -49,7 +49,7 @@ function updateStatusBanner(extraMessage = "") {
     statusBanner.classList.add("hidden");
     return;
   }
-  statusBanner.textContent = parts.join(" — ");
+  statusBanner.textContent = parts.join(" - ");
   statusBanner.classList.remove("hidden");
 }
 
@@ -314,7 +314,9 @@ function renderTable() {
     if (isAllView) {
       const statusTd = document.createElement("td");
       if (row.passes_all) {
-        statusTd.textContent = "Pass";
+        const forgiven = Array.isArray(row.failed_rules) ? row.failed_rules : [];
+        statusTd.textContent =
+          forgiven.length > 0 ? `Pass (forgiven: ${forgiven.join(", ")})` : "Pass";
       } else {
         const failedText = (row.failed_rules || []).join(", ");
         statusTd.appendChild(createBadge(`Failed: ${failedText}`, "badge-failed"));
