@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "updated_at_utc": "2027-01-01T20:12:02Z",
+    "updated_at_utc": "2027-01-01T20:15:39Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "fde646b8c1f5c77ec18122201ddf140ab6a117db4fb37f929c601394ad5b7f4c",
+    "source_fingerprint": "d534eebdfcd082a1b62aa0259848be2bba84ac25bea4fe51fa45270c2df87e61",
     "sort_order": "hallucination_rate_percentage_asc",
     "quantiles": {
       "min_accuracy_quantile": 0.19,
@@ -19,7 +19,7 @@
       "max_hallucination_rate_percentage": 34.87658756005491,
       "max_eval_time_per_task_seconds": 65.93823836691038,
       "evals": {
-        "frontiercode_2_0": 23.230277777777783,
+        "frontiercode_2_0": 23.701376262626248,
         "terminal_bench_4_1": 18.67621212121214,
         "frontierphysics": 2.5189952531645567,
         "terminal_bench_science": 6.501523809523807,
@@ -38,9 +38,9 @@
         "key": "frontiercode_2_0",
         "label": "FrontierCode 2.0",
         "direction": "high",
-        "quantile": 0.418,
+        "quantile": 0.4275,
         "status": "ok",
-        "threshold": 23.230277777777783,
+        "threshold": 23.701376262626248,
         "matched_count": 201
       },
       {
@@ -149,13 +149,13 @@
         "label": "FrontierCode 2.0",
         "url": "https://artificialanalysis.ai/api/evaluations/frontiercode-2-0/models",
         "direction": "high",
-        "quantile": 0.418,
+        "quantile": 0.4275,
         "enabled": true,
         "raw_count": 225,
         "matched_count": 201,
         "detected_score_field": "score",
         "detected_scale": "ratio_to_pct",
-        "threshold": 23.230277777777783,
+        "threshold": 23.701376262626248,
         "status": "ok",
         "error": null
       },
@@ -334,9 +334,9 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 24,
-      "excluded_total": 188,
-      "free_filtered": 7,
+      "filtered_total": 23,
+      "excluded_total": 189,
+      "free_filtered": 6,
       "recommended_filtered": 4,
       "free_all": 60,
       "recommended_all": 4,
@@ -1059,40 +1059,6 @@
       "rank": 21
     },
     {
-      "id": "b112af07-3bd5-4647-b09f-b23204361bb2",
-      "slug": "qwen3-8-max",
-      "model_name": "Qwen3.8 Max (0902)",
-      "deprecated": true,
-      "hallucination_rate_percentage": 27.057710501419113,
-      "accuracy_percentage": 29.533333333333335,
-      "eval_time_per_task": 19.83944324831489,
-      "eval_scores": {
-        "frontiercode_2_0": 23.6340909090909,
-        "terminal_bench_4_1": 38.8888888888889,
-        "frontierphysics": null,
-        "terminal_bench_science": 11.9047619047619,
-        "hle_diamond": 24.0,
-        "gdp_pdf": null,
-        "aa_lcr": 80.3333333333333,
-        "mmmu_pro": 82.7745664739884,
-        "aa_briefcase": 1592.21,
-        "automationbench_aa": null,
-        "gdpval_aa": 1680.07,
-        "critpt_v2": 51.4285714285714
-      },
-      "evals_scored": 9,
-      "evals_passed": 8,
-      "evals_available": 12,
-      "is_free": true,
-      "is_recommended": false,
-      "highlight": "free",
-      "passes_all": true,
-      "failed_rules": [
-        "CritPt v2"
-      ],
-      "rank": 22
-    },
-    {
       "id": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
       "slug": "qwen4-max",
       "model_name": "Qwen4 Max",
@@ -1122,7 +1088,7 @@
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 23
+      "rank": 22
     },
     {
       "id": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
@@ -1154,7 +1120,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 24
+      "rank": 23
     }
   ]
 }

@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "updated_at_utc": "2027-01-01T20:12:02Z",
+    "updated_at_utc": "2027-01-01T20:15:39Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "fde646b8c1f5c77ec18122201ddf140ab6a117db4fb37f929c601394ad5b7f4c",
+    "source_fingerprint": "d534eebdfcd082a1b62aa0259848be2bba84ac25bea4fe51fa45270c2df87e61",
     "sort_order": "hallucination_rate_percentage_asc",
     "quantiles": {
       "min_accuracy_quantile": 0.19,
@@ -19,7 +19,7 @@
       "max_hallucination_rate_percentage": 34.87658756005491,
       "max_eval_time_per_task_seconds": 65.93823836691038,
       "evals": {
-        "frontiercode_2_0": 23.230277777777783,
+        "frontiercode_2_0": 23.701376262626248,
         "terminal_bench_4_1": 18.67621212121214,
         "frontierphysics": 2.5189952531645567,
         "terminal_bench_science": 6.501523809523807,
@@ -38,9 +38,9 @@
         "key": "frontiercode_2_0",
         "label": "FrontierCode 2.0",
         "direction": "high",
-        "quantile": 0.418,
+        "quantile": 0.4275,
         "status": "ok",
-        "threshold": 23.230277777777783,
+        "threshold": 23.701376262626248,
         "matched_count": 201
       },
       {
@@ -149,13 +149,13 @@
         "label": "FrontierCode 2.0",
         "url": "https://artificialanalysis.ai/api/evaluations/frontiercode-2-0/models",
         "direction": "high",
-        "quantile": 0.418,
+        "quantile": 0.4275,
         "enabled": true,
         "raw_count": 225,
         "matched_count": 201,
         "detected_score_field": "score",
         "detected_scale": "ratio_to_pct",
-        "threshold": 23.230277777777783,
+        "threshold": 23.701376262626248,
         "status": "ok",
         "error": null
       },
@@ -334,9 +334,9 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 24,
-      "excluded_total": 188,
-      "free_filtered": 7,
+      "filtered_total": 23,
+      "excluded_total": 189,
+      "free_filtered": 6,
       "recommended_filtered": 4,
       "free_all": 60,
       "recommended_all": 4,
@@ -2193,13 +2193,14 @@
         "critpt_v2": 51.4285714285714
       },
       "evals_scored": 9,
-      "evals_passed": 8,
+      "evals_passed": 7,
       "evals_available": 12,
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
-      "passes_all": true,
+      "passes_all": false,
       "failed_rules": [
+        "FrontierCode 2.0",
         "CritPt v2"
       ],
       "rank": 51
@@ -4729,7 +4730,7 @@
         "critpt_v2": 74.8571428571429
       },
       "evals_scored": 10,
-      "evals_passed": 9,
+      "evals_passed": 8,
       "evals_available": 12,
       "is_free": false,
       "is_recommended": false,
@@ -4737,6 +4738,7 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
+        "FrontierCode 2.0",
         "AA-Briefcase v1.1"
       ],
       "rank": 119
