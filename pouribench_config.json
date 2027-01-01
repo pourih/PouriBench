@@ -4,6 +4,7 @@
   "max_eval_time_quantile": 0.9000,
   "include_deprecated": true,
   "exclude_anthropic": true,
+  "max_failed_evals": 1,
   "evals": [
     {
       "key": "frontiercode_2_0",
@@ -83,7 +84,7 @@
       "direction": "high",
       "quantile": 0.1500,
       "scale": "ratio_to_pct",
-      "enabled": true
+      "enabled": false
     },
     {
       "key": "mka",
@@ -93,7 +94,7 @@
       "direction": "high",
       "quantile": 0.3333,
       "scale": "ratio_to_pct",
-      "enabled": true
+      "enabled": false
     },
     {
       "key": "mmmu_pro",
@@ -112,6 +113,46 @@
       "score_fields": ["score", "accuracy", "value"],
       "direction": "high",
       "quantile": 0.1500,
+      "scale": "auto",
+      "enabled": false
+    },
+    {
+      "key": "aa_briefcase",
+      "label": "AA-Briefcase v1.1",
+      "url": "https://artificialanalysis.ai/api/evaluations/aa-briefcase/models",
+      "score_fields": ["score", "elo", "rating", "value"],
+      "direction": "high",
+      "quantile": 0.3333,
+      "scale": "auto",
+      "enabled": true
+    },
+    {
+      "key": "automationbench_aa",
+      "label": "AutomationBench-AA v1.5",
+      "url": "https://artificialanalysis.ai/api/evaluations/automationbench-aa/models",
+      "score_fields": ["score", "accuracy", "value"],
+      "direction": "high",
+      "quantile": 0.3333,
+      "scale": "auto",
+      "enabled": true
+    },
+    {
+      "key": "gdpval_aa",
+      "label": "GDPval-AA v2.1",
+      "url": "https://artificialanalysis.ai/api/evaluations/gdpval-aa/models",
+      "score_fields": ["score", "elo", "rating", "value"],
+      "direction": "high",
+      "quantile": 0.3333,
+      "scale": "auto",
+      "enabled": true
+    },
+    {
+      "key": "critpt_v2",
+      "label": "CritPt v2",
+      "url": "https://artificialanalysis.ai/api/evaluations/critpt-v2/models",
+      "score_fields": ["score", "accuracy", "value"],
+      "direction": "high",
+      "quantile": 0.3333,
       "scale": "auto",
       "enabled": true
     }
