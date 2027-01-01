@@ -1,21 +1,21 @@
 {
   "metadata": {
-    "updated_at_utc": "2027-01-01T15:23:05Z",
+    "updated_at_utc": "2027-01-01T19:18:19Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "bbfa284bc674b7ede7078c3370c485ad819e4dbe8dfd62d6d0c7764a8e9e09f3",
+    "source_fingerprint": "740cb11749943eb8e7e869ad5e7fecffb995cb02adc227fe640c0a3327474012",
     "sort_order": "hallucination_rate_percentage_asc",
     "quantiles": {
       "min_accuracy_quantile": 0.3333,
-      "max_hallucination_rate_quantile": 0.5,
+      "max_hallucination_rate_quantile": 0.3333,
       "max_eval_time_quantile": 0.9
     },
     "include_deprecated": true,
     "exclude_anthropic": true,
     "computed_thresholds": {
       "min_accuracy_percentage": 34.03333333333333,
-      "max_hallucination_rate_percentage": 45.971737566926826,
+      "max_hallucination_rate_percentage": 34.87658756005491,
       "max_eval_time_per_task_seconds": 65.93823836691038,
       "evals": {
         "frontiercode_2_0": 18.541122222222256,
@@ -308,8 +308,8 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 24,
-      "excluded_total": 188,
+      "filtered_total": 17,
+      "excluded_total": 195,
       "free_filtered": 6,
       "recommended_filtered": 4,
       "free_all": 60,
@@ -2826,6 +2826,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Being made by Anthropic"
       ],
       "rank": 72
@@ -2859,6 +2860,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "FrontierCode 2.0",
         "Terminal-Bench 4.1",
@@ -2897,6 +2899,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "FrontierPhysics",
         "GDP.pdf v1.1",
         "MMMU-Pro",
@@ -2933,6 +2936,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Being made by Anthropic"
       ],
       "rank": 75
@@ -2966,6 +2970,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Being made by Anthropic"
       ],
       "rank": 76
@@ -2999,6 +3004,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "Eval Time per Task (s)",
         "Terminal-Bench 4.1"
@@ -3034,6 +3040,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "FrontierCode 2.0",
         "Terminal-Bench 4.1",
@@ -3071,8 +3078,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 79
     },
     {
@@ -3102,8 +3111,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 80
     },
     {
@@ -3135,6 +3146,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 81
@@ -3168,6 +3180,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "FrontierCode 2.0",
         "FrontierPhysics",
@@ -3207,6 +3220,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "FrontierPhysics",
         "HLE-Diamond"
@@ -3242,6 +3256,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Being made by Anthropic"
       ],
       "rank": 84
@@ -3275,6 +3290,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "FrontierPhysics",
         "GDP.pdf v1.1",
@@ -3312,6 +3328,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "GDP.pdf v1.1",
         "Being made by Anthropic"
@@ -3347,6 +3364,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Being made by Anthropic"
       ],
       "rank": 87
@@ -3378,8 +3396,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 88
     },
     {
@@ -3411,6 +3431,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Terminal-Bench 4.1",
         "TB-Science 0.1"
       ],
@@ -3445,6 +3466,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "FrontierCode 2.0",
         "Terminal-Bench 4.1",
@@ -3485,6 +3507,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "FrontierCode 2.0",
         "Terminal-Bench 4.1",
@@ -3526,6 +3549,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "FrontierCode 2.0",
         "Terminal-Bench 4.1",
@@ -3566,6 +3590,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "FrontierCode 2.0",
         "TB-Science 0.1",
@@ -3603,6 +3628,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "FrontierCode 2.0",
         "Terminal-Bench 4.1",
@@ -3640,6 +3666,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Terminal-Bench 4.1"
       ],
       "rank": 95
@@ -3673,6 +3700,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Eval Time per Task (s)"
       ],
       "rank": 96
@@ -3706,6 +3734,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Being made by Anthropic"
       ],
       "rank": 97
@@ -3739,6 +3768,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Right Response (%)",
         "FrontierCode 2.0",
         "FrontierPhysics",
@@ -3774,8 +3804,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 99
     },
     {
@@ -3807,6 +3839,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Being made by Anthropic"
       ],
       "rank": 100
@@ -3840,6 +3873,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "FrontierPhysics",
         "GDP.pdf v1.1"
       ],
@@ -3874,6 +3908,7 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "Eval Time per Task (s)",
         "Being made by Anthropic"
       ],
@@ -3906,8 +3941,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 103
     },
     {
@@ -3937,8 +3974,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 104
     },
     {
@@ -3970,6 +4009,7 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
+        "Hallucination Rate (%)",
         "FrontierPhysics"
       ],
       "rank": 105
@@ -4001,8 +4041,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Hallucination Rate (%)"
+      ],
       "rank": 106
     },
     {
