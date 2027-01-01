@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "updated_at_utc": "2027-01-01T10:01:01Z",
+    "updated_at_utc": "2027-01-01T14:27:59Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "17836fb38acbc808c832c2e72ef3bfedd886c2ded30be8338ab1bdb1cc84ba17",
+    "source_fingerprint": "e1f6bec75acdae5a19f94cef5643855a8a098ef27931bcb04712d1c7e9f963a7",
     "sort_order": "hallucination_rate_percentage_asc",
     "quantiles": {
       "min_accuracy_quantile": 0.3333,
@@ -15,7 +15,7 @@
     "computed_thresholds": {
       "min_accuracy_percentage": 34.03333333333333,
       "max_hallucination_rate_percentage": 45.971737566926826,
-      "max_eval_time_per_task_seconds": 66.04720703918127,
+      "max_eval_time_per_task_seconds": 65.93823836691038,
       "evals": {
         "frontiercode_2_0": 18.541122222222256,
         "terminal_bench_4_1": 18.67621212121214,
@@ -354,7 +354,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 4.242819843342036,
       "accuracy_percentage": 48.93333333333334,
-      "eval_time_per_task": 17.264687253956318,
+      "eval_time_per_task": 16.91962858657694,
       "eval_scores": {
         "frontiercode_2_0": 39.4523232323232,
         "terminal_bench_4_1": 61.616161616161605,
@@ -385,7 +385,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 8.681672025723474,
       "accuracy_percentage": 48.16666666666667,
-      "eval_time_per_task": 9.54889892875903,
+      "eval_time_per_task": 9.379199408979913,
       "eval_scores": {
         "frontiercode_2_0": 36.3275252525253,
         "terminal_bench_4_1": 56.0606060606061,
@@ -416,7 +416,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 10.510948905109489,
       "accuracy_percentage": 54.333333333333336,
-      "eval_time_per_task": 16.84938387093999,
+      "eval_time_per_task": 17.750911172001686,
       "eval_scores": {
         "frontiercode_2_0": 47.8293939393939,
         "terminal_bench_4_1": 68.1818181818182,
@@ -447,7 +447,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 12.451612903225806,
       "accuracy_percentage": 48.333333333333336,
-      "eval_time_per_task": 6.556376845781963,
+      "eval_time_per_task": 6.400975466725956,
       "eval_scores": {
         "frontiercode_2_0": 31.523939393939397,
         "terminal_bench_4_1": 28.7878787878788,
@@ -478,7 +478,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 13.875205254515599,
       "accuracy_percentage": 59.4,
-      "eval_time_per_task": 26.690398346061748,
+      "eval_time_per_task": 26.27761263360502,
       "eval_scores": {
         "frontiercode_2_0": 43.277272727272695,
         "terminal_bench_4_1": 63.636363636363605,
@@ -509,7 +509,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 14.885777450257923,
       "accuracy_percentage": 54.766666666666666,
-      "eval_time_per_task": 6.60517794603488,
+      "eval_time_per_task": 6.946752457004556,
       "eval_scores": {
         "frontiercode_2_0": 45.1633080808081,
         "terminal_bench_4_1": 63.636363636363605,
@@ -540,7 +540,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 15.41476159372959,
       "accuracy_percentage": 48.96666666666666,
-      "eval_time_per_task": 0.954729855812393,
+      "eval_time_per_task": 0.9475593442638557,
       "eval_scores": {
         "frontiercode_2_0": 25.018484848484903,
         "terminal_bench_4_1": 56.0606060606061,
@@ -571,7 +571,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 15.812274368231046,
       "accuracy_percentage": 53.833333333333336,
-      "eval_time_per_task": 11.053181793697926,
+      "eval_time_per_task": 10.89731502486091,
       "eval_scores": {
         "frontiercode_2_0": 37.055757575757596,
         "terminal_bench_4_1": 58.585858585858595,
@@ -602,7 +602,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 16.24405705229794,
       "accuracy_percentage": 57.93333333333334,
-      "eval_time_per_task": 10.284685173079948,
+      "eval_time_per_task": 10.258245303198558,
       "eval_scores": {
         "frontiercode_2_0": 36.9268434343434,
         "terminal_bench_4_1": 55.050505050505,
@@ -633,7 +633,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 19.763624425476035,
       "accuracy_percentage": 49.233333333333334,
-      "eval_time_per_task": 0.6988551942215661,
+      "eval_time_per_task": 0.6807398269819807,
       "eval_scores": {
         "frontiercode_2_0": 29.618989898989902,
         "terminal_bench_4_1": 62.121212121212096,
@@ -664,7 +664,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 19.872701555869874,
       "accuracy_percentage": 52.86666666666666,
-      "eval_time_per_task": 2.442367952873372,
+      "eval_time_per_task": 2.4307130023498758,
       "eval_scores": {
         "frontiercode_2_0": 23.768661616161598,
         "terminal_bench_4_1": 39.3939393939394,
@@ -695,7 +695,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 20.87143625605164,
       "accuracy_percentage": 38.03333333333334,
-      "eval_time_per_task": 9.69774990867357,
+      "eval_time_per_task": 9.651739318856082,
       "eval_scores": {
         "frontiercode_2_0": 27.875303030303,
         "terminal_bench_4_1": 53.5353535353535,
@@ -726,7 +726,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 22.168284789644012,
       "accuracy_percentage": 38.2,
-      "eval_time_per_task": 6.364327185118002,
+      "eval_time_per_task": 6.320507956746165,
       "eval_scores": {
         "frontiercode_2_0": 26.625227272727297,
         "terminal_bench_4_1": 39.3939393939394,
@@ -757,7 +757,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 22.50733137829912,
       "accuracy_percentage": 54.53333333333333,
-      "eval_time_per_task": 1.218581806082058,
+      "eval_time_per_task": 1.2688699849836362,
       "eval_scores": {
         "frontiercode_2_0": 40.8807323232323,
         "terminal_bench_4_1": 47.979797979798,
@@ -819,7 +819,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 28.419182948490228,
       "accuracy_percentage": 43.7,
-      "eval_time_per_task": 18.83785271408344,
+      "eval_time_per_task": 18.8088694276448,
       "eval_scores": {
         "frontiercode_2_0": 26.4534595959596,
         "terminal_bench_4_1": 49.494949494949495,
@@ -850,7 +850,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 30.78920041536864,
       "accuracy_percentage": 35.8,
-      "eval_time_per_task": 19.003225121903554,
+      "eval_time_per_task": 19.03855494138062,
       "eval_scores": {
         "frontiercode_2_0": 30.3329545454545,
         "terminal_bench_4_1": 58.585858585858595,
@@ -881,7 +881,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 30.952380952380953,
       "accuracy_percentage": 76.2,
-      "eval_time_per_task": 20.10446015808364,
+      "eval_time_per_task": 20.116746674923288,
       "eval_scores": {
         "frontiercode_2_0": 50.8742171717172,
         "terminal_bench_4_1": 73.7373737373737,
@@ -912,7 +912,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 34.624413145539904,
       "accuracy_percentage": 71.6,
-      "eval_time_per_task": 9.60865229882934,
+      "eval_time_per_task": 9.622337180932673,
       "eval_scores": {
         "frontiercode_2_0": 48.854116161616204,
         "terminal_bench_4_1": 62.626262626262594,
@@ -943,7 +943,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 34.70744680851064,
       "accuracy_percentage": 74.93333333333332,
-      "eval_time_per_task": 2.9502531928428253,
+      "eval_time_per_task": 2.9531591083939293,
       "eval_scores": {
         "frontiercode_2_0": 53.223762626262605,
         "terminal_bench_4_1": 67.6767676767677,
@@ -974,7 +974,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 35.225806451612904,
       "accuracy_percentage": 74.16666666666667,
-      "eval_time_per_task": 2.3198224483923395,
+      "eval_time_per_task": 2.3219464762748854,
       "eval_scores": {
         "frontiercode_2_0": 52.9256060606061,
         "terminal_bench_4_1": 66.1616161616162,
@@ -1005,7 +1005,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 36.122733612273365,
       "accuracy_percentage": 76.1,
-      "eval_time_per_task": 3.9995449588080207,
+      "eval_time_per_task": 3.9955170123993726,
       "eval_scores": {
         "frontiercode_2_0": 53.2383333333333,
         "terminal_bench_4_1": 68.68686868686869,
@@ -1036,7 +1036,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 36.25806451612903,
       "accuracy_percentage": 74.16666666666667,
-      "eval_time_per_task": 2.1412991534157593,
+      "eval_time_per_task": 2.1418946706623476,
       "eval_scores": {
         "frontiercode_2_0": 54.347121212121195,
         "terminal_bench_4_1": 64.6464646464647,
@@ -1067,7 +1067,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 36.75432969852469,
       "accuracy_percentage": 48.03333333333333,
-      "eval_time_per_task": 23.40775665376077,
+      "eval_time_per_task": 23.246873566860064,
       "eval_scores": {
         "frontiercode_2_0": 36.8595202020202,
         "terminal_bench_4_1": 46.4646464646465,
@@ -1098,7 +1098,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 36.97850821744627,
       "accuracy_percentage": 47.266666666666666,
-      "eval_time_per_task": 8.756519928683282,
+      "eval_time_per_task": 8.694104693892811,
       "eval_scores": {
         "frontiercode_2_0": 37.457904040404,
         "terminal_bench_4_1": 42.9292929292929,
@@ -1129,7 +1129,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 38.91454965357968,
       "accuracy_percentage": 71.13333333333334,
-      "eval_time_per_task": 3.8126976185939023,
+      "eval_time_per_task": 3.8165242949965723,
       "eval_scores": {
         "frontiercode_2_0": 51.134772727272704,
         "terminal_bench_4_1": 61.616161616161605,
@@ -1160,7 +1160,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 39.1845979614949,
       "accuracy_percentage": 70.56666666666666,
-      "eval_time_per_task": 2.293683885521468,
+      "eval_time_per_task": 2.2934011072904745,
       "eval_scores": {
         "frontiercode_2_0": 52.3900252525253,
         "terminal_bench_4_1": 57.07070707070711,
@@ -1191,7 +1191,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 39.632213062777424,
       "accuracy_percentage": 47.43333333333333,
-      "eval_time_per_task": 4.600139702434992,
+      "eval_time_per_task": 4.56809680568037,
       "eval_scores": {
         "frontiercode_2_0": 34.5359343434343,
         "terminal_bench_4_1": 31.818181818181802,
@@ -1222,7 +1222,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 41.74757281553398,
       "accuracy_percentage": 69.1,
-      "eval_time_per_task": 1.399196741051258,
+      "eval_time_per_task": 1.3986374769436676,
       "eval_scores": {
         "frontiercode_2_0": 44.588232323232305,
         "terminal_bench_4_1": 45.959595959596,
@@ -1284,7 +1284,7 @@
       "deprecated": false,
       "hallucination_rate_percentage": 42.684268426842685,
       "accuracy_percentage": 69.69999999999999,
-      "eval_time_per_task": 1.5539367995438256,
+      "eval_time_per_task": 1.5563967681303068,
       "eval_scores": {
         "frontiercode_2_0": 48.246843434343404,
         "terminal_bench_4_1": 52.020202020202,
