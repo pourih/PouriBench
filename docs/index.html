@@ -4,6 +4,21 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>PouriBench LLM Leaderboard</title>
+  <script>
+    (function () {
+      var saved = null;
+      try {
+        saved = localStorage.getItem("pouribench-theme");
+      } catch (e) {}
+      var theme =
+        saved === "dark" || saved === "light"
+          ? saved
+          : window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches
+            ? "dark"
+            : "light";
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
   <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
@@ -16,12 +31,15 @@
         </p>
       </div>
       <div class="header-links">
+        <button id="theme-toggle" class="btn-link theme-toggle" type="button" aria-label="Toggle color theme">
+          Dark mode
+        </button>
         <a class="btn-link" href="./data/pouribench.csv" download>Download CSV</a>
         <a class="btn-link" href="./data/pouribench.json" target="_blank" rel="noopener">JSON</a>
       </div>
     </header>
 
-    <section id="summary-grid" class="summary-grid" aria-label="Run summary"></section>
+    <section id="summary-section" class="summary-section" aria-label="Run summary"></section>
 
     <section class="controls" aria-label="Table controls">
       <div class="view-tabs" role="tablist" aria-label="Dataset view">
