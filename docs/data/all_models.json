@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "updated_at_utc": "2027-01-01T14:27:59Z",
+    "updated_at_utc": "2027-01-01T15:23:05Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "e1f6bec75acdae5a19f94cef5643855a8a098ef27931bcb04712d1c7e9f963a7",
+    "source_fingerprint": "bbfa284bc674b7ede7078c3370c485ad819e4dbe8dfd62d6d0c7764a8e9e09f3",
     "sort_order": "hallucination_rate_percentage_asc",
     "quantiles": {
       "min_accuracy_quantile": 0.3333,
@@ -12,6 +12,7 @@
       "max_eval_time_quantile": 0.9
     },
     "include_deprecated": true,
+    "exclude_anthropic": true,
     "computed_thresholds": {
       "min_accuracy_percentage": 34.03333333333333,
       "max_hallucination_rate_percentage": 45.971737566926826,
@@ -307,12 +308,12 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 34,
-      "excluded_total": 178,
-      "free_filtered": 11,
-      "recommended_filtered": 5,
+      "filtered_total": 24,
+      "excluded_total": 188,
+      "free_filtered": 6,
+      "recommended_filtered": 4,
       "free_all": 60,
-      "recommended_all": 5,
+      "recommended_all": 4,
       "evals_enabled": 11,
       "evals_active": 11
     },
@@ -1800,7 +1801,8 @@
         "TB-Science 0.1",
         "HLE-Diamond",
         "AA-LCR v1.1",
-        "MMMU-Pro"
+        "MMMU-Pro",
+        "Being made by Anthropic"
       ],
       "rank": 43
     },
@@ -2405,8 +2407,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Being made by Anthropic"
+      ],
       "rank": 60
     },
     {
@@ -2617,7 +2621,8 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "MKA"
+        "MKA",
+        "Being made by Anthropic"
       ],
       "rank": 66
     },
@@ -2716,8 +2721,10 @@
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Being made by Anthropic"
+      ],
       "rank": 69
     },
     {
@@ -2784,8 +2791,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Being made by Anthropic"
+      ],
       "rank": 71
     },
     {
@@ -2815,8 +2824,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Being made by Anthropic"
+      ],
       "rank": 72
     },
     {
@@ -2920,8 +2931,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Being made by Anthropic"
+      ],
       "rank": 75
     },
     {
@@ -2951,8 +2964,10 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Being made by Anthropic"
+      ],
       "rank": 76
     },
     {
@@ -3225,8 +3240,10 @@
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Being made by Anthropic"
+      ],
       "rank": 84
     },
     {
@@ -3261,7 +3278,8 @@
         "Right Response (%)",
         "FrontierPhysics",
         "GDP.pdf v1.1",
-        "AA-LCR v1.1"
+        "AA-LCR v1.1",
+        "Being made by Anthropic"
       ],
       "rank": 85
     },
@@ -3295,7 +3313,8 @@
       "passes_all": false,
       "failed_rules": [
         "Right Response (%)",
-        "GDP.pdf v1.1"
+        "GDP.pdf v1.1",
+        "Being made by Anthropic"
       ],
       "rank": 86
     },
@@ -3326,8 +3345,10 @@
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Being made by Anthropic"
+      ],
       "rank": 87
     },
     {
@@ -3430,7 +3451,8 @@
         "FrontierPhysics",
         "HLE-Diamond",
         "GDP.pdf v1.1",
-        "AA-LCR v1.1"
+        "AA-LCR v1.1",
+        "Being made by Anthropic"
       ],
       "rank": 90
     },
@@ -3470,7 +3492,8 @@
         "TB-Science 0.1",
         "HLE-Diamond",
         "GDP.pdf v1.1",
-        "AA-LCR v1.1"
+        "AA-LCR v1.1",
+        "Being made by Anthropic"
       ],
       "rank": 91
     },
@@ -3679,10 +3702,12 @@
       "evals_passed": 8,
       "evals_available": 11,
       "is_free": true,
-      "is_recommended": true,
-      "highlight": "recommended",
-      "passes_all": true,
-      "failed_rules": [],
+      "is_recommended": false,
+      "highlight": "free",
+      "passes_all": false,
+      "failed_rules": [
+        "Being made by Anthropic"
+      ],
       "rank": 97
     },
     {
@@ -3780,8 +3805,10 @@
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
-      "passes_all": true,
-      "failed_rules": [],
+      "passes_all": false,
+      "failed_rules": [
+        "Being made by Anthropic"
+      ],
       "rank": 100
     },
     {
@@ -3847,7 +3874,8 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Eval Time per Task (s)"
+        "Eval Time per Task (s)",
+        "Being made by Anthropic"
       ],
       "rank": 102
     },
@@ -4045,7 +4073,8 @@
         "FrontierCode 2.0",
         "FrontierPhysics",
         "GDP.pdf v1.1",
-        "AA-LCR v1.1"
+        "AA-LCR v1.1",
+        "Being made by Anthropic"
       ],
       "rank": 108
     },
@@ -4286,7 +4315,8 @@
         "Hallucination Rate (%)",
         "FrontierCode 2.0",
         "GDP.pdf v1.1",
-        "AA-LCR v1.1"
+        "AA-LCR v1.1",
+        "Being made by Anthropic"
       ],
       "rank": 115
     },
@@ -4353,7 +4383,8 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Eval Time per Task (s)"
+        "Eval Time per Task (s)",
+        "Being made by Anthropic"
       ],
       "rank": 117
     },
@@ -4875,7 +4906,8 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)"
+        "Hallucination Rate (%)",
+        "Being made by Anthropic"
       ],
       "rank": 132
     },
@@ -4976,7 +5008,8 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)"
+        "Hallucination Rate (%)",
+        "Being made by Anthropic"
       ],
       "rank": 135
     },
@@ -5076,7 +5109,8 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)"
+        "Hallucination Rate (%)",
+        "Being made by Anthropic"
       ],
       "rank": 138
     },
@@ -5181,7 +5215,8 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)"
+        "Hallucination Rate (%)",
+        "Being made by Anthropic"
       ],
       "rank": 141
     },
@@ -5214,7 +5249,8 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)"
+        "Hallucination Rate (%)",
+        "Being made by Anthropic"
       ],
       "rank": 142
     },
@@ -5346,7 +5382,8 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)"
+        "Hallucination Rate (%)",
+        "Being made by Anthropic"
       ],
       "rank": 146
     },
@@ -5449,7 +5486,8 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)"
+        "Hallucination Rate (%)",
+        "Being made by Anthropic"
       ],
       "rank": 149
     },
@@ -5654,7 +5692,8 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)"
+        "Hallucination Rate (%)",
+        "Being made by Anthropic"
       ],
       "rank": 155
     },
@@ -5766,7 +5805,8 @@
       "failed_rules": [
         "Hallucination Rate (%)",
         "GDP.pdf v1.1",
-        "AA-LCR v1.1"
+        "AA-LCR v1.1",
+        "Being made by Anthropic"
       ],
       "rank": 158
     },
@@ -5832,7 +5872,8 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)"
+        "Hallucination Rate (%)",
+        "Being made by Anthropic"
       ],
       "rank": 160
     },
@@ -5968,7 +6009,8 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)"
+        "Hallucination Rate (%)",
+        "Being made by Anthropic"
       ],
       "rank": 164
     },
@@ -6075,7 +6117,8 @@
       "failed_rules": [
         "Hallucination Rate (%)",
         "FrontierCode 2.0",
-        "GDP.pdf v1.1"
+        "GDP.pdf v1.1",
+        "Being made by Anthropic"
       ],
       "rank": 167
     },
@@ -6182,7 +6225,8 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)"
+        "Hallucination Rate (%)",
+        "Being made by Anthropic"
       ],
       "rank": 170
     },
@@ -6361,7 +6405,8 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)"
+        "Hallucination Rate (%)",
+        "Being made by Anthropic"
       ],
       "rank": 175
     },
@@ -6394,7 +6439,8 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)"
+        "Hallucination Rate (%)",
+        "Being made by Anthropic"
       ],
       "rank": 176
     },
@@ -6428,7 +6474,8 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Eval Time per Task (s)"
+        "Eval Time per Task (s)",
+        "Being made by Anthropic"
       ],
       "rank": 177
     },
@@ -6461,7 +6508,8 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Hallucination Rate (%)"
+        "Hallucination Rate (%)",
+        "Being made by Anthropic"
       ],
       "rank": 178
     },
