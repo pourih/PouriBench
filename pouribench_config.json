@@ -74,7 +74,7 @@
       "direction": "high",
       "quantile": 0.3333,
       "scale": "auto",
-      "enabled": true
+      "enabled": false
     },
     {
       "key": "healthbench",
@@ -104,7 +104,7 @@
       "direction": "high",
       "quantile": 0.3333,
       "scale": "auto",
-      "enabled": true
+      "enabled": false
     },
     {
       "key": "vials_aa_v2",
@@ -144,7 +144,7 @@
       "direction": "high",
       "quantile": 0.3333,
       "scale": "auto",
-      "enabled": true
+      "enabled": false
     },
     {
       "key": "critpt_v2",
