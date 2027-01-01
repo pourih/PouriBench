@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "updated_at_utc": "2027-01-01T19:54:18Z",
+    "updated_at_utc": "2027-01-01T20:04:51Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "d6e00163d4071e42822b860785276e5abefe43134623383c89cd2d4f8e384f41",
+    "source_fingerprint": "bd6bcd060a98ccba9ae9646c0e53eb106e30261ebfb453d6fd3c1535796ccca1",
     "sort_order": "hallucination_rate_percentage_asc",
     "quantiles": {
-      "min_accuracy_quantile": 0.3333,
+      "min_accuracy_quantile": 0.19,
       "max_hallucination_rate_quantile": 0.3333,
       "max_eval_time_quantile": 0.9
     },
@@ -15,7 +15,7 @@
     "exclude_anthropic": true,
     "max_failed_evals": 1,
     "computed_thresholds": {
-      "min_accuracy_percentage": 34.03333333333333,
+      "min_accuracy_percentage": 24.69366666666667,
       "max_hallucination_rate_percentage": 34.87658756005491,
       "max_eval_time_per_task_seconds": 65.93823836691038,
       "evals": {
@@ -334,9 +334,9 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 21,
-      "excluded_total": 191,
-      "free_filtered": 6,
+      "filtered_total": 25,
+      "excluded_total": 187,
+      "free_filtered": 8,
       "recommended_filtered": 4,
       "free_all": 60,
       "recommended_all": 4,
@@ -673,9 +673,8 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": false,
+      "passes_all": true,
       "failed_rules": [
-        "Right Response (%)",
         "FrontierPhysics"
       ],
       "rank": 9
@@ -1853,7 +1852,6 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Right Response (%)",
         "FrontierPhysics",
         "GDP.pdf v1.1"
       ],
@@ -1931,10 +1929,8 @@
       "is_free": false,
       "is_recommended": false,
       "highlight": "none",
-      "passes_all": false,
-      "failed_rules": [
-        "Right Response (%)"
-      ],
+      "passes_all": true,
+      "failed_rules": [],
       "rank": 44
     },
     {
@@ -2121,7 +2117,6 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Right Response (%)",
         "Terminal-Bench 4.1",
         "FrontierPhysics",
         "TB-Science 0.1",
@@ -2159,7 +2154,6 @@
       "highlight": "free",
       "passes_all": false,
       "failed_rules": [
-        "Right Response (%)",
         "FrontierCode 2.0",
         "Terminal-Bench 4.1",
         "TB-Science 0.1",
@@ -2200,9 +2194,8 @@
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
-      "passes_all": false,
+      "passes_all": true,
       "failed_rules": [
-        "Right Response (%)",
         "CritPt v2"
       ],
       "rank": 51
@@ -2276,7 +2269,6 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Right Response (%)",
         "FrontierCode 2.0",
         "FrontierPhysics",
         "TB-Science 0.1",
@@ -2801,9 +2793,8 @@
       "is_free": true,
       "is_recommended": false,
       "highlight": "free",
-      "passes_all": false,
+      "passes_all": true,
       "failed_rules": [
-        "Right Response (%)",
         "Terminal-Bench 4.1"
       ],
       "rank": 67
@@ -2906,7 +2897,6 @@
       "highlight": "none",
       "passes_all": false,
       "failed_rules": [
-        "Right Response (%)",
         "FrontierCode 2.0",
         "FrontierPhysics",
         "HLE-Diamond",
@@ -3353,7 +3343,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "FrontierCode 2.0",
         "FrontierPhysics",
         "TB-Science 0.1",
@@ -3394,7 +3383,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "FrontierPhysics",
         "HLE-Diamond"
       ],
@@ -3466,7 +3454,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "FrontierPhysics",
         "GDP.pdf v1.1",
         "AA-LCR v1.1",
@@ -3506,7 +3493,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "GDP.pdf v1.1",
         "AutomationBench-AA v1.5",
         "Being made by Anthropic"
@@ -3651,7 +3637,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "FrontierCode 2.0",
         "Terminal-Bench 4.1",
         "FrontierPhysics",
@@ -3695,7 +3680,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "FrontierCode 2.0",
         "Terminal-Bench 4.1",
         "FrontierPhysics",
@@ -3742,7 +3726,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "FrontierCode 2.0",
         "Terminal-Bench 4.1",
         "FrontierPhysics",
@@ -3976,7 +3959,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "FrontierCode 2.0",
         "FrontierPhysics",
         "HLE-Diamond",
@@ -4884,7 +4866,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "Eval Time per Task (s)",
         "TB-Science 0.1",
         "HLE-Diamond",
@@ -4960,7 +4941,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "FrontierCode 2.0",
         "FrontierPhysics",
         "HLE-Diamond",
@@ -5839,7 +5819,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "FrontierCode 2.0",
         "Terminal-Bench 4.1",
         "TB-Science 0.1",
@@ -6054,7 +6033,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "FrontierCode 2.0",
         "TB-Science 0.1",
         "HLE-Diamond",
@@ -6096,7 +6074,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "FrontierCode 2.0",
         "Terminal-Bench 4.1",
         "TB-Science 0.1",
@@ -6918,7 +6895,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "HLE-Diamond"
       ],
       "rank": 179
@@ -6954,7 +6930,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "FrontierCode 2.0",
         "FrontierPhysics",
         "HLE-Diamond"
@@ -7074,7 +7049,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "FrontierCode 2.0",
         "Terminal-Bench 4.1",
         "TB-Science 0.1",
@@ -7153,7 +7127,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "FrontierCode 2.0",
         "Terminal-Bench 4.1",
         "FrontierPhysics",
@@ -7245,7 +7218,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "FrontierCode 2.0",
         "Terminal-Bench 4.1",
         "TB-Science 0.1",
@@ -7335,7 +7307,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "FrontierCode 2.0",
         "Terminal-Bench 4.1",
         "FrontierPhysics",
@@ -8267,7 +8238,6 @@
       "passes_all": false,
       "failed_rules": [
         "Hallucination Rate (%)",
-        "Right Response (%)",
         "Terminal-Bench 4.1",
         "HLE-Diamond",
         "AA-LCR v1.1",

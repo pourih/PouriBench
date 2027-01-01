@@ -1,13 +1,13 @@
 {
   "metadata": {
-    "updated_at_utc": "2027-01-01T19:54:18Z",
+    "updated_at_utc": "2027-01-01T20:04:51Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "d6e00163d4071e42822b860785276e5abefe43134623383c89cd2d4f8e384f41",
+    "source_fingerprint": "bd6bcd060a98ccba9ae9646c0e53eb106e30261ebfb453d6fd3c1535796ccca1",
     "sort_order": "hallucination_rate_percentage_asc",
     "quantiles": {
-      "min_accuracy_quantile": 0.3333,
+      "min_accuracy_quantile": 0.19,
       "max_hallucination_rate_quantile": 0.3333,
       "max_eval_time_quantile": 0.9
     },
@@ -15,7 +15,7 @@
     "exclude_anthropic": true,
     "max_failed_evals": 1,
     "computed_thresholds": {
-      "min_accuracy_percentage": 34.03333333333333,
+      "min_accuracy_percentage": 24.69366666666667,
       "max_hallucination_rate_percentage": 34.87658756005491,
       "max_eval_time_per_task_seconds": 65.93823836691038,
       "evals": {
@@ -334,9 +334,9 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 21,
-      "excluded_total": 191,
-      "free_filtered": 6,
+      "filtered_total": 25,
+      "excluded_total": 187,
+      "free_filtered": 8,
       "recommended_filtered": 4,
       "free_all": 60,
       "recommended_all": 4,
@@ -503,6 +503,40 @@
       "rank": 4
     },
     {
+      "id": "fb2872e1-cd16-4f4d-8ef1-fcd7682ec0b5",
+      "slug": "glm-5-4",
+      "model_name": "GLM-5.4 (Max)",
+      "deprecated": false,
+      "hallucination_rate_percentage": 11.942316358720143,
+      "accuracy_percentage": 26.033333333333335,
+      "eval_time_per_task": 17.520984092471878,
+      "eval_scores": {
+        "frontiercode_2_0": 28.236919191919203,
+        "terminal_bench_4_1": 46.4646464646465,
+        "frontierphysics": 2.2061387630011633,
+        "terminal_bench_science": 24.7619047619048,
+        "hle_diamond": 36.9,
+        "gdp_pdf": 42.8,
+        "aa_lcr": null,
+        "mmmu_pro": 79.4219653179191,
+        "aa_briefcase": 1651.51,
+        "automationbench_aa": 57.582249200533,
+        "gdpval_aa": null,
+        "critpt_v2": 70.0
+      },
+      "evals_scored": 10,
+      "evals_passed": 9,
+      "evals_available": 12,
+      "is_free": false,
+      "is_recommended": false,
+      "highlight": "none",
+      "passes_all": true,
+      "failed_rules": [
+        "FrontierPhysics"
+      ],
+      "rank": 5
+    },
+    {
       "id": "f0537484-af30-4a8a-bf34-368c552e5cfd",
       "slug": "gemini-4-hydrogen-medium",
       "model_name": "Gemini 4 Hydrogen (Medium)",
@@ -534,7 +568,7 @@
       "failed_rules": [
         "AA-Briefcase v1.1"
       ],
-      "rank": 5
+      "rank": 6
     },
     {
       "id": "9b696f5b-b5d2-4b1f-9ed5-7c1446ec8421",
@@ -566,7 +600,7 @@
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 6
+      "rank": 7
     },
     {
       "id": "a765ad9c-d5ad-401a-bfeb-23164f5e9d86",
@@ -598,7 +632,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 7
+      "rank": 8
     },
     {
       "id": "48e6f735-f2bc-418f-b99f-3dc5a0ddda77",
@@ -630,7 +664,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 8
+      "rank": 9
     },
     {
       "id": "2d6fe409-b577-4a78-9a14-1945c8bb47ce",
@@ -662,7 +696,7 @@
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 9
+      "rank": 10
     },
     {
       "id": "2ba1a8f6-e052-4a33-b178-4db1e86157e4",
@@ -694,7 +728,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 10
+      "rank": 11
     },
     {
       "id": "09fea5f5-7217-452d-b693-fcca01e07bdf",
@@ -728,7 +762,7 @@
       "failed_rules": [
         "AA-Briefcase v1.1"
       ],
-      "rank": 11
+      "rank": 12
     },
     {
       "id": "b3866703-a9f7-4ea2-8f3f-b361c90aaf0e",
@@ -760,7 +794,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 12
+      "rank": 13
     },
     {
       "id": "93e0c33d-1f89-4533-897a-0ec4a428eabc",
@@ -792,7 +826,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 13
+      "rank": 14
     },
     {
       "id": "272f5f03-aea9-4675-a244-2b753b618cdf",
@@ -826,7 +860,7 @@
       "failed_rules": [
         "AA-LCR v1.1"
       ],
-      "rank": 14
+      "rank": 15
     },
     {
       "id": "883e83b3-b4f0-4045-9f0b-5a98405cb38e",
@@ -860,7 +894,7 @@
       "failed_rules": [
         "FrontierPhysics"
       ],
-      "rank": 15
+      "rank": 16
     },
     {
       "id": "ff2f3f3d-783f-4e27-8a39-47237501a313",
@@ -892,7 +926,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 16
+      "rank": 17
     },
     {
       "id": "38a98e3d-779b-49ec-b005-230a3a72088a",
@@ -924,7 +958,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 17
+      "rank": 18
     },
     {
       "id": "c13a93ac-6049-4e35-88bb-82eab56800c3",
@@ -956,7 +990,39 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 18
+      "rank": 19
+    },
+    {
+      "id": "77d3633a-0341-4326-965b-6dd3fc23cb55",
+      "slug": "muse-ember-1-1",
+      "model_name": "Muse Ember 1.1 (Max)",
+      "deprecated": false,
+      "hallucination_rate_percentage": 24.16703687250111,
+      "accuracy_percentage": 24.96666666666667,
+      "eval_time_per_task": 16.10300610201121,
+      "eval_scores": {
+        "frontiercode_2_0": 29.7312878787879,
+        "terminal_bench_4_1": 54.040404040404,
+        "frontierphysics": 7.036673935293241,
+        "terminal_bench_science": 29.047619047619,
+        "hle_diamond": 28.999999999999996,
+        "gdp_pdf": 43.0,
+        "aa_lcr": null,
+        "mmmu_pro": null,
+        "aa_briefcase": 1567.18,
+        "automationbench_aa": 61.44358037539388,
+        "gdpval_aa": null,
+        "critpt_v2": 68.0
+      },
+      "evals_scored": 9,
+      "evals_passed": 9,
+      "evals_available": 12,
+      "is_free": false,
+      "is_recommended": false,
+      "highlight": "none",
+      "passes_all": true,
+      "failed_rules": [],
+      "rank": 20
     },
     {
       "id": "9999672c-b687-4026-9c15-5cef02ff53bb",
@@ -988,7 +1054,41 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 19
+      "rank": 21
+    },
+    {
+      "id": "b112af07-3bd5-4647-b09f-b23204361bb2",
+      "slug": "qwen3-8-max",
+      "model_name": "Qwen3.8 Max (0902)",
+      "deprecated": true,
+      "hallucination_rate_percentage": 27.057710501419113,
+      "accuracy_percentage": 29.533333333333335,
+      "eval_time_per_task": 19.83944324831489,
+      "eval_scores": {
+        "frontiercode_2_0": 23.6340909090909,
+        "terminal_bench_4_1": 38.8888888888889,
+        "frontierphysics": null,
+        "terminal_bench_science": 11.9047619047619,
+        "hle_diamond": 24.0,
+        "gdp_pdf": null,
+        "aa_lcr": 80.3333333333333,
+        "mmmu_pro": 82.7745664739884,
+        "aa_briefcase": 1592.21,
+        "automationbench_aa": null,
+        "gdpval_aa": 1680.07,
+        "critpt_v2": 51.4285714285714
+      },
+      "evals_scored": 9,
+      "evals_passed": 8,
+      "evals_available": 12,
+      "is_free": true,
+      "is_recommended": false,
+      "highlight": "free",
+      "passes_all": true,
+      "failed_rules": [
+        "CritPt v2"
+      ],
+      "rank": 22
     },
     {
       "id": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
@@ -1020,7 +1120,7 @@
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 20
+      "rank": 23
     },
     {
       "id": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
@@ -1052,7 +1152,41 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 21
+      "rank": 24
+    },
+    {
+      "id": "8df710d3-9dae-4498-9b4e-9818238e6f31",
+      "slug": "qwen3-8-2-4t-a95b",
+      "model_name": "Qwen3.8 2.4T A95B",
+      "deprecated": false,
+      "hallucination_rate_percentage": 34.45092322643343,
+      "accuracy_percentage": 31.4,
+      "eval_time_per_task": 38.71082081441132,
+      "eval_scores": {
+        "frontiercode_2_0": null,
+        "terminal_bench_4_1": 11.1111111111111,
+        "frontierphysics": null,
+        "terminal_bench_science": null,
+        "hle_diamond": 20.1,
+        "gdp_pdf": null,
+        "aa_lcr": 80.3333333333333,
+        "mmmu_pro": null,
+        "aa_briefcase": 1424.8,
+        "automationbench_aa": null,
+        "gdpval_aa": 1616.96,
+        "critpt_v2": null
+      },
+      "evals_scored": 5,
+      "evals_passed": 4,
+      "evals_available": 12,
+      "is_free": true,
+      "is_recommended": false,
+      "highlight": "free",
+      "passes_all": true,
+      "failed_rules": [
+        "Terminal-Bench 4.1"
+      ],
+      "rank": 25
     }
   ]
 }
