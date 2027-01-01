@@ -10,28 +10,26 @@ Rank,Model,Slug,Hallucination Rate (%),Right Response (%),Eval Time per Task (s)
 9,Gemini 4 Neon (Medium),gemini-4-neon-medium,16.24,57.93,10.28,8,11,36.93,55.05,11.96,54.76,63.60,43.20,,54.61,50.91,,,none,false,false
 10,Gemini 4 Carbon (Low),gemini-4-carbon-low,19.76,49.23,0.70,6,11,29.62,62.12,12.00,62.38,61.90,43.40,,,,,,none,false,false
 11,Gemini Helium (Medium),gemini-helium-medium,19.87,52.87,2.44,6,11,23.77,39.39,6.75,31.43,45.00,42.00,,,,,,free,true,false
-12,Ling 3.3 Flash,ling-3-3-flash,20.77,34.03,14.28,6,11,23.91,61.11,1.41,39.05,37.10,38.00,,,,,,none,false,false
-13,Muse Wonder (Max),muse-wonder,20.87,38.03,9.70,9,11,27.88,53.54,10.29,28.57,39.00,46.20,80.67,,47.49,,58.29,none,false,false
-14,Muse Wonder (High),muse-wonder-high,22.17,38.20,6.36,7,11,26.63,39.39,5.55,25.24,34.50,44.20,,,,83.82,,none,false,false
-15,Grok 5 (Low),grok-5-low,22.51,54.53,1.22,6,11,40.88,47.98,12.46,58.57,35.10,43.80,,,,,,none,false,false
-16,Muse Spark 1.3 (Max),muse-spark-1-3,25.16,38.00,43.53,5,11,23.11,33.33,,10.95,33.70,,83.00,,,,,none,false,false
-17,Qwen4 Max,qwen4-max,28.42,43.70,18.84,7,11,26.45,49.49,2.54,23.33,44.90,35.00,,,,,31.75,free,true,false
-18,Kimi K3.2 Flash (Max),kimi-k3-2-flash,30.79,35.80,19.00,7,11,30.33,58.59,10.40,37.62,39.30,49.00,,,,82.77,,none,false,false
-19,"Claude Opus 5.6 (Max, Default Fallback)",claude-opus-5-6,30.95,76.20,20.10,9,11,50.87,73.74,34.38,80.00,75.90,42.00,,64.13,57.50,,67.77,none,false,false
-20,"Claude Sonnet 5.6 (Max, Default Fallback)",claude-sonnet-5-6,34.62,71.60,9.61,9,11,48.85,62.63,26.99,70.95,65.70,39.20,,62.69,53.52,,69.19,free,true,false
-21,"Claude Opus 5.6 (High, Default Fallback)",claude-opus-5-6-high,34.71,74.93,2.95,8,11,53.22,67.68,24.36,71.90,73.40,42.20,,64.52,53.75,,,none,false,false
-22,"Claude Opus 5.6 (Medium, Default Fallback)",claude-opus-5-6-medium,35.23,74.17,2.32,8,11,52.93,66.16,25.00,62.38,70.90,41.00,,64.65,51.99,,,none,false,false
-23,"Claude Opus 5.6 (Xhigh, Default Fallback)",claude-opus-5-6-xhigh,36.12,76.10,4.00,8,11,53.24,68.69,25.29,73.33,74.80,41.80,,64.35,55.64,,,none,false,false
-24,"Claude Opus 5.6 (Low, Default Fallback)",claude-opus-5-6-low,36.26,74.17,2.14,8,11,54.35,64.65,23.32,65.71,68.60,42.00,,64.79,53.01,,,none,false,false
-25,GPT-6.1 Terra (Xhigh),gpt-6-1-terra-xhigh,36.75,48.03,23.41,8,11,36.86,46.46,10.22,41.90,42.30,41.00,81.67,,,83.82,,none,false,false
-26,GPT-6.1 Terra (High),gpt-6-1-terra-high,36.98,47.27,8.76,8,11,37.46,42.93,7.56,33.33,35.40,42.00,82.33,,,83.82,,none,false,false
-27,"Claude Sonnet 5.6 (Xhigh, Default Fallback)",claude-sonnet-5-6-xhigh,38.91,71.13,3.81,8,11,51.13,61.62,24.65,65.24,63.90,40.20,,62.78,52.92,,,free,true,false
-28,"Claude Sonnet 5.6 (High, Default Fallback)",claude-sonnet-5-6-high,39.18,70.57,2.29,8,11,52.39,57.07,20.73,55.24,60.50,38.80,,62.76,52.07,,,free,true,false
-29,GPT-6.1 Terra (Medium),gpt-6-1-terra-medium,39.63,47.43,4.60,8,11,34.54,31.82,6.13,24.76,31.30,41.80,80.67,,,82.77,,none,false,false
-30,"Claude Sonnet 5.6 (Low, Default Fallback)",claude-sonnet-5-6-low,41.75,69.10,1.40,8,11,44.59,45.96,13.86,38.10,51.00,39.60,,63.35,47.57,,,recommended,true,true
-31,GPT-6 Astra (High),gpt-6-astra-high,42.50,61.10,7.47,6,11,40.14,54.55,,59.52,59.30,,80.00,,,86.42,,none,false,false
-32,"Claude Sonnet 5.6 (Medium, Default Fallback)",claude-sonnet-5-6-medium,42.68,69.70,1.55,8,11,48.25,52.02,17.23,43.33,53.80,40.20,,63.68,47.54,,,free,true,false
-33,GPT-6 Astra (Low),gpt-6-astra-low,44.20,58.60,1.60,6,11,26.22,43.43,,37.14,45.10,,80.00,,,84.62,,none,false,false
-34,GPT-6 Astra (Xhigh),gpt-6-astra-xhigh,44.57,61.03,14.47,6,11,41.40,60.10,,54.76,61.50,,80.00,,,86.24,,none,false,false
-35,Mistral 5 Flash (Max),mistral-5-0-flash,45.10,36.73,18.28,7,11,24.88,44.44,2.06,23.33,32.70,47.80,,,,81.68,,none,false,false
-36,GPT-6 Astra (Medium),gpt-6-astra-medium,45.17,59.63,2.66,6,11,36.58,51.01,,53.33,52.70,,79.67,,,85.09,,none,false,false
+12,Muse Wonder (Max),muse-wonder,20.87,38.03,9.70,9,11,27.88,53.54,10.29,28.57,39.00,46.20,80.67,,47.49,,58.29,none,false,false
+13,Muse Wonder (High),muse-wonder-high,22.17,38.20,6.36,7,11,26.63,39.39,5.55,25.24,34.50,44.20,,,,83.82,,none,false,false
+14,Grok 5 (Low),grok-5-low,22.51,54.53,1.22,6,11,40.88,47.98,12.46,58.57,35.10,43.80,,,,,,none,false,false
+15,Muse Spark 1.3 (Max),muse-spark-1-3,25.16,38.00,43.53,5,11,23.11,33.33,,10.95,33.70,,83.00,,,,,none,false,false
+16,Qwen4 Max,qwen4-max,28.42,43.70,18.84,7,11,26.45,49.49,2.54,23.33,44.90,35.00,,,,,31.75,recommended,true,true
+17,Kimi K3.2 Flash (Max),kimi-k3-2-flash,30.79,35.80,19.00,7,11,30.33,58.59,10.40,37.62,39.30,49.00,,,,82.77,,none,false,false
+18,"Claude Opus 5.6 (Max, Default Fallback)",claude-opus-5-6,30.95,76.20,20.10,9,11,50.87,73.74,34.38,80.00,75.90,42.00,,64.13,57.50,,67.77,none,false,false
+19,"Claude Sonnet 5.6 (Max, Default Fallback)",claude-sonnet-5-6,34.62,71.60,9.61,9,11,48.85,62.63,26.99,70.95,65.70,39.20,,62.69,53.52,,69.19,free,true,false
+20,"Claude Opus 5.6 (High, Default Fallback)",claude-opus-5-6-high,34.71,74.93,2.95,8,11,53.22,67.68,24.36,71.90,73.40,42.20,,64.52,53.75,,,none,false,false
+21,"Claude Opus 5.6 (Medium, Default Fallback)",claude-opus-5-6-medium,35.23,74.17,2.32,8,11,52.93,66.16,25.00,62.38,70.90,41.00,,64.65,51.99,,,none,false,false
+22,"Claude Opus 5.6 (Xhigh, Default Fallback)",claude-opus-5-6-xhigh,36.12,76.10,4.00,8,11,53.24,68.69,25.29,73.33,74.80,41.80,,64.35,55.64,,,none,false,false
+23,"Claude Opus 5.6 (Low, Default Fallback)",claude-opus-5-6-low,36.26,74.17,2.14,8,11,54.35,64.65,23.32,65.71,68.60,42.00,,64.79,53.01,,,none,false,false
+24,GPT-6.1 Terra (Xhigh),gpt-6-1-terra-xhigh,36.75,48.03,23.41,8,11,36.86,46.46,10.22,41.90,42.30,41.00,81.67,,,83.82,,none,false,false
+25,GPT-6.1 Terra (High),gpt-6-1-terra-high,36.98,47.27,8.76,8,11,37.46,42.93,7.56,33.33,35.40,42.00,82.33,,,83.82,,none,false,false
+26,"Claude Sonnet 5.6 (Xhigh, Default Fallback)",claude-sonnet-5-6-xhigh,38.91,71.13,3.81,8,11,51.13,61.62,24.65,65.24,63.90,40.20,,62.78,52.92,,,free,true,false
+27,"Claude Sonnet 5.6 (High, Default Fallback)",claude-sonnet-5-6-high,39.18,70.57,2.29,8,11,52.39,57.07,20.73,55.24,60.50,38.80,,62.76,52.07,,,free,true,false
+28,GPT-6.1 Terra (Medium),gpt-6-1-terra-medium,39.63,47.43,4.60,8,11,34.54,31.82,6.13,24.76,31.30,41.80,80.67,,,82.77,,none,false,false
+29,"Claude Sonnet 5.6 (Low, Default Fallback)",claude-sonnet-5-6-low,41.75,69.10,1.40,8,11,44.59,45.96,13.86,38.10,51.00,39.60,,63.35,47.57,,,recommended,true,true
+30,GPT-6 Astra (High),gpt-6-astra-high,42.50,61.10,7.47,6,11,40.14,54.55,,59.52,59.30,,80.00,,,86.42,,none,false,false
+31,"Claude Sonnet 5.6 (Medium, Default Fallback)",claude-sonnet-5-6-medium,42.68,69.70,1.55,8,11,48.25,52.02,17.23,43.33,53.80,40.20,,63.68,47.54,,,free,true,false
+32,GPT-6 Astra (Low),gpt-6-astra-low,44.20,58.60,1.60,6,11,26.22,43.43,,37.14,45.10,,80.00,,,84.62,,none,false,false
+33,GPT-6 Astra (Xhigh),gpt-6-astra-xhigh,44.57,61.03,14.47,6,11,41.40,60.10,,54.76,61.50,,80.00,,,86.24,,none,false,false
+34,GPT-6 Astra (Medium),gpt-6-astra-medium,45.17,59.63,2.66,6,11,36.58,51.01,,53.33,52.70,,79.67,,,85.09,,none,false,false

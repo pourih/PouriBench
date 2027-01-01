@@ -1,10 +1,10 @@
 {
   "metadata": {
-    "updated_at_utc": "2027-01-01T09:52:00Z",
+    "updated_at_utc": "2027-01-01T10:01:01Z",
     "source_url": "https://artificialanalysis.ai/api/evaluations/omniscience/models",
     "attribution": "Artificial Analysis",
     "attribution_url": "https://artificialanalysis.ai/",
-    "source_fingerprint": "84e89eca34d46ffa34dce433660ce09bac2a7977a521ac898806a5855ce6c601",
+    "source_fingerprint": "17836fb38acbc808c832c2e72ef3bfedd886c2ded30be8338ab1bdb1cc84ba17",
     "sort_order": "hallucination_rate_percentage_asc",
     "quantiles": {
       "min_accuracy_quantile": 0.3333,
@@ -19,7 +19,7 @@
       "evals": {
         "frontiercode_2_0": 18.541122222222256,
         "terminal_bench_4_1": 18.67621212121214,
-        "frontierphysics": 1.3844785076430508,
+        "frontierphysics": 2.5189952531645567,
         "terminal_bench_science": 6.501523809523807,
         "hle_diamond": 19.89582,
         "gdp_pdf": 34.9,
@@ -53,9 +53,9 @@
         "key": "frontierphysics",
         "label": "FrontierPhysics",
         "direction": "high",
-        "quantile": 0.14,
+        "quantile": 0.3,
         "status": "ok",
-        "threshold": 1.3844785076430508,
+        "threshold": 2.5189952531645567,
         "matched_count": 130
       },
       {
@@ -167,13 +167,13 @@
         "label": "FrontierPhysics",
         "url": "https://artificialanalysis.ai/api/evaluations/frontierphysics/models",
         "direction": "high",
-        "quantile": 0.14,
+        "quantile": 0.3,
         "enabled": true,
         "raw_count": 132,
         "matched_count": 130,
         "detected_score_field": "score",
         "detected_scale": "ratio_to_pct",
-        "threshold": 1.3844785076430508,
+        "threshold": 2.5189952531645567,
         "status": "ok",
         "error": null
       },
@@ -307,12 +307,12 @@
       "invalid_skipped": 0,
       "duplicates_skipped": 0,
       "conflicts_ignored": 0,
-      "filtered_total": 36,
-      "excluded_total": 176,
+      "filtered_total": 34,
+      "excluded_total": 178,
       "free_filtered": 11,
-      "recommended_filtered": 4,
+      "recommended_filtered": 5,
       "free_all": 60,
-      "recommended_all": 4,
+      "recommended_all": 5,
       "evals_enabled": 11,
       "evals_active": 11
     },
@@ -689,37 +689,6 @@
       "rank": 11
     },
     {
-      "id": "883e83b3-b4f0-4045-9f0b-5a98405cb38e",
-      "slug": "ling-3-3-flash",
-      "model_name": "Ling 3.3 Flash",
-      "deprecated": false,
-      "hallucination_rate_percentage": 20.768064679130873,
-      "accuracy_percentage": 34.03333333333333,
-      "eval_time_per_task": 14.278608381780181,
-      "eval_scores": {
-        "frontiercode_2_0": 23.9140656565657,
-        "terminal_bench_4_1": 61.11111111111111,
-        "frontierphysics": 1.4093291010070594,
-        "terminal_bench_science": 39.047619047618994,
-        "hle_diamond": 37.1,
-        "gdp_pdf": 38.0,
-        "aa_lcr": null,
-        "healthbench": null,
-        "mka": null,
-        "mmmu_pro": null,
-        "vials_aa_v2": null
-      },
-      "evals_scored": 6,
-      "evals_passed": 6,
-      "evals_available": 11,
-      "is_free": false,
-      "is_recommended": false,
-      "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
-      "rank": 12
-    },
-    {
       "id": "ff2f3f3d-783f-4e27-8a39-47237501a313",
       "slug": "muse-wonder",
       "model_name": "Muse Wonder (Max)",
@@ -748,7 +717,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 13
+      "rank": 12
     },
     {
       "id": "38a98e3d-779b-49ec-b005-230a3a72088a",
@@ -779,7 +748,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 14
+      "rank": 13
     },
     {
       "id": "c13a93ac-6049-4e35-88bb-82eab56800c3",
@@ -810,7 +779,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 15
+      "rank": 14
     },
     {
       "id": "9999672c-b687-4026-9c15-5cef02ff53bb",
@@ -841,7 +810,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 16
+      "rank": 15
     },
     {
       "id": "fef6625d-9097-45f6-95c0-bcaa06e3d8e1",
@@ -868,11 +837,11 @@
       "evals_passed": 7,
       "evals_available": 11,
       "is_free": true,
-      "is_recommended": false,
-      "highlight": "free",
+      "is_recommended": true,
+      "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 17
+      "rank": 16
     },
     {
       "id": "9c369cb1-c6e7-4d29-a3a4-bd937efa02ce",
@@ -903,7 +872,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 18
+      "rank": 17
     },
     {
       "id": "a2357475-4e83-47bf-91a7-bf69f9c24c90",
@@ -934,7 +903,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 19
+      "rank": 18
     },
     {
       "id": "33fa44c1-6be4-4eb6-9543-bca3a6f6a132",
@@ -965,7 +934,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 20
+      "rank": 19
     },
     {
       "id": "8dbfd68d-413f-4bfa-85e2-f862679a7268",
@@ -996,7 +965,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 21
+      "rank": 20
     },
     {
       "id": "1eb28e69-c8b9-46bb-b40e-0faf2b8c8ed9",
@@ -1027,7 +996,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 22
+      "rank": 21
     },
     {
       "id": "54a371c8-20a4-4ea9-a615-61d0cc549c63",
@@ -1058,7 +1027,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 23
+      "rank": 22
     },
     {
       "id": "a4420f12-6102-455f-a699-d3fd4487be86",
@@ -1089,7 +1058,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 24
+      "rank": 23
     },
     {
       "id": "e8d443ba-8aca-4830-a186-ae869bb9c6fe",
@@ -1120,7 +1089,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 25
+      "rank": 24
     },
     {
       "id": "ea3e1f50-f62d-41d2-849a-9af0413e4d37",
@@ -1151,7 +1120,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 26
+      "rank": 25
     },
     {
       "id": "48835014-e7ce-46c1-b892-c0c32a1cb157",
@@ -1182,7 +1151,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 27
+      "rank": 26
     },
     {
       "id": "4e04b9e9-385d-4660-8645-a29301d6eca6",
@@ -1213,7 +1182,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 28
+      "rank": 27
     },
     {
       "id": "c441e158-a87d-4116-911b-93325e4b4f1c",
@@ -1244,7 +1213,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 29
+      "rank": 28
     },
     {
       "id": "16a28c51-9618-4dda-9924-da1c3a9aa219",
@@ -1275,7 +1244,7 @@
       "highlight": "recommended",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 30
+      "rank": 29
     },
     {
       "id": "e05a4828-0536-4876-870d-a235023f992b",
@@ -1306,7 +1275,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 31
+      "rank": 30
     },
     {
       "id": "ba23f5c7-86e7-4292-913b-f6602720d8cd",
@@ -1337,7 +1306,7 @@
       "highlight": "free",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 32
+      "rank": 31
     },
     {
       "id": "a3f8100d-e38f-408b-b0fa-0085dae18dc1",
@@ -1368,7 +1337,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 33
+      "rank": 32
     },
     {
       "id": "1f541ef3-913f-4eb2-9d07-0e93c7a9a5e3",
@@ -1399,38 +1368,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 34
-    },
-    {
-      "id": "44cb7922-27b5-4333-b054-108e6178a519",
-      "slug": "mistral-5-0-flash",
-      "model_name": "Mistral 5 Flash (Max)",
-      "deprecated": false,
-      "hallucination_rate_percentage": 45.10010537407798,
-      "accuracy_percentage": 36.733333333333334,
-      "eval_time_per_task": 18.279160771845223,
-      "eval_scores": {
-        "frontiercode_2_0": 24.884696969697,
-        "terminal_bench_4_1": 44.4444444444444,
-        "frontierphysics": 2.064314519629803,
-        "terminal_bench_science": 23.3333333333333,
-        "hle_diamond": 32.7,
-        "gdp_pdf": 47.8,
-        "aa_lcr": null,
-        "healthbench": null,
-        "mka": null,
-        "mmmu_pro": 81.6763005780347,
-        "vials_aa_v2": null
-      },
-      "evals_scored": 7,
-      "evals_passed": 7,
-      "evals_available": 11,
-      "is_free": false,
-      "is_recommended": false,
-      "highlight": "none",
-      "passes_all": true,
-      "failed_rules": [],
-      "rank": 35
+      "rank": 33
     },
     {
       "id": "e97a4ef5-e817-480e-9595-12f81dc4974f",
@@ -1461,7 +1399,7 @@
       "highlight": "none",
       "passes_all": true,
       "failed_rules": [],
-      "rank": 36
+      "rank": 34
     }
   ]
 }
