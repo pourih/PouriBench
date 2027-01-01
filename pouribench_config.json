@@ -30,7 +30,7 @@
       "url": "https://artificialanalysis.ai/api/evaluations/frontierphysics/models",
       "score_fields": ["score"],
       "direction": "high",
-      "quantile": 0.3333,
+      "quantile": 0.1500,
       "scale": "ratio_to_pct",
       "enabled": true
     },
@@ -60,7 +60,7 @@
       "url": "https://artificialanalysis.ai/api/evaluations/gdp-pdf/models",
       "score_fields": ["score"],
       "direction": "high",
-      "quantile": 0.3333,
+      "quantile": 0.3000,
       "scale": "ratio_to_pct",
       "enabled": true
     },
@@ -80,7 +80,7 @@
       "url": "https://artificialanalysis.ai/api/evaluations/healthbench/models",
       "score_fields": ["score"],
       "direction": "high",
-      "quantile": 0.3333,
+      "quantile": 0.1500,
       "scale": "ratio_to_pct",
       "enabled": true
     },
@@ -90,7 +90,7 @@
       "url": "https://artificialanalysis.ai/api/evaluations/mka/models",
       "score_fields": ["score"],
       "direction": "high",
-      "quantile": 0.3333,
+      "quantile": 0.1500,
       "scale": "ratio_to_pct",
       "enabled": true
     },
@@ -110,7 +110,7 @@
       "url": "https://artificialanalysis.ai/api/evaluations/vials-aa/models",
       "score_fields": ["score", "accuracy", "value"],
       "direction": "high",
-      "quantile": 0.3333,
+      "quantile": 0.1500,
       "scale": "auto",
       "enabled": true
     }
